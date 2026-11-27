@@ -35,6 +35,7 @@ image: /assets/daizan.jpg
         <input class="button" name="Submit" type="submit" value="Enviar" onclick="submit_form();" />
         <div class="clear">&nbsp;</div>
       </div>
+      <p class="newsletter-privacy">Tus datos los trata la Comunidad Soto Zen Camino Medio solo para enviarte esta lista de correo. Puedes darte de baja cuando quieras. Más información en la <a href="{{ '/privacidad/' | relative_url }}">página de privacidad</a>.</p>
       <input name="campaign_id" id="campaign_id" type="hidden" value="00000707-e538-14d1-d6d7-6975ddfb7dd1" />
       <input name="assigned_user_id" id="assigned_user_id" type="hidden" value="00000f0b-aea0-cbf0-db07-682dc6e0639d" />
       <input name="moduleDir" id="moduleDir" type="hidden" value="Leads" />
