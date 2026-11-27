@@ -1,0 +1,18 @@
+{%- comment -%}Analítica Matomo propia (sitio 2) servida desde estadisticas.daizansoriano.com, sin cookies. Solo en producción.{%- endcomment -%}
+{%- if jekyll.environment == "production" -%}
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['disableCookies']);
+  _paq.push(['setDomains', ['daizansoriano.com', '*.daizansoriano.com']]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u = 'https://estadisticas.daizansoriano.com/';
+    _paq.push(['setTrackerUrl', u + 'matomo.php']);
+    _paq.push(['setSiteId', '2']);
+    var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+    g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+  })();
+</script>
+<noscript><img referrerpolicy="no-referrer-when-downgrade" src="https://estadisticas.daizansoriano.com/matomo.php?idsite=2&amp;rec=1" style="border:0" alt="" width="1" height="1"></noscript>
+{%- endif -%}
