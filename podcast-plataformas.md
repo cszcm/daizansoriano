@@ -2,6 +2,7 @@
 layout: default
 title: "Plataformas de podcast"
 permalink: /podcast-plataformas/
+description: "Dónde escuchar el podcast de Daizan Soriano sobre meditación zen y budismo Soto Zen: Spotify, Apple Podcasts, Podimo, iVoox y YouTube Music."
 ---
 
 <section class="post">

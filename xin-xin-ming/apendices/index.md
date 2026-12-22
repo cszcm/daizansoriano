@@ -2,6 +2,7 @@
 layout: default
 title: "Xin Xin Ming · Apéndices"
 permalink: /xin-xin-ming/apendices/
+description: "Apéndices del libro Xin Xin Ming de Daizan Soriano: ficha técnica, dedicatoria, agradecimientos, traducción completa, glosario y bibliografía."
 ---
 
 <section class="archive">

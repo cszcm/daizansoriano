@@ -2,6 +2,7 @@
 layout: default
 title: "Xin Xin Ming · Versos"
 permalink: /xin-xin-ming/versos/
+description: "Los 73 versos del Xin Xin Ming, «Confianza en la mente original», el poema de Sengcan, cada uno con su comentario de Daizan Soriano."
 ---
 
 <section class="archive">
