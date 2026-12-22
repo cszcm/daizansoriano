@@ -68,7 +68,7 @@
 <meta name="robots" content="{{ page.robots }}" />
 {% elsif page.layout == 'post' or page.layout == 'podcast' %}
 <meta name="robots" content="index,follow,max-image-preview:large" />
-{% elsif page.url == '/404.html' %}
+{% elsif page.url == '/404.html' or page.url == '/error/404.html' %}
 <meta name="robots" content="noindex,follow" />
 {% else %}
 <meta name="robots" content="index,follow" />
