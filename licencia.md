@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Licencia"
+description: "Licencias del sitio de Daizan Soriano: código bajo MIT y contenidos bajo Creative Commons."
 permalink: /licencia/
 ---
 

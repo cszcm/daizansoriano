@@ -4,6 +4,8 @@ title: "Buscar"
 description: "Buscador interno de artículos, podcast y páginas del sitio de Daizan Soriano."
 permalink: /buscar/
 search_exclude: true
+robots: noindex,follow
+sitemap: false
 ---
 
 <section class="section-heading">
