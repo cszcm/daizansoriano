@@ -64,6 +64,10 @@ sass:
   style: compressed
 defaults:
   - scope:
+      path: "google5f8452235058e12b.html"
+    values:
+      sitemap: false
+  - scope:
       path: ""
     values:
       image: /assets/daizan.jpg
