@@ -51,27 +51,28 @@
 <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}?v={{ site.pwa_sw_version | default: 'v1' }}" />
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}" />
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }} Podcast" href="{{ '/podcast/feed.xml' | relative_url }}" />
-{% seo %}
-{% assign meta_image = page.image | default: site.image | default: '/assets/daizan.jpg' %}
-{% if meta_image contains '://' %}
-  {% assign meta_image_abs = meta_image %}
+{% comment %}
+  jekyll-seo-tag genera title, description, canonical, Open Graph y Twitter.
+  En entradas y episodios su JSON-LD (BlogPosting) se descarta: los layouts
+  post y podcast publican su propio Article/PodcastEpisode, más completo.
+{% endcomment %}
+{% capture seo_tags %}{% seo %}{% endcapture %}
+{% if page.layout == 'post' or page.layout == 'podcast' %}
+{% assign seo_before_jsonld = seo_tags | split: '<script type="application/ld+json">' | first %}
+{% assign seo_after_jsonld = seo_tags | split: '</script>' | last %}
+{{ seo_before_jsonld }}{{ seo_after_jsonld }}
 {% else %}
-  {% assign meta_image_abs = meta_image | absolute_url %}
+{{ seo_tags }}
 {% endif %}
-{% assign page_description = page.description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | strip_newlines | replace: '&#8230;', '...' | split: '[' | first | replace: '  ', ' ' | strip %}
-{% if page.layout == 'post' %}
-<meta name="robots" content="index,follow,max-image-preview:large" />
-{% elsif page.layout == 'podcast' %}
+{% if page.robots %}
+<meta name="robots" content="{{ page.robots }}" />
+{% elsif page.layout == 'post' or page.layout == 'podcast' %}
 <meta name="robots" content="index,follow,max-image-preview:large" />
 {% elsif page.url == '/404.html' %}
 <meta name="robots" content="noindex,follow" />
 {% else %}
 <meta name="robots" content="index,follow" />
 {% endif %}
-<meta property="og:image" content="{{ meta_image_abs }}" />
-<meta name="twitter:image" content="{{ meta_image_abs }}" />
-<meta name="twitter:description" content="{{ page_description | escape }}" />
-<meta name="twitter:card" content="summary_large_image" />
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
