@@ -5,6 +5,8 @@ description: "Licencias del sitio de Daizan Soriano: código bajo MIT y contenid
 permalink: /licencia/
 ---
 
+# Licencia
+
 ## Código del sitio
 
 El código de esta web (plantillas, estilos y scripts del repositorio) se publica bajo licencia [MIT]({{ '/LICENSE' | relative_url }}).

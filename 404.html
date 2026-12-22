@@ -1,26 +1,49 @@
 ---
 layout: default
-title: "Redirigiendo..."
+title: "Página no encontrada"
+description: "La página que buscas no existe o ha cambiado de dirección."
 permalink: /404.html
+sitemap: false
+search_exclude: true
 ---
 
-<section class="archive" aria-live="polite">
+<section class="archive">
+  <p class="post-meta">Error 404</p>
   <h1>Página no encontrada</h1>
-  <p>Te redirigimos al inicio automáticamente.</p>
-  <p>Si no ocurre en unos segundos, pulsa <a href="{{ '/' | relative_url }}">aquí</a>.</p>
+  <p>La página que buscas no existe o ha cambiado de dirección. Puedes buscarla o seguir por alguna de las secciones del sitio.</p>
+
+  <form class="search-page-form" action="{{ '/buscar/' | relative_url }}" method="get" role="search">
+    <label class="search-label" for="notfound-search-input">Buscar en el sitio</label>
+    <div class="search-form-row">
+      <input
+        class="search-input"
+        id="notfound-search-input"
+        name="q"
+        type="search"
+        inputmode="search"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="Ejemplo: zazen, xin xin ming, impermanencia"
+      />
+      <button class="pill is-filled" type="submit">Buscar</button>
+    </div>
+  </form>
+
+  <p>
+    <a class="pill" href="{{ '/' | relative_url }}">Inicio</a>
+    <a class="pill" href="{{ '/archive/' | relative_url }}">Archivo</a>
+    <a class="pill" href="{{ '/podcast/' | relative_url }}">Podcast</a>
+    <a class="pill" href="{{ '/xin-xin-ming/' | relative_url }}">Xin Xin Ming</a>
+    <a class="pill" href="{{ '/categorias/' | relative_url }}">Categorías</a>
+  </p>
 </section>
 
-<meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
-<link rel="canonical" href="{{ '/' | absolute_url }}">
 <script>
   (function () {
-    var home = "{{ '/' | relative_url }}";
-    if (window.location.pathname === home) {
-      return;
-    }
-    window.location.replace(home);
+    var input = document.getElementById('notfound-search-input');
+    if (!input) return;
+    var words = window.location.pathname.split('/').pop() || window.location.pathname.split('/').filter(Boolean).pop() || '';
+    try { words = decodeURIComponent(words); } catch (error) { /* deja el texto tal cual */ }
+    input.value = words.replace(/\.html?$/, '').replace(/[-_]+/g, ' ').trim();
   })();
 </script>
-<noscript>
-  <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
-</noscript>

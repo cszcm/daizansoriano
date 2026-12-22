@@ -5,7 +5,7 @@ description: "Cómo se tratan los datos personales en daizansoriano.com: lista d
 permalink: /privacidad/
 ---
 
-## Privacidad
+# Privacidad
 
 ### Quién es responsable de tus datos
 
