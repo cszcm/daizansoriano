@@ -4,6 +4,8 @@ xxm_order: 8
 source_file: "Section0008.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/cuando-cesan-las-palabras-y-el-sobrepensamiento/
+robots: noindex,follow
+sitemap: false
 ---
 > Cuando cesan las palabras y el sobrepensamiento,
 > no hay lugar donde no haya claridad.

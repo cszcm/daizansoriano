@@ -1,4 +1,7 @@
 ---
+xxm_verse: "02"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/02/
+sitemap: false
 layout: podcast
 title: "02. Cuando no aparece el apego ni el rechazo"
 date: 2024-01-25 10:56:41 +0000

@@ -4,6 +4,8 @@ xxm_order: 14
 source_file: "Section0014.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/ganar-y-perder-correcto-e-incorrecto/
+robots: noindex,follow
+sitemap: false
 ---
 > Ganar y perder, correcto e incorrecto…
 > suéltalos de una vez.

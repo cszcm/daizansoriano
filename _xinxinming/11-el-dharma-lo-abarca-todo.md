@@ -4,6 +4,8 @@ xxm_order: 11
 source_file: "Section0011.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/el-dharma-lo-abarca-todo/
+robots: noindex,follow
+sitemap: false
 ---
 > El Dharma lo abarca todo,
 > no es fácil ni difícil.

@@ -1,4 +1,7 @@
 ---
+xxm_verse: "06"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/06/
+sitemap: false
 layout: podcast
 title: "06. Si no comprendes el principio profundo"
 date: 2024-09-27 12:10:37 +0000

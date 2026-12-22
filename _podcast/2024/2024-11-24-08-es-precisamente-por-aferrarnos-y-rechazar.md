@@ -1,4 +1,7 @@
 ---
+xxm_verse: "08"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/08/
+sitemap: false
 layout: podcast
 title: "08. Es precisamente por aferrarnos y rechazar"
 date: 2024-11-24 20:20:00 +0000

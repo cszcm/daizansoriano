@@ -4,6 +4,8 @@ xxm_order: 10
 source_file: "Section0010.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/la-ecuanimidad-se-puede-desvanecer-con-las-circunstancias/
+robots: noindex,follow
+sitemap: false
 ---
 > La ecuanimidad se puede desvanecer con las circunstancias.
 > Persiguiendo las circunstancias nos perdemos en la confusión.

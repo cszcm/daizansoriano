@@ -1,4 +1,7 @@
 ---
+xxm_verse: "03"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/03/
+sitemap: false
 layout: podcast
 title: "03. Si aparece la más mínima diferencia"
 date: 2024-02-07 10:33:36 +0000

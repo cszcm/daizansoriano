@@ -1,4 +1,7 @@
 ---
+xxm_verse: "01"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/01/
+sitemap: false
 layout: podcast
 title: "01. La realización del Gran Despertar no es difícil."
 date: 2024-01-23 11:17:53 +0000

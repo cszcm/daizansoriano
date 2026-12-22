@@ -1,4 +1,7 @@
 ---
+xxm_verse: "05"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/05/
+sitemap: false
 layout: podcast
 title: "05. El conflicto entre lo que aceptas y lo que rechazas"
 date: 2024-03-04 10:55:00 +0000

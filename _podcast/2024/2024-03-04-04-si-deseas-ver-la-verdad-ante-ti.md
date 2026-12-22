@@ -1,4 +1,7 @@
 ---
+xxm_verse: "04"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/04/
+sitemap: false
 layout: podcast
 title: "04. Si deseas ver la verdad ante ti"
 date: 2024-03-04 09:50:00 +0000

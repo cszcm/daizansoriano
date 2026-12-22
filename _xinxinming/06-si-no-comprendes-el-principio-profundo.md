@@ -4,6 +4,8 @@ xxm_order: 6
 source_file: "Section0006.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/si-no-comprendes-el-principio-profundo/
+robots: noindex,follow
+sitemap: false
 ---
 > Si no comprendes el principio profundo,
 > te esfuerzas en vano en buscar la quietud.

@@ -4,6 +4,8 @@ xxm_order: 12
 source_file: "Section0012.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/aferrarse-a-los-pensamientos-nos-aleja-de-la-realidad/
+robots: noindex,follow
+sitemap: false
 ---
 > Aferrarse a los pensamientos nos aleja de la realidad,
 > la mente se oscurece y se hunde en lo indeseable.

@@ -4,6 +4,8 @@ xxm_order: 16
 source_file: "Section0016.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/cuando-las-dudas-se-disipan-por-completo/
+robots: noindex,follow
+sitemap: false
 ---
 > Cuando las dudas se disipan por completo,
 > la confianza se vuelve serena y armoniosa.

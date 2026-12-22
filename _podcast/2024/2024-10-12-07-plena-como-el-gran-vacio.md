@@ -1,4 +1,7 @@
 ---
+xxm_verse: "07"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/07/
+sitemap: false
 layout: podcast
 title: "07. Plena como el gran vacío"
 date: 2024-10-12 09:00:58 +0000

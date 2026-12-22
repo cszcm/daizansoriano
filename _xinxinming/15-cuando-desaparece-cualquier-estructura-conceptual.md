@@ -4,6 +4,8 @@ xxm_order: 15
 source_file: "Section0015.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/cuando-desaparece-cualquier-estructura-conceptual/
+robots: noindex,follow
+sitemap: false
 ---
 > Cuando desaparece cualquier estructura conceptual,
 > la verdad última no puede ser atrapada con palabras.

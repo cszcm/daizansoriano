@@ -4,6 +4,8 @@ xxm_order: 7
 source_file: "Section0007.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/intentar-detener-el-movimiento-solo-lo-intensifica-aun-mas/
+robots: noindex,follow
+sitemap: false
 ---
 > Intentar detener el movimiento solo lo intensifica aún más.
 > Cuando el movimiento cesa, la calma regresa.

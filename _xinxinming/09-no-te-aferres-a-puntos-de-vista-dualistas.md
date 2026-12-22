@@ -4,6 +4,8 @@ xxm_order: 9
 source_file: "Section0009.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/no-te-aferres-a-puntos-de-vista-dualistas/
+robots: noindex,follow
+sitemap: false
 ---
 > No te aferres a puntos de vista dualistas,
 > actúa con cuidado y no los persigas.

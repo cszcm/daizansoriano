@@ -4,6 +4,8 @@ xxm_order: 18
 source_file: "Section0018.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/lo-infinitamente-pequeno-es-identico-a-lo-infinitamente-grande/
+robots: noindex,follow
+sitemap: false
 ---
 > Lo infinitamente pequeño es idéntico a lo infinitamente grande,
 > cuando se olvidan los límites y se disuelven las fronteras.

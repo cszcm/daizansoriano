@@ -4,6 +4,8 @@ xxm_order: 17
 source_file: "Section0017.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/para-vivir-instantaneamente-en-armonia-con-ello/
+robots: noindex,follow
+sitemap: false
 ---
 > Para vivir instantáneamente en armonía con ello,
 > basta decir: no dos.

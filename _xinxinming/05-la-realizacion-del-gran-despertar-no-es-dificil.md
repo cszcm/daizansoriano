@@ -4,6 +4,8 @@ xxm_order: 5
 source_file: "Section0005.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/la-realizacion-del-gran-despertar-no-es-dificil/
+robots: noindex,follow
+sitemap: false
 ---
 > La realización del Gran Despertar no es difícil,
 > tan solo evita el apego y el rechazo.

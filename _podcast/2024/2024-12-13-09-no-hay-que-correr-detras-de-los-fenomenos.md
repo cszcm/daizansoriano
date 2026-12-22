@@ -1,4 +1,7 @@
 ---
+xxm_verse: "09"
+canonical_url: https://daizansoriano.com/xin-xin-ming/verso/09/
+sitemap: false
 layout: podcast
 title: "09. No hay que correr detrás de los fenómenos"
 date: 2024-12-13 08:22:31 +0000

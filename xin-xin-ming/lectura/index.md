@@ -2,6 +2,9 @@
 layout: default
 title: "Xin Xin Ming · Lectura seguida"
 permalink: /xin-xin-ming/lectura/
+description: "Lectura continua del Xin Xin Ming con todos los versos y comentarios de Daizan Soriano en una sola página."
+robots: noindex,follow
+sitemap: false
 ---
 
 <section class="archive">

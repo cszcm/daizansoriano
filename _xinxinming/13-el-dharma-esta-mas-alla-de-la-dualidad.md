@@ -4,6 +4,8 @@ xxm_order: 13
 source_file: "Section0013.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/el-dharma-esta-mas-alla-de-la-dualidad/
+robots: noindex,follow
+sitemap: false
 ---
 > El Dharma está más allá de la dualidad,
 > pero los ilusos lo convierten en objeto de apego.

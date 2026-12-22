@@ -29,6 +29,16 @@ layout: default
     {{ content }}
   </div>
 
+  {% assign verse_episode = nil %}
+  {% for episode in site.podcast %}
+    {% if episode.xxm_verse == page.verse_id %}{% assign verse_episode = episode %}{% break %}{% endif %}
+  {% endfor %}
+  {% if verse_episode %}
+    <p>
+      <a class="pill" href="{{ verse_episode.url | relative_url }}">Escucha el comentario de este verso en el podcast</a>
+    </p>
+  {% endif %}
+
   {% if site.xinxinming_meta.buy_url %}
     <p>
       <a

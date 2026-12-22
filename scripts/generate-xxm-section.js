@@ -285,6 +285,9 @@ function buildSectionFrontMatter({ title, order, sourceFile, permalink }) {
     `source_file: "${escapeDoubleQuotes(sourceFile)}"`,
     `xxm_is_appendix: ${isAppendixOrder(order)}`,
     `permalink: ${permalink}`,
+    // Los capítulos con comentarios repiten el texto de varios versos; la versión
+    // canónica de cada comentario es la página del verso.
+    ...(isAppendixOrder(order) ? [] : ['robots: noindex,follow', 'sitemap: false']),
     '---',
     ''
   ].join('\n');

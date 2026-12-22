@@ -4,6 +4,8 @@ xxm_order: 19
 source_file: "Section0019.md"
 xxm_is_appendix: false
 permalink: /xin-xin-ming/si-puedes-ser-asi/
+robots: noindex,follow
+sitemap: false
 ---
 > Si puedes ser así,
 > no hay motivo para inquietarse por el resultado.
