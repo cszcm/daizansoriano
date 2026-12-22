@@ -29,7 +29,7 @@ El _Xìn Xīn Míng_ ha sido una presencia constante en mi vida desde que empec�
 
 En este libro, cada verso y su comentario han sido escritos de forma independiente, de modo que se pueda abrir por cualquier página y encontrar en cada lectura un espejo vivo que dialogue con la experiencia personal de cada momento. No es necesario seguir un orden lineal: cada verso es una puerta abierta a la confianza en la naturaleza original.
 
-Las siguientes palabras de Dogen Zenji, en el _Shobogenzo Zuimonki_, me han alentado para compartir mis reflexiones en este libro:
+Las siguientes palabras de Dōgen Zenji, en el _Shobogenzo Zuimonki_, me han alentado para compartir mis reflexiones en este libro:
 
 > _No hace falta escribir poesía para expresar lo que se siente con el corazón. No hace falta ser un literato para escribir sobre el Dharma. Si queréis escribir textos sobre el Dharma, no tratéis de escribir de acuerdo con las reglas de la literatura ni de la retórica, no penséis en las rimas ni en ningún otro fenómeno lingüístico. Dejad que el lenguaje y el estilo se desarrollen por ellos mismos. Lo único importante es escribir detalladamente la verdad que queréis expresar._
 
@@ -98,7 +98,7 @@ Entre los paralelismos con el _Tao Te Ching_ destacan:
 
 ### Influencia y legado
 
-Desde sus orígenes, el _Xìn Xīn Míng_ ha sido una fuente de inspiración tanto para estudiosos del budismo como para practicantes. Comentado y transmitido de generación en generación, ha dejado una huella indeleble en figuras clave del budismo zen como Keizan Jokin, Dogen Zenji y numerosos maestros contemporáneos.
+Desde sus orígenes, el _Xìn Xīn Míng_ ha sido una fuente de inspiración tanto para estudiosos del budismo como para practicantes. Comentado y transmitido de generación en generación, ha dejado una huella indeleble en figuras clave del budismo zen como Keizan Jokin, Dōgen Zenji y numerosos maestros contemporáneos.
 
 El poema sigue siendo un faro luminoso para quienes buscan una vía directa hacia el despertar. Su lenguaje, despojado de artificios, sigue tocando el corazón de la práctica, recordándonos que la naturaleza original está siempre disponible aquí y ahora, y que el verdadero camino consiste simplemente en confiar, soltar y ser.
 

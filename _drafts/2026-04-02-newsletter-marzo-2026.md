@@ -22,7 +22,7 @@ Hola,
 
 Comparto contigo las publicaciones que he ido añadiendo al blog durante el mes de marzo.
 
-Han sido semanas en las que han convivido varias direcciones muy relacionadas entre sí: la alegría de compartir un nuevo libro, la grabación de su presentación, una reflexión sobre el descanso en la práctica, una nueva aproximación a uno de los textos más importantes de Dogen y una mirada al sufrimiento contemporáneo a partir de la obra de Gabor Maté.
+Han sido semanas en las que han convivido varias direcciones muy relacionadas entre sí: la alegría de compartir un nuevo libro, la grabación de su presentación, una reflexión sobre el descanso en la práctica, una nueva aproximación a uno de los textos más importantes de Dōgen y una mirada al sufrimiento contemporáneo a partir de la obra de Gabor Maté.
 
 ### 1. Camino Medio: nuevo libro
 
@@ -53,7 +53,7 @@ https://daizansoriano.com/presentacion-del-libro-camino-medio/
 
 ### 4. Genjokoan
 
-A finales de mes compartí una reescritura contemporánea del _Genjokoan_ de Dogen, acompañada de notas para la lectura y la práctica.
+A finales de mes compartí una reescritura contemporánea del _Genjokoan_ de Dōgen, acompañada de notas para la lectura y la práctica.
 
 Es un texto al que vuelvo una y otra vez, y esta versión nace del deseo de ofrecer una puerta de entrada más cercana, sin perder la profundidad ni la extrañeza del original.
 

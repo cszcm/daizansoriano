@@ -14,7 +14,7 @@ En zazen, emerge naturalmente una percepción profunda de la realidad. Lo peque�
 
 Esta experiencia de interpenetración se despliega en _samadhi_: un estado donde las fronteras entre uno mismo y el mundo se disuelven, donde ya no hay un adentro ni un afuera separados. Al «olvidar» los límites —es decir, al no fijar la atención en ellos—  permitimos que la unidad subyacente se manifieste de forma viva. Así, lo pequeño contiene lo grande, y lo grande se refleja plenamente en lo pequeño, sin conflicto ni separación.
 
-Dogen expresa esta verdad de manera poética en el _Genjokoan_[](#nota26):
+Dōgen expresa esta verdad de manera poética en el _Genjokoan_[](#nota26):
 
 > «Cuando el ser humano realiza el despertar es como el reflejo de luna en el agua. La luna se refleja en el agua pero no se moja, el agua no se agita por este reflejo.
 >
@@ -48,7 +48,7 @@ Cada instante se despliega como ser y no-ser entrelazados: nacer y desaparecer, 
 
 En la práctica de zazen, esta unidad más allá de los opuestos se encarna. Sentarse no es buscar afirmar el yo ni disolverlo en la nada. No se trata de alcanzar un estado de «ser algo» ni de «no ser nada». Zazen es simplemente estar, más allá de toda categoría, en la frescura del instante en que ser y no-ser se reflejan mutuamente.
 
-El maestro Dogen expresa esta experiencia con la frase «shinjin datsuraku» —«abandono de cuerpo y mente»—, señalando el acto de soltar completamente todas las fijaciones: soltar las ideas sobre el cuerpo y la mente, sobre el ser y el no-ser, sobre la práctica y la realización. No es aniquilación, ni indiferencia, sino un dejar caer espontáneo, natural, en el que la existencia se vive tal cual es, libre de los esquemas conceptuales que la fragmentan.
+El maestro Dōgen expresa esta experiencia con la frase «shinjin datsuraku» —«abandono de cuerpo y mente»—, señalando el acto de soltar completamente todas las fijaciones: soltar las ideas sobre el cuerpo y la mente, sobre el ser y el no-ser, sobre la práctica y la realización. No es aniquilación, ni indiferencia, sino un dejar caer espontáneo, natural, en el que la existencia se vive tal cual es, libre de los esquemas conceptuales que la fragmentan.
 
 Cuando cesa la lucha por afirmar o negar, se revela una libertad más allá del pensamiento: una intimidad profunda, no fabricada, con todo lo que es.
 

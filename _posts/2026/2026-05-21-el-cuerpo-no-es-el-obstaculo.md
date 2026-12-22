@@ -20,7 +20,7 @@ Nuestra tendencia inconscientemente es a pensar que el cuerpo pertenece al ámbi
 
 La práctica de zazen apunta en una dirección completamente distinta.
 
-Dogen insistió una y otra vez en que el despertar no es una comprensión puramente intelectual, sino una realización encarnada. No practicamos a pesar del cuerpo. No utilizamos el cuerpo como un simple vehículo para alcanzar otra cosa.
+Dōgen insistió una y otra vez en que el despertar no es una comprensión puramente intelectual, sino una realización encarnada. No practicamos a pesar del cuerpo. No utilizamos el cuerpo como un simple vehículo para alcanzar otra cosa.
 
 Practicamos en este cuerpo, con este cuerpo, como este cuerpo.
 
@@ -92,7 +92,7 @@ Esta respiración irregular.
 
 Este momento exacto, que no necesita parecerse a ningún otro.
 
-Dogen escribió que estudiar la vía del Buda es estudiarse a uno mismo.
+Dōgen escribió que estudiar la vía del Buda es estudiarse a uno mismo.
 
 Y estudiarse a uno mismo, en la práctica del budismo Soto Zen, comienza precisamente aquí: en este cuerpo que respira, que siente, que cambia, que envejece y que está vivo.
 

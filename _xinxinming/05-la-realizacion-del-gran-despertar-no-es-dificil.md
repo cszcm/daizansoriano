@@ -8,7 +8,7 @@ permalink: /xin-xin-ming/la-realizacion-del-gran-despertar-no-es-dificil/
 > La realización del Gran Despertar no es difícil,
 > tan solo evita el apego y el rechazo.
 
-¿Qué es el Gran Despertar? El maestro Dogen Zenji escribió: «Los ojos son horizontales, la nariz vertical». Aquí y ahora, justo bajo tus pies lo tienes disponible. Para acceder tan solo tienes que desprenderte del yo y lo mío, shin jin datsu raku[](#nota1), en palabras de Dogen Zenji. Necesitamos desprendernos de nuestra percepción ilusoria y aprender a percibir más allá de todo condicionamiento, más allá de los conceptos y de las palabras con las que describimos y recreamos el mundo instante tras instante.
+¿Qué es el Gran Despertar? El maestro Dōgen Zenji escribió: «Los ojos son horizontales, la nariz vertical». Aquí y ahora, justo bajo tus pies lo tienes disponible. Para acceder tan solo tienes que desprenderte del yo y lo mío, shin jin datsu raku[](#nota1), en palabras de Dōgen Zenji. Necesitamos desprendernos de nuestra percepción ilusoria y aprender a percibir más allá de todo condicionamiento, más allá de los conceptos y de las palabras con las que describimos y recreamos el mundo instante tras instante.
 
 ¿Cómo acceder a esta percepción no condicionada por los constructos mentales? El segundo verso no deja lugar a dudas, «Tan solo evita el apego y el rechazo». Si me observo atentamente tomo conciencia de que el movimiento interno de atracción y rechazo se produce automáticamente. Rechazo lo que juzgo desagradable y me apego a lo que considero agradable. Se puede manifestar en un diálogo interno del tipo: «Tengo sobrepeso… Qué comida tan apetitosa… Soy un ignorante… tengo que leer más…».
 
@@ -25,7 +25,7 @@ La práctica de la atención plena nos permite observar este proceso con todo de
 
 Gracias a la ecuanimidad que nos proporciona la práctica de zazen, la polarización amor-odio, apego-rechazo y cualquier otra dicotomía se disuelve. Desde este estado de apertura ecuánime podemos experimentar las cosas tal cual son para que la naturaleza luminosa de la realidad surja naturalmente. Para ello debemos adoptar una aptitud de apertura, sin tomar partido ni por ni contra, aceptando incondicionalmente cualquier contenido que esté surgiendo en nuestro campo de experiencia.
 
-Como dijo el maestro Eihei Dogen[](#nota2):
+Como dijo el maestro Eihei Dōgen[](#nota2):
 
 Tened abiertas las manos y toda la arena del desierto pasará por ellas.
 

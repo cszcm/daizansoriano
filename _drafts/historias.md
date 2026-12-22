@@ -35,7 +35,7 @@ Esa necesidad de gritar "yo no soy así" o "yo tengo razón" nace de una imagen 
 
 Por eso la respuesta del maestro nos descoloca. Donde nosotros sentimos una urgencia desesperada por salvar nuestro nombre, él no añade nada. No es que tenga un autocontrol sobrehumano; es que no opera desde esa estructura. No hay un «yo» que necesite ser validado por los demás.
 
-En la enseñanza de Eihei Dogen, esto se vuelve concreto. No hay una separación entre lo que ocurre y quien lo vive. Solo existe esto.
+En la enseñanza de Eihei Dōgen, esto se vuelve concreto. No hay una separación entre lo que ocurre y quien lo vive. Solo existe esto.
 
     Cuidar de un niño es cuidar de un niño.
 

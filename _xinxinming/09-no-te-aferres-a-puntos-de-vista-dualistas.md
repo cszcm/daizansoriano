@@ -32,7 +32,7 @@ Se trata de soltar la compulsión, de clasificar cada experiencia como buena o m
 
 La Realidad no puede ser capturada por el lenguaje. Al utilizar el lenguaje para representar la realidad nos obliga a expresarnos en términos de unidad y dualidad. Sin una, la otra no puede existir, la verdadera unidad no se limita a negar la dualidad: la abarca y la trasciende. Si nos aferramos a la idea de unidad como opuesta a la dualidad, seguimos atrapados en una forma de pensamiento fragmentado. La verdadera comprensión no consiste en elegir entre una y otra, sino en ver que ambas son expresiones de una misma realidad.
 
-¿Cómo podemos aplicar esto a nuestra práctica? El maestro Dogen Zenji nos ofrece una clave fundamental en el _Fukanzazengi_[](#nota20):
+¿Cómo podemos aplicar esto a nuestra práctica? El maestro Dōgen Zenji nos ofrece una clave fundamental en el _Fukanzazengi_[](#nota20):
 
 > «Para hacer zazen conviene un espacio silencioso. Come y bebe sobriamente. Despréndete de cualquier compromiso y abandona toda preocupación. No pienses: esto está bien, esto está mal. No tomes partido ni a favor ni en contra. Detén todo movimiento de tu mente consciente. No juzgues los pensamientos que aparecen. No cultives expectativas. No tengas ningún deseo de llegar a ser Buda».
 
@@ -40,7 +40,7 @@ Estas palabras nos muestran que la práctica no consiste en elegir un lado, sino
 
 Al no tomar partido «ni por ni contra», con una mente abierta y flexible, podemos experimentar la unidad dentro de la diversidad y reconocer en la diversidad la unidad esencial de todas las cosas. Lo que a simple vista parecen opuestos —bien y mal, luz y sombra, vacío y forma—  no son más que diferentes manifestaciones de la misma realidad interdependiente.
 
-El propio Dogen, al regresar de China tras recibir la transmisión del Dharma, fue preguntado sobre qué traía consigo. En lugar de volver cargado de sutras, como era costumbre entre los monjes de su tiempo, respondió:
+El propio Dōgen, al regresar de China tras recibir la transmisión del Dharma, fue preguntado sobre qué traía consigo. En lugar de volver cargado de sutras, como era costumbre entre los monjes de su tiempo, respondió:
 
 «He vuelto con las manos vacías, pero con una mente abierta y flexible».
 
@@ -57,7 +57,7 @@ En el budismo Mahayana, y en particular en el _Sutra del Diamante_, se habla de 
 
 En la mente unificada, no hay una búsqueda de lo placentero ni un rechazo de lo desagradable, porque ambas tendencias surgen del apego a una idea del «yo» que se enfrenta a la realidad como si fuera algo separado de ella. En la vida cotidiana, esta ilusión de separación nos lleva al sufrimiento al crear expectativas y resistencias innecesarias. Observar cómo estas tendencias emergen y se disuelven en la práctica es parte esencial del camino.
 
-La mente unificada es la actualización viviente de la vacuidad, tal como la enseña el _Sutra del Corazón_: «La forma es vacío y el vacío es forma». No significa una mente en blanco o una pasividad sin dirección, sino una claridad sin obstrucciones, como un espejo que refleja sin distorsionar. En el _Shobogenzo Ikka Myoju_[](#nota19), Dogen afirma:
+La mente unificada es la actualización viviente de la vacuidad, tal como la enseña el _Sutra del Corazón_: «La forma es vacío y el vacío es forma». No significa una mente en blanco o una pasividad sin dirección, sino una claridad sin obstrucciones, como un espejo que refleja sin distorsionar. En el _Shobogenzo Ikka Myoju_[](#nota19), Dōgen afirma:
 
 «El universo entero es una perla brillante».
 
