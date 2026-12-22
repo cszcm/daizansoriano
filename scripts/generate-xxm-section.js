@@ -290,10 +290,24 @@ function buildSectionFrontMatter({ title, order, sourceFile, permalink }) {
   ].join('\n');
 }
 
+// SEO title: "Xin Xin Ming, verso N: <inicio del verso>", cortado en ~70 caracteres.
+// La cabecera visible y el listado siguen mostrando "Verso NN" (verse_id).
+function buildVerseTitle(verseNo, verseText) {
+  const maxLength = 70;
+  let text = verseText.split(' / ').map((line) => line.trim()).filter(Boolean).join(' ');
+  if (text.length > maxLength) {
+    const cut = text.slice(0, maxLength);
+    text = cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:.]+$/, '') + '…';
+  } else {
+    text = text.replace(/[\s,;:]+$/, '');
+  }
+  return `Xin Xin Ming, verso ${verseNo}: ${text}`;
+}
+
 function buildVerseFrontMatter({ verseId, verseNo, verseText, permalink }) {
   return [
     '---',
-    `title: "Verso ${verseId}"`,
+    `title: "${escapeDoubleQuotes(buildVerseTitle(verseNo, verseText))}"`,
     `verse_id: "${verseId}"`,
     `verse_no: ${verseNo}`,
     `verse_text: "${escapeDoubleQuotes(verseText)}"`,

@@ -19,7 +19,7 @@ permalink: /xin-xin-ming/lectura/
   {% assign versos = site.xinxinming_versos | sort: "verse_no" %}
   {% for verso in versos %}
     <article class="post-card" id="v{{ verso.verse_id }}">
-      <h3><a href="{{ verso.url | relative_url }}">{{ verso.title }}</a></h3>
+      <h3><a href="{{ verso.url | relative_url }}">Verso {{ verso.verse_id }}</a></h3>
       <div class="post-content">
         {{ verso.content | markdownify }}
       </div>

@@ -49,7 +49,7 @@ image: /assets/images/2025/portada_xinxinming.png
       {% for verso in versos limit: 6 %}
         <article class="post-card post-card--linked">
           <a class="post-card__link" href="{{ verso.url | relative_url }}">
-            <h3>{{ verso.title }}</h3>
+            <h3>Verso {{ verso.verse_id }}</h3>
             <p>{{ verso.verse_text | truncate: 170 }}</p>
           </a>
         </article>
