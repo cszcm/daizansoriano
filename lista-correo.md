@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Newsletter de meditacion zen"
-description: "Suscripcion por correo para recibir nuevas reflexiones, articulos y episodios de audio de Daizan Soriano."
+title: "Newsletter de meditación zen"
+description: "Suscripción por correo para recibir nuevas reflexiones, artículos y episodios de audio de Daizan Soriano."
 permalink: /lista-correo/
 image: /assets/daizan.jpg
 ---

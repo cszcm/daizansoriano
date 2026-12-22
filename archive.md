@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Archivo de articulos y podcast"
-description: "Archivo cronologico de articulos, audios y publicaciones de Daizan Soriano sobre meditacion zen y Dharma."
+title: "Archivo de artículos y podcast"
+description: "Archivo cronológico de artículos, audios y publicaciones de Daizan Soriano sobre meditación zen y Dharma."
 permalink: /archive/
 ---
 
@@ -9,7 +9,7 @@ permalink: /archive/
   <header class="section-heading">
     <p class="post-meta">Archivo</p>
     <h1 class="post-title">Archivo de publicaciones</h1>
-    <p class="post-subtitle">Explora en orden cronologico los articulos del blog, los episodios de audio y las piezas recuperadas del archivo antiguo.</p>
+    <p class="post-subtitle">Explora en orden cronológico los artículos del blog, los episodios de audio y las piezas recuperadas del archivo antiguo.</p>
   </header>
   {% include content-filter-controls.html %}
   {% assign archive_items = site.archivo_recuperado | sort: "date" | reverse %}

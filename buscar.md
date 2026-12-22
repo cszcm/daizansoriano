@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Buscar"
-description: "Buscador interno de articulos, podcast y paginas del sitio de Daizan Soriano."
+description: "Buscador interno de artículos, podcast y páginas del sitio de Daizan Soriano."
 permalink: /buscar/
 search_exclude: true
 ---
@@ -9,7 +9,7 @@ search_exclude: true
 <section class="section-heading">
   <p class="post-meta">Buscar</p>
   <h1 class="post-title">Buscador interno</h1>
-  <p class="post-subtitle">Encuentra articulos, audios y paginas del sitio por tema, concepto o titulo.</p>
+  <p class="post-subtitle">Encuentra artículos, audios y páginas del sitio por tema, concepto o título.</p>
 </section>
 
 <section class="search-page" data-search-page>
@@ -70,8 +70,8 @@ search_exclude: true
 
     function formatTypeLabel(type) {
       if (type === 'podcast') return 'Podcast';
-      if (type === 'pagina') return 'Pagina';
-      return 'Articulo';
+      if (type === 'pagina') return 'Página';
+      return 'Artículo';
     }
 
     function formatDate(dateValue) {

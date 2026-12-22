@@ -1,34 +1,34 @@
 ---
 layout: default
-title: "Entrevistas sobre meditacion zen y budismo"
-description: "Archivo de entrevistas, conversaciones y apariciones en medios de Daizan Soriano sobre meditacion zen y budismo Soto Zen."
+title: "Entrevistas sobre meditación zen y budismo"
+description: "Archivo de entrevistas, conversaciones y apariciones en medios de Daizan Soriano sobre meditación zen y budismo Soto Zen."
 permalink: /entrevistas/
 image: /assets/daizan.jpg
 ---
 
 <section class="archive">
   <header class="section-heading">
-    <p class="post-meta">Archivo tematico</p>
+    <p class="post-meta">Archivo temático</p>
     <h1 class="post-title">Entrevistas</h1>
     <p class="post-subtitle">Conversaciones, entrevistas y apariciones en medios recuperadas en el sitio actual.</p>
   </header>
 
   <article>
     <p class="post-meta">Archivo recuperado · Entrevista</p>
-    <h2><a href="{{ '/entrevistas/entrevista-samuel-soriano-instructor-meditacion-zen/' | relative_url }}">Entrevista a Samuel Soriano, instructor de meditacion zen</a></h2>
-    <p>Entrevista recuperada desde caminomedio.org sobre la practica zen en Alicante, el recorrido de Daizan Soriano y su experiencia en la Via.</p>
+    <h2><a href="{{ '/entrevistas/entrevista-samuel-soriano-instructor-meditacion-zen/' | relative_url }}">Entrevista a Samuel Soriano, instructor de meditación zen</a></h2>
+    <p>Entrevista recuperada desde caminomedio.org sobre la práctica zen en Alicante, el recorrido de Daizan Soriano y su experiencia en la Vía.</p>
   </article>
 
   <article>
     <p class="post-meta">Archivo recuperado · Entrevista</p>
     <h2><a href="{{ '/entrevistas/encuentro-en-silenciarte21/' | relative_url }}">Encuentro en Silenciarte21</a></h2>
-    <p>Ficha de archivo sobre un encuentro con Pedro, creador de Silenciarte21, previo a un retiro de introduccion al zen en Gran Canaria.</p>
+    <p>Ficha de archivo sobre un encuentro con Pedro, creador de Silenciarte21, previo a un retiro de introducción al zen en Gran Canaria.</p>
   </article>
 
   <article>
     <p class="post-meta">Archivo recuperado · Entrevista</p>
     <h2><a href="{{ '/entrevistas/entrevista-en-conconciencia-com/' | relative_url }}">Entrevista en conconciencia.com</a></h2>
-    <p>Ficha de archivo sobre la entrevista realizada por Inaki Calvo para conconciencia.com, recuperada desde el archivo antiguo del sitio.</p>
+    <p>Ficha de archivo sobre la entrevista realizada por Iñaki Calvo para conconciencia.com, recuperada desde el archivo antiguo del sitio.</p>
   </article>
 
 {% assign interview_items = site.podcast | concat: site.posts | sort: "date" | reverse %}
@@ -50,7 +50,7 @@ image: /assets/daizan.jpg
 
 {% if rendered_interviews == 0 %}
 <article>
-<p>Todavia no hay entrevistas publicadas en este archivo.</p>
+<p>Todavía no hay entrevistas publicadas en este archivo.</p>
 </article>
 {% endif %}
 

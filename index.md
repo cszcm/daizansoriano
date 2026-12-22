@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Ensenanzas de Daizan Soriano"
-description: "Reflexiones, ensenanzas y recursos de meditacion zen y budismo Soto Zen de Daizan Soriano."
+title: "Enseñanzas de Daizan Soriano"
+description: "Reflexiones, enseñanzas y recursos de meditación zen y budismo Soto Zen de Daizan Soriano."
 permalink: /
 image: /assets/daizan.jpg
 ---
@@ -25,8 +25,8 @@ image: /assets/daizan.jpg
 
 <section class="section-heading">
   <p class="post-meta">Budismo Soto Zen</p>
-  <h1 class="post-title">Ensenanzas de Daizan Soriano</h1>
-  <p class="post-subtitle">Textos, audios y recursos de practica de Daizan Soriano para integrar el Dharma en la vida cotidiana.</p>
+  <h1 class="post-title">Enseñanzas de Daizan Soriano</h1>
+  <p class="post-subtitle">Textos, audios y recursos de práctica de Daizan Soriano para integrar el Dharma en la vida cotidiana.</p>
 </section>
 
 <section class="home-featured-post">
@@ -70,11 +70,11 @@ image: /assets/daizan.jpg
 </section>
 {% endif %}
 
-<section class="post-list" aria-label="Ultimos textos">
+<section class="post-list" aria-label="Últimos textos">
   <header class="section-heading">
     <p class="post-meta">Textos</p>
-    <h2 class="post-title">Ultimos articulos</h2>
-    <p class="post-subtitle">Las entradas mas recientes para quien quiere leer y seguir el hilo actual de la publicacion.</p>
+    <h2 class="post-title">Últimos artículos</h2>
+    <p class="post-subtitle">Las entradas más recientes para quien quiere leer y seguir el hilo actual de la publicación.</p>
   </header>
   <div class="post-grid">
     {% for post in recent_posts %}
@@ -94,11 +94,11 @@ image: /assets/daizan.jpg
   </div>
 </section>
 
-<section class="post-list" aria-label="Ultimos audios">
+<section class="post-list" aria-label="Últimos audios">
   <header class="section-heading">
     <p class="post-meta">Audio</p>
-    <h2 class="post-title">Ultimos audios</h2>
-    <p class="post-subtitle">Una entrada directa para escuchar ensenanzas y meditaciones sin tener que buscarlas en todo el archivo.</p>
+    <h2 class="post-title">Últimos audios</h2>
+    <p class="post-subtitle">Una entrada directa para escuchar enseñanzas y meditaciones sin tener que buscarlas en todo el archivo.</p>
   </header>
   <div class="post-grid">
     {% for item in recent_podcast_items %}
@@ -122,30 +122,30 @@ image: /assets/daizan.jpg
   <header class="section-heading">
     <p class="post-meta">Explorar</p>
     <h2 class="post-title">Puertas de entrada al archivo</h2>
-    <p class="post-subtitle">En lugar de recorrer una lista interminable, puedes entrar por conversaciones, cronicas, textos generales o navegacion tematica.</p>
+    <p class="post-subtitle">En lugar de recorrer una lista interminable, puedes entrar por conversaciones, crónicas, textos generales o navegación temática.</p>
   </header>
   <div class="post-grid">
     <article class="post-card">
-      <p class="post-meta">Archivo tematico</p>
+      <p class="post-meta">Archivo temático</p>
       <h3><a href="{{ '/entrevistas/' | relative_url }}">Entrevistas y conversaciones</a></h3>
-      <p>Recuperacion de entrevistas, apariciones en medios y conversaciones sobre meditacion zen, practica y budismo Soto Zen.</p>
+      <p>Recuperación de entrevistas, apariciones en medios y conversaciones sobre meditación zen, práctica y budismo Soto Zen.</p>
     </article>
 
     <article class="post-card">
-      <p class="post-meta">Archivo tematico</p>
-      <h3><a href="{{ '/cronicas/' | relative_url }}">Cronicas de retiros y practica</a></h3>
-      <p>Memorias de retiros, textos de comunidad y cronicas recuperadas para conservar la experiencia viva de la practica.</p>
+      <p class="post-meta">Archivo temático</p>
+      <h3><a href="{{ '/cronicas/' | relative_url }}">Crónicas de retiros y práctica</a></h3>
+      <p>Memorias de retiros, textos de comunidad y crónicas recuperadas para conservar la experiencia viva de la práctica.</p>
     </article>
 
     <article class="post-card">
       <p class="post-meta">Archivo</p>
       <h3><a href="{{ '/archive/' | relative_url }}">Archivo completo</a></h3>
-      <p>Todos los articulos, audios y piezas recuperadas ordenados cronologicamente para explorar el fondo completo del sitio.</p>
+      <p>Todos los artículos, audios y piezas recuperadas ordenados cronológicamente para explorar el fondo completo del sitio.</p>
     </article>
 
     <article class="post-card">
-      <p class="post-meta">Navegacion tematica</p>
-      <h3><a href="{{ '/categorias/' | relative_url }}">Categorias y etiquetas</a></h3>
+      <p class="post-meta">Navegación temática</p>
+      <h3><a href="{{ '/categorias/' | relative_url }}">Categorías y etiquetas</a></h3>
       <p>Una entrada util cuando buscas un tema concreto y prefieres navegar por afinidad en lugar de hacerlo por fecha.</p>
     </article>
   </div>

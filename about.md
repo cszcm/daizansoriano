@@ -1,15 +1,15 @@
 ---
 layout: default
-title: "Daizan Soriano | Maestro de meditacion zen"
-description: "Biografia de Daizan Soriano, maestro de meditacion zen en la tradicion Soto Zen y autor de este sitio."
+title: "Daizan Soriano | Maestro de meditación zen"
+description: "Biografía de Daizan Soriano, maestro de meditación zen en la tradición Soto Zen y autor de este sitio."
 permalink: /about/
 image: /assets/daizan.jpg
 ---
 
 <header class="section-heading">
-  <p class="post-meta">Biografia</p>
+  <p class="post-meta">Biografía</p>
   <h1 class="post-title">Daizan Soriano</h1>
-  <p class="post-subtitle">Maestro de meditacion zen en la tradicion del budismo Soto Zen.</p>
+  <p class="post-subtitle">Maestro de meditación zen en la tradición del budismo Soto Zen.</p>
 </header>
 
 <p class="about-image">

@@ -1,15 +1,15 @@
 ---
 layout: default
-title: "Categorias de meditacion zen y budismo"
-description: "Indice por categorias para encontrar articulos y audios sobre meditacion zen, practica y budismo Soto Zen."
+title: "Categorías de meditación zen y budismo"
+description: "Índice por categorías para encontrar artículos y audios sobre meditación zen, práctica y budismo Soto Zen."
 permalink: /categorias/
 ---
 
 <section class="tags">
   <header class="section-heading">
-    <p class="post-meta">Navegacion tematica</p>
-    <h1 class="post-title">Categorias</h1>
-    <p class="post-subtitle">Encuentra contenidos agrupados por grandes temas de practica y estudio, incluyendo piezas recuperadas del archivo antiguo.</p>
+    <p class="post-meta">Navegación temática</p>
+    <h1 class="post-title">Categorías</h1>
+    <p class="post-subtitle">Encuentra contenidos agrupados por grandes temas de práctica y estudio, incluyendo piezas recuperadas del archivo antiguo.</p>
   </header>
   {% include content-filter-controls.html %}
   {% assign archive_items = site.archivo_recuperado | sort: "date" | reverse %}

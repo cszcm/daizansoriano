@@ -1,15 +1,15 @@
 ---
 layout: default
-title: "Etiquetas sobre zen, practica y Dharma"
-description: "Indice de etiquetas para navegar articulos y episodios relacionados con temas concretos del budismo Soto Zen."
+title: "Etiquetas sobre zen, práctica y Dharma"
+description: "Índice de etiquetas para navegar artículos y episodios relacionados con temas concretos del budismo Soto Zen."
 permalink: /tags/
 ---
 
 <section class="tags">
   <header class="section-heading">
-    <p class="post-meta">Indice tematico</p>
+    <p class="post-meta">Índice temático</p>
     <h1 class="post-title">Etiquetas</h1>
-    <p class="post-subtitle">Accede a temas especificos y cruza articulos, audios y piezas recuperadas relacionadas.</p>
+    <p class="post-subtitle">Accede a temas específicos y cruza artículos, audios y piezas recuperadas relacionadas.</p>
   </header>
   {% include content-filter-controls.html %}
   {% assign archive_items = site.archivo_recuperado | sort: "date" | reverse %}

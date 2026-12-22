@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Podcast de meditacion zen y budismo Soto Zen"
-description: "Episodios de audio con ensenanzas, meditaciones y reflexiones de Daizan Soriano sobre budismo Soto Zen."
+title: "Podcast de meditación zen y budismo Soto Zen"
+description: "Episodios de audio con enseñanzas, meditaciones y reflexiones de Daizan Soriano sobre budismo Soto Zen."
 permalink: /podcast/
 image: /assets/podcast-cover-3000.jpg
 ---
@@ -10,7 +10,7 @@ image: /assets/podcast-cover-3000.jpg
   <header class="section-heading">
     <p class="post-meta">Audio</p>
     <h1 class="post-title">Podcast</h1>
-    <p class="post-subtitle">Episodios sobre meditacion zen, practica y budismo Soto Zen para escuchar cuando quieras.</p>
+    <p class="post-subtitle">Episodios sobre meditación zen, práctica y budismo Soto Zen para escuchar cuando quieras.</p>
   </header>
   {% assign podcast_web_image = site.podcast_meta.web_image | default: '/assets/daizan.jpg' %}
   <div class="podcast-header-image">
