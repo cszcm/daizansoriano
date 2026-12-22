@@ -21,7 +21,7 @@ image: /assets/daizan.jpg
 
   <article>
     <p class="post-meta">Archivo recuperado · Crónica</p>
-    <h2><a href="{{ '/cronicas/shessin-de-junio-en-anatot-arucas-gran-canaria/' | relative_url }}">Shessin de junio en Anatot, Arucas, Gran Canaria</a></h2>
+    <h2><a href="{{ '/cronicas/shessin-de-junio-en-anatot-arucas-gran-canaria/' | relative_url }}">Sesshin de junio en Anatot, Arucas, Gran Canaria</a></h2>
     <p>Crónica del retiro en Gran Canaria recuperada desde el archivo antiguo y vinculada a la experiencia comunitaria posterior a la pandemia.</p>
   </article>
 

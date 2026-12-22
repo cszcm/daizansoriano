@@ -1,16 +1,16 @@
 ---
 layout: default
-title: "Shessin de junio en Anatot, Arucas, Gran Canaria"
+title: "Sesshin de junio en Anatot, Arucas, Gran Canaria"
 date: 2021-07-08
-description: "Cronica del retiro celebrado en Anatot, Arucas, en junio de 2021, con texto de Marcos Fricke y fotografias del encuentro."
+description: "Crónica del retiro celebrado en Anatot, Arucas, en junio de 2021, con texto de Marcos Fricke y fotografías del encuentro."
 permalink: /cronicas/shessin-de-junio-en-anatot-arucas-gran-canaria/
 image: /assets/images/2021/shessin-de-junio-en-anatot-arucas-gran-canaria-img1.jpg
 ---
 
 <article class="post">
   <header class="post-header">
-    <p class="post-meta">Cronica - 08 Jul 2021</p>
-    <h1 class="post-title">Shessin de junio en Anatot, Arucas, Gran Canaria</h1>
+    <p class="post-meta">Crónica - 08 Jul 2021</p>
+    <h1 class="post-title">Sesshin de junio en Anatot, Arucas, Gran Canaria</h1>
     <p class="post-subtitle">Cronica de retiro vinculada a la sangha de Gran Canaria y al regreso de la practica despues de la pandemia.</p>
   </header>
 

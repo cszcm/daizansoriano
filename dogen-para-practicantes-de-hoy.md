@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Dogen para practicantes de hoy"
+title: "Dōgen para practicantes de hoy"
 permalink: /series/dogen-para-practicantes-de-hoy/
 published: false
 ---
@@ -8,7 +8,7 @@ published: false
 <section class="archive">
   <article>
     <p class="post-meta">Serie en revisión</p>
-    <h1>Dogen para practicantes de hoy</h1>
+    <h1>Dōgen para practicantes de hoy</h1>
     <p>Esta página agrupa una serie de lecturas contemporáneas del <em>Eihei Shingi</em>. La serie y sus artículos están preparados como borradores para revisión antes de publicarse.</p>
   </article>
 
