@@ -1,10 +1,27 @@
 ---
 layout: default
-title: "Xin Xin Ming | Libro y comentarios"
+title: "Xin Xin Ming: libro y comentarios verso a verso"
 description: "Lectura web del Xin Xin Ming con comentarios, versos y materiales de apoyo de Daizan Soriano."
 permalink: /xin-xin-ming/
 image: /assets/images/2025/portada_xinxinming.png
 ---
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Xin Xin Ming",
+    "description": {{ page.description | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "image": {{ site.xinxinming_meta.cover_image | absolute_url | jsonify }},
+    "inLanguage": {{ site.lang | default: "es" | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": "Daizan Soriano",
+      "url": {{ '/about/' | absolute_url | jsonify }}
+    }
+  }
+</script>
 
 <section class="archive">
   <p class="post-meta">Libro</p>
