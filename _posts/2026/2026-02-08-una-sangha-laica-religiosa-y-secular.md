@@ -2,7 +2,7 @@
 layout: post
 title: Una sangha laica, religiosa y secular
 subtitle: "Prefacio del libro Camino Medio"
-description: "Fragmento del libro en preparación Camino Medio sobre la forma de una sangha laica, religiosa y secular en el mundo contemporáneo."
+description: "Fragmento del libro Camino Medio sobre la forma de una sangha laica, religiosa y secular en el mundo contemporáneo."
 image: /assets/images/2026/librocaminomedio.png
 duration: "7:56"
 date: 2026-02-08 09:00:00 +0100
@@ -13,7 +13,7 @@ tags: [libros, sangha, soto zen, secularizacion, camino medio]
 audio_length: 7622784
 ---
 
-**Esta entrada forma parte del libro que estoy preparando, cuyo título provisional será _Camino Medio_. Lo que sigue es un fragmento de ese manuscrito en desarrollo, compartido aquí como adelanto.**
+**Esta entrada forma parte de mi libro [_Camino Medio_](https://amzn.to/46ESKlj), que ya está publicado.**
 
 Este libro nace en el seno de una comunidad de práctica que ha surgido en un contexto muy distinto al del budismo tradicional. No vivimos en monasterios ni pertenecemos a una institución religiosa histórica. Vivimos en ciudades, trabajamos, cuidamos, enfermamos, pagamos facturas y criamos hijos e hijas. Y, sin embargo, practicamos la Vía del Buda dentro de la tradición Soto Zen.
 

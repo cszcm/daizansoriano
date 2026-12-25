@@ -61,6 +61,7 @@ layout: default
 
   {% if has_post_audio %}
     {% include post-audio-player.html audio_url=post_audio_path next_url=next_audio_post.url next_title=next_audio_post.title %}
+    {% if page.voz_sintetica %}<p class="post-meta">{{ site.podcast_meta.voz_sintetica_nota }}</p>{% endif %}
   {% endif %}
 
   {% assign structured_author = page.author | default: site.podcast_meta.author | default: site.title %}

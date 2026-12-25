@@ -37,6 +37,7 @@ podcast_meta:
   category: Religion & Spirituality
   subcategory: Religion
   explicit: false
+  voz_sintetica_nota: "Leído con una versión sintética de mi voz."
 xinxinming_meta:
   buy_url: https://amzn.to/4l8X8iv
   buy_label: Comprar en Amazon

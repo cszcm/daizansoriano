@@ -88,7 +88,7 @@ permalink: /podcast/feed.xml
         <link>{{ post_link | xml_escape }}</link>
         <guid isPermaLink="true">{{ post_link | xml_escape }}</guid>
         <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
-        <description>{{ post.description | default: post.excerpt | strip_html | strip_newlines | xml_escape }}</description>
+        <description>{{ post.description | default: post.excerpt | strip_html | strip_newlines | xml_escape }}{% if post.voz_sintetica %} {{ podcast_meta.voz_sintetica_nota | xml_escape }}{% endif %}</description>
 
         <enclosure url="{{ audio_abs | replace: ' ', '%20' | xml_escape }}" length="{{ post.audio_length | default: 0 }}" type="{{ audio_type }}" />
         {% assign episode_image = post.image | default: channel_image %}
@@ -99,7 +99,7 @@ permalink: /podcast/feed.xml
         {% endif %}
         <itunes:image href="{{ episode_image_abs | xml_escape }}" />
 
-        <itunes:summary>{{ post.description | default: post.excerpt | strip_html | strip_newlines | xml_escape }}</itunes:summary>
+        <itunes:summary>{{ post.description | default: post.excerpt | strip_html | strip_newlines | xml_escape }}{% if post.voz_sintetica %} {{ podcast_meta.voz_sintetica_nota | xml_escape }}{% endif %}</itunes:summary>
         {% if post.duration %}<itunes:duration>{{ post.duration }}</itunes:duration>{% endif %}
         {% if post.episode %}<itunes:episode>{{ post.episode }}</itunes:episode>{% endif %}
         {% if post.season %}<itunes:season>{{ post.season }}</itunes:season>{% endif %}
