@@ -3,13 +3,14 @@ layout: post
 title: "Guerra y Violencia"
 subtitle: ""
 description: "Reflexión ética y budista sobre la guerra, la no violencia y la responsabilidad colectiva."
-duration: "11:23"
+duration: "11:43"
 date: 2025-05-21 09:00:00 +0100
 redirect_from:
   - /2025/05/21/guerra-y-violencia/
 categories: [Paz]
 tags: [no violencia, guerra, paz, compasion, interdependencia]
-audio_length: 10922880
+audio_length: 11259919
+voz_sintetica: true
 ---
 
 La guerra no es solo una tragedia humana, es la expresión más clara del fracaso colectivo en comprender nuestra profunda interdependencia. Frente a la violencia, debemos rechazar toda acción que perpetúe el sufrimiento y comprometernos activamente con la paz y la compasión. No existe «guerra justa», pues toda guerra implica una ruptura fundamental del respeto por la vida, generando más odio, dolor y sufrimiento. La violencia nunca puede ser un camino válido para la resolución de conflictos, porque perpetúa los tres venenos básicos del sufrimiento humano: la codicia, el odio y la ignorancia.
