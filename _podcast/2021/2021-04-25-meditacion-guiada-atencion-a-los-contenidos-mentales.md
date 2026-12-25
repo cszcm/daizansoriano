@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Meditación guiada centrada en la atención a los contenidos mentales, compartida en un curso de profundización de la Escuela de Atención Plena."
 audio_url: "/assets/mp3/2021/2021-04-25-meditacionguiadacontenidosmentales.mp3"
+duration: "30:28"
 audio_type: "audio/mpeg"
 audio_length: 29277178
 explicit: false

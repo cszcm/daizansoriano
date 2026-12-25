@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "«Imposible de aferrar»: kusen de Daizan Soriano extraído de Vida simple, corazón profundo, del maestro zen Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-07-19-ImposibleDeAferrar.mp3"
+duration: "12:22"
 audio_type: "audio/mpeg"
 audio_length: 11891430
 explicit: false

@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Grabaciones de las sesiones de enseñanza del retiro de primavera 2022 en el templo Luz Serena, ordenadas según fueron impartidas."
 audio_url: "/assets/mp3/2022/2022-04-22-Teisho1.mp3"
+duration: "43:38"
 audio_type: "audio/mpeg"
 audio_length: 26256334
 explicit: false

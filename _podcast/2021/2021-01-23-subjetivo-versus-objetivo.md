@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba, grabado para los dojos zen Kômyô de Alicante y Murcia."
 audio_url: "/assets/mp3/2021/2021-01-23-Subjetivo-Vs-objetivo-Fluyendo-en-el-eterno-presente.mp3"
+duration: "7:13"
 audio_type: "audio/mpeg"
 audio_length: 5945956
 explicit: false

@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Lectura de El cuerpo real de Dokushô Villalba, grabada durante la práctica en el dojo zen Kômyô de Alicante."
 audio_url: "/assets/mp3/2022/2022-12-11-01ElCuerpoReal.mp3"
+duration: "2:56"
 audio_type: "audio/mpeg"
 audio_length: 1075164
 explicit: false

@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Teishô sobre la Vía del Bodhisattva y la transformación del sufrimiento en compasión dentro de la tradición zen."
 audio_url: "/assets/mp3/2021/2021-10-16-La_Via_del_Bodhisattva.mp3"
+duration: "59:41"
 audio_type: "audio/mpeg"
 audio_length: 50240654
 explicit: false

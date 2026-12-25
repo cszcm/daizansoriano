@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "«Claramente despiertos»: kusen de Daizan Soriano extraído de Vida simple, corazón profundo, del maestro zen Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-06-14-ClaramenteDespiertos.mp3"
+duration: "21:21"
 audio_type: "audio/mpeg"
 audio_length: 20522969
 explicit: false

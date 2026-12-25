@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba sobre ir más allá del más allá."
 audio_url: "/assets/mp3/2021/2021-03-06-MasAllaDelMasAlla.mp3"
+duration: "6:51"
 audio_type: "audio/mpeg"
 audio_length: 16441306
 explicit: false

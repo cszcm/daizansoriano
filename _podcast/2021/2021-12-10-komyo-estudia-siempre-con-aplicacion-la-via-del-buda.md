@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Lectura de un texto del libro Kômyô. Clara Luz, del maestro zen Dokushô Villalba, en el dojo zen Kômyô de Alicante."
 audio_url: "/assets/mp3/2021/Komyo-Estudia-siempre-con-aplicacion-la-Via-del-Buddha.mp3"
+duration: "7:06"
 audio_type: "audio/mpeg"
 audio_length: 7413888
 explicit: false

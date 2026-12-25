@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Kusen extraído del libro Fluyendo en el Presente Eterno del maestro zen Dokushô Villalba. Grabación realizada en el dojo zen Kômyô de Alicante el 09/04/2021"
 audio_url: "/assets/mp3/2021/2021-04-10-LaViaEsAmpliaYGenerosa.mp3"
+duration: "16:33"
 audio_type: "audio/mpeg"
 audio_length: 15897846
 explicit: false

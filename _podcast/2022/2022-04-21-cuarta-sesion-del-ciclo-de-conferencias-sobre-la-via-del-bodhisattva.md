@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Cuarta sesión del ciclo de conferencias sobre la Vía del Bodhisattva, grabada en el dojo zen Kômyô de Alicante."
 audio_url: "/assets/mp3/2022/2022-04-21-Teisho4.mp3"
+duration: "1:17:40"
 audio_type: "audio/mpeg"
 audio_length: 60285937
 explicit: false

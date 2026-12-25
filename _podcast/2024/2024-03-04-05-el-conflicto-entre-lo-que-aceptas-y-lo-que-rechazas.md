@@ -9,6 +9,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Comentario al quinto verso del Xin Xin Ming sobre el conflicto entre aceptación y rechazo."
 audio_url: "/assets/mp3/2024/5.-La-lucha-entre-el-deseo-y-el-rechazo.mp3"
+duration: "3:16"
 audio_type: "audio/mpeg"
 audio_length: 3205301
 explicit: false

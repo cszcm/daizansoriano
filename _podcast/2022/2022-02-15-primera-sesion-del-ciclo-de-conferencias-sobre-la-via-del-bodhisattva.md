@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Primera sesión del ciclo de conferencias sobre la Vía del Bodhisattva, grabada en el dojo zen Kômyô de Alicante."
 audio_url: "/assets/mp3/2022/2022-02-15-Teisho1.mp3"
+duration: "56:24"
 audio_type: "audio/mpeg"
 audio_length: 40244741
 explicit: false

@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Sexta sesión del ciclo de conferencias sobre la Vía del Bodhisattva, grabada en el dojo zen Kômyô de Alicante."
 audio_url: "/assets/mp3/2022/2022-05-29-Teisho6.mp3"
+duration: "51:48"
 audio_type: "audio/mpeg"
 audio_length: 30648258
 explicit: false

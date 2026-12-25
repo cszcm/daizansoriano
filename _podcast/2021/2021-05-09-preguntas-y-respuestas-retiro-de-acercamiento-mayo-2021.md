@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Preguntas y respuestas del retiro de acercamiento al zen de mayo de 2021 en el templo Luz Serena, dirigido por Daizan Soriano."
 audio_url: "/assets/mp3/2021/2021-05-09-preguntasyrespuestasretirodeacercamientomayo2021.mp3"
+duration: "55:19"
 audio_type: "audio/mpeg"
 audio_length: 39869952
 explicit: false

@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Grabaciones de las enseñanzas del retiro de invierno 2022 en el templo Luz Serena, con dos sesiones disponibles."
 audio_url: "/assets/mp3/2023/2023-01-08-Primerasesionretiroinvierno2022.mp3"
+duration: "1:01:11"
 audio_type: "audio/mpeg"
 audio_length: 19644091
 explicit: false

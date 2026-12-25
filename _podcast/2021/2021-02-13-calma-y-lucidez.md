@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "«Calma y lucidez»: kusen extraído de Fluyendo en el presente eterno, de Dokushô Villalba, grabado en la práctica online de la CBSZ el 12 de febrero de 2021."
 audio_url: "/assets/mp3/2021/2021-02-13-Calma-y-lucidez-editado.mp3"
+duration: "4:23"
 audio_type: "audio/mpeg"
 audio_length: 6320421
 explicit: false

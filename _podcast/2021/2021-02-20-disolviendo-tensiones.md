@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "«Disolviendo tensiones»: kusen extraído de Fluyendo en el presente eterno, de Dokushô Villalba, grabado en la práctica online de la CBSZ el 19 de febrero de 2021."
 audio_url: "/assets/mp3/2021/2021-02-20-Disolviendo-tensiones.mp3"
+duration: "7:16"
 audio_type: "audio/mpeg"
 audio_length: 17479094
 explicit: false

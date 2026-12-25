@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba, grabado en el Dojo Zen Kômyô de Alicante."
 audio_url: "/assets/mp3/2021/2021-01-16-Reconocimiento-Fluyendo-en-el-eterno-presente.mp3"
+duration: "7:29"
 audio_type: "audio/mpeg"
 audio_length: 4469442
 explicit: false

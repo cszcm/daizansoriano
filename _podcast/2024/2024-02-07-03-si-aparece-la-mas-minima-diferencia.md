@@ -9,6 +9,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Comentario al tercer verso del Xin Xin Ming sobre la dualidad y la separación aparente entre cielo y tierra."
 audio_url: "/assets/mp3/2024/3.-Pero-si-se-crea-la-menor-diferencia.mp3"
+duration: "3:17"
 audio_type: "audio/mpeg"
 audio_length: 3084197
 explicit: false

@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba sobre trascender la dualidad en la práctica."
 audio_url: "/assets/mp3/2021/2021-03-12-TrascendiendoLaDualidad.mp3"
+duration: "7:27"
 audio_type: "audio/mpeg"
 audio_length: 14320533
 explicit: false

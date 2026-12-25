@@ -6,6 +6,7 @@ categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Kusen sobre la pregunta de quién hace zazen, grabado en el dojo zen Kômyô de Alicante a partir de Fluyendo en el Presente Eterno."
 audio_url: "/assets/mp3/2021/2021-03-27-QuienHaceZazenEditado.mp3"
+duration: "7:14"
 audio_type: "audio/mpeg"
 audio_length: 10435467
 explicit: false

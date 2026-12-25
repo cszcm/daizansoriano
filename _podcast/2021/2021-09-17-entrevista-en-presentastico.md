@@ -7,6 +7,7 @@ tags: [podcast, entrevista, entrevistas, soto zen, dharma]
 description: "Entrevista en Presentástico con Carles Caño sobre meditación, budismo zen y divulgación de la práctica."
 image: /assets/images/2021/entrevista-en-presentastico-img1.webp
 audio_url: "/assets/mp3/2021/2021-09-17-Entrevista-en-Presentastico.m4a"
+duration: "1:10:33"
 audio_type: "audio/mp4"
 audio_length: 68454794
 explicit: false

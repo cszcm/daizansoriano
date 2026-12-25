@@ -8,7 +8,7 @@ description: "Primer teisho del retiro de verano de 2026 sobre el Genjōkōan de
 audio_url: "/assets/mp3/2026/2026-10-10-genjokoan-tres-primeros-enunciados.mp3"
 audio_type: "audio/mpeg"
 audio_length: 47275833
-duration: "0:55:49"
+duration: "55:49"
 explicit: false
 source_url: "https://daizansoriano.com/genjokoan-los-tres-primeros-enunciados/"
 ---

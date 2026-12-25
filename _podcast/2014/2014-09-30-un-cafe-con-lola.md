@@ -7,6 +7,7 @@ tags: [podcast, entrevista, entrevistas, radio, soto zen, dharma]
 description: "Conversación radiofónica con Lola Torrent sobre meditación, práctica y budismo zen en una primera experiencia en directo."
 image: /assets/images/2014/un-cafe-con-lola-img1.jpg
 audio_url: "/assets/mp3/2014/2014-09-30-UnCafeConLolaEditado.mp3"
+duration: "30:01"
 audio_type: "audio/mpeg"
 audio_length: 21632887
 explicit: false
