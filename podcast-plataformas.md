@@ -30,7 +30,7 @@ description: "Dónde escuchar el podcast de Daizan Soriano sobre meditación zen
 
     <article class="link-card">
       <h3>🟣 Podimo</h3>
-      <a class="link-button" href="https://podimo.com/">🎧 Ir a Podimo</a>
+      <a class="link-button" href="https://podimo.com/es/shows/audioteca-de-daizan-soriano">🎧 Ir a Podimo</a>
     </article>
 
     <article class="link-card">
