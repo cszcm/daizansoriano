@@ -7,7 +7,7 @@ title: "05. El conflicto entre lo que aceptas y lo que rechazas"
 date: 2024-03-04 10:55:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Comentario al quinto verso del Xin Xin Ming sobre el conflicto entre aceptacion y rechazo."
+description: "Comentario al quinto verso del Xin Xin Ming sobre el conflicto entre aceptación y rechazo."
 audio_url: "/assets/mp3/2024/5.-La-lucha-entre-el-deseo-y-el-rechazo.mp3"
 audio_type: "audio/mpeg"
 audio_length: 3205301

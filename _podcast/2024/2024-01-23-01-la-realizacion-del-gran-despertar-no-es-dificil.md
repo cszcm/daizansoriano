@@ -7,7 +7,7 @@ title: "01. La realización del Gran Despertar no es difícil."
 date: 2024-01-23 11:17:53 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Comentario al primer verso del Xin Xin Ming: la realizacion del Gran Despertar no es dificil cuando soltamos apego y rechazo."
+description: "Comentario al primer verso del Xin Xin Ming: la realización del Gran Despertar no es difícil cuando soltamos apego y rechazo."
 audio_url: "/assets/mp3/2024/2024-01-23-1.-La-Via-Suprema-no-es-dificil.mp3"
 audio_type: "audio/mpeg"
 audio_length: 5653114

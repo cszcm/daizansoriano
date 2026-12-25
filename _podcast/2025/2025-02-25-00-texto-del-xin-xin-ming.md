@@ -4,7 +4,7 @@ title: "00 Texto del Xin Xin Ming"
 date: 2025-02-25 09:12:20 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Lectura completa del Xin Xin Ming en una version fluida y accesible, fiel a la esencia del texto."
+description: "Lectura completa del Xin Xin Ming en una versión fluida y accesible, fiel a la esencia del texto."
 audio_url: "/assets/mp3/2025/2025-02-25-Texto-completo.mp3"
 audio_type: "audio/mpeg"
 audio_length: 5936045

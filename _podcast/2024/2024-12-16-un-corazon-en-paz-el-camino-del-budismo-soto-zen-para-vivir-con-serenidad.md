@@ -4,7 +4,7 @@ title: "Un Corazón en Paz. El Camino del Budismo Soto Zen para Vivir con Sereni
 date: 2024-12-16 22:23:55 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Conferencia sobre como la practica del budismo Soto Zen puede ayudarnos a vivir con serenidad y un corazon en paz."
+description: "Conferencia sobre cómo la práctica del budismo Soto Zen puede ayudarnos a vivir con serenidad y un corazón en paz."
 audio_url: "/assets/mp3/2024/2024-12-16-Charla_Alquimia_Alcoi.mp3"
 audio_type: "audio/mpeg"
 audio_length: 28930910

@@ -4,7 +4,7 @@ title: "Subjetivo versus objetivo"
 date: 2021-01-23 17:13:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Kusen extraido del libro Fluyendo en el Presente Eterno de Dokusho Villalba, grabado para los dojos zen Komyo de Alicante y Murcia."
+description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba, grabado para los dojos zen Kômyô de Alicante y Murcia."
 audio_url: "/assets/mp3/2021/2021-01-23-Subjetivo-Vs-objetivo-Fluyendo-en-el-eterno-presente.mp3"
 audio_type: "audio/mpeg"
 audio_length: 5945956
@@ -14,4 +14,4 @@ source_url: "https://daizansoriano.com/Audioteca/episodios/2021/01/23/subjetivo-
 
 ## Notas
 
-<p>Kusen extraído del libro <a href="https://amzn.to/3s9gFme">Fluyendo en el Presente Eterno</a> de Dokushô Villalba. Grabación realizada para el Dojo Zen Kômyô de Alicante y el Dojo Zen de Murcia.</p>  </p> <figure><img src="{{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1.jpg" srcset="{{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1-300w.jpg 300w, {{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1-768w.jpg 768w, {{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1.jpg 1024w" sizes="(max-width: 1024px) 100vw, 1024px" alt="" loading="lazy"></figure>
+<p>Kusen extraído del libro <a href="https://amzn.to/3s9gFme">Fluyendo en el Presente Eterno</a> de Dokushô Villalba. Grabación realizada para el Dojo Zen Kômyô de Alicante y el Dojo Zen de Murcia.</p> <figure><img src="{{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1.jpg" srcset="{{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1-300w.jpg 300w, {{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1-768w.jpg 768w, {{ site.baseurl }}/assets/images/2021/subjetivo-versus-objetivo-img1.jpg 1024w" sizes="(max-width: 1024px) 100vw, 1024px" alt="" loading="lazy"></figure>

@@ -4,7 +4,7 @@ title: "La Vía del Bodhisattva"
 date: 2021-10-16 21:13:50 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Teisho sobre la Via del Bodhisattva y la transformacion del sufrimiento en compasion dentro de la tradicion zen."
+description: "Teishô sobre la Vía del Bodhisattva y la transformación del sufrimiento en compasión dentro de la tradición zen."
 audio_url: "/assets/mp3/2021/2021-10-16-La_Via_del_Bodhisattva.mp3"
 audio_type: "audio/mpeg"
 audio_length: 50240654

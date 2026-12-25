@@ -7,7 +7,7 @@ title: "07. Plena como el gran vacío"
 date: 2024-10-12 09:00:58 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Comentario al septimo verso del Xin Xin Ming sobre plenitud, vacio y la experiencia de que nada falta ni sobra."
+description: "Comentario al séptimo verso del Xin Xin Ming sobre plenitud, vacío y la experiencia de que nada falta ni sobra."
 audio_url: "/assets/mp3/2024/2024-10-12-Perfecta-como-el-espacio-inmenso.mp3"
 audio_type: "audio/mpeg"
 audio_length: 5621443

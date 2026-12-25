@@ -4,7 +4,7 @@ title: "Ciclo de conferencias sobre la Vía del Bodhisattva"
 date: 2022-01-04 18:32:20 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Presentacion del ciclo de conferencias sobre la Via del Bodhisattva, dedicado a transformar el dolor en compasion desde la practica zen."
+description: "Presentación del ciclo de conferencias sobre la Vía del Bodhisattva, dedicado a transformar el dolor en compasión desde la práctica zen."
 audio_url: "/assets/mp3/2022/La_Via_del_Bodhisattva.mp3"
 audio_type: "audio/mpeg"
 audio_length: 50240654

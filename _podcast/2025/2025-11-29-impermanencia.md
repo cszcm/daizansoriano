@@ -4,7 +4,7 @@ title: "Impermanencia"
 date: 2025-11-29 07:17:57 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Ensenanza sobre la impermanencia grabada durante un retiro urbano en el dojo zen de Alicante."
+description: "Enseñanza sobre la impermanencia grabada durante un retiro urbano en el dojo zen de Alicante."
 audio_url: "/assets/mp3/2025/2025-11-29-impermanencia.mp3"
 audio_type: "audio/mpeg"
 audio_length: 46185219

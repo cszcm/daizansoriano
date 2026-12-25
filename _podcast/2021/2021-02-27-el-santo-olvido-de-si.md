@@ -4,7 +4,7 @@ title: "El santo olvido de sí"
 date: 2021-02-27 12:06:15 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Kusen extraido del libro Fluyendo en el Presente Eterno de Dokusho Villalba sobre el santo olvido de si."
+description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba sobre el santo olvido de sí."
 audio_url: "/assets/mp3/2021/2021-02-27-El-olvido-de-si.mp3"
 audio_type: "audio/mpeg"
 audio_length: 17561499
