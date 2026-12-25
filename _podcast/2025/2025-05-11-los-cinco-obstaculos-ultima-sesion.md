@@ -49,7 +49,7 @@ El zen distingue esas pequeñas dudas de **la gran duda**: ¿quién soy yo?, ¿q
 
 ### Consejos para meditar cada día
 
-La charla termina con varias ideas para crear el hábito, inspiradas en Carles, autor de un pódcast que Daizan sigue:
+La charla termina con varias ideas para crear el hábito, inspiradas en Carles Caño, autor del blog y pódcast [Presentástico](https://presentastico.com/):
 
 - **Empezar por poco**: cinco minutos están bien.
 - **Hacerlo fácil**: buscar una postura cómoda y avanzar poco a poco.
