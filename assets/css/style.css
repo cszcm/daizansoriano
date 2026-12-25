@@ -1704,6 +1704,10 @@ html[data-font-size="large"] .newsletter-page #WebToLeadForm textarea {
 
 /* Menú de escritorio en una sola línea cuando hay sitio. */
 @media (min-width: 1240px) {
+  .site-tagline {
+    letter-spacing: 0.1em;
+  }
+
   .site-header .container {
     width: min(calc(100% - 2.5rem), 1240px);
   }

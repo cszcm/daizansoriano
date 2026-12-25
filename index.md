@@ -27,6 +27,7 @@ image: /assets/daizan.jpg
   <p class="post-meta">Budismo Soto Zen</p>
   <h1 class="post-title">Enseñanzas de Daizan Soriano</h1>
   <p class="post-subtitle">Textos, audios y recursos de práctica de Daizan Soriano para integrar el Dharma en la vida cotidiana.</p>
+  <p><a class="pill is-filled" href="{{ '/empieza-aqui/' | relative_url }}">¿Nuevo en el zen? Empieza aquí</a></p>
 </section>
 
 <section class="home-featured-post">
