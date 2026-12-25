@@ -33,20 +33,18 @@ Para saber qué contenidos se leen y cómo llegan las visitas usamos **Matomo**,
 
 - **No utiliza cookies** ni guarda nada en tu dispositivo.
 - **Las direcciones IP se anonimizan** antes de guardarse, por lo que no permiten identificarte.
-- Recoge datos como las páginas visitadas, el tiempo de lectura, la procedencia de la visita y el tipo de dispositivo.
+- Recoge datos como las páginas visitadas, si se empieza, se llega a la mitad o se termina un audio en esta web, la procedencia de la visita y el tipo de dispositivo.
 - Los registros detallados **se borran automáticamente a los 13 meses**; solo se conservan informes estadísticos agregados.
 - Los datos no se comparten con nadie.
 
-Durante una temporada de transición también se usa **GoatCounter**, un servicio de estadísticas externo que tampoco utiliza cookies ni guarda datos personales.
-
-Si prefieres que tus visitas no se cuenten, puedes indicarlo aquí:
+Si prefieres que tus visitas no se cuenten, puedes indicarlo aquí. Para recordar tu elección, el navegador guardará una única cookie técnica:
 
 <div id="matomo-opt-out"></div>
 <script src="https://estadisticas.daizansoriano.com/index.php?module=CoreAdminHome&action=optOutJS&divId=matomo-opt-out&language=es&showIntro=1"></script>
 
 ### Cookies
 
-Esta web **no instala cookies**. Para que puedas leerla también sin conexión, el navegador puede guardar una copia de algunas páginas en su memoria; esa copia se queda en tu dispositivo y puedes borrarla desde la configuración del navegador.
+Esta web **no instala cookies**, salvo la que recuerda tu elección si pides que no se cuenten tus visitas. Para que puedas leerla también sin conexión, el navegador puede guardar una copia de algunas páginas en su memoria; esa copia se queda en tu dispositivo y puedes borrarla desde la configuración del navegador.
 
 Los enlaces a otras webs (plataformas de podcast, redes sociales, Amazon, etc.) solo te llevan allí si los pulsas; a partir de ese momento se aplican sus propias políticas.
 
@@ -56,4 +54,4 @@ Puedes pedir en cualquier momento **acceder** a tus datos, **corregirlos**, **su
 
 Si consideras que no se han atendido bien tus derechos, puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es/).
 
-<p class="post-meta">Última actualización: 27 de noviembre de 2026.</p>
+<p class="post-meta">Última actualización: 25 de diciembre de 2026.</p>

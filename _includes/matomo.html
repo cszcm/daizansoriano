@@ -13,6 +13,38 @@
     var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
     g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
   })();
+  // Escuchas de audio: inicio, mitad y final. No guarda nada en el dispositivo:
+  // solo cuenta un inicio desde el principio y los puntos que se cruzan escuchando.
+  (function () {
+    var heard = {};
+    function track(audio, action) {
+      var file = (audio.currentSrc || audio.src || '').split(/[?#]/)[0].split('/').pop();
+      if (!file || heard[file + action]) return;
+      heard[file + action] = true;
+      window.setTimeout(function () {
+        var inline = audio.hasAttribute('data-post-audio');
+        var titleEl = document.querySelector(inline ? 'h1.post-title' : '[data-global-audio-title]');
+        var title = titleEl ? titleEl.textContent.trim() : '';
+        _paq.push(['trackEvent', 'Audio', action, title || file]);
+      }, 300);
+    }
+    document.addEventListener('playing', function (event) {
+      var audio = event.target;
+      if (audio.tagName !== 'AUDIO') return;
+      audio._lastTime = audio.currentTime;
+      if (audio.currentTime < 5) track(audio, 'Inicio');
+    }, true);
+    document.addEventListener('timeupdate', function (event) {
+      var audio = event.target;
+      if (audio.tagName !== 'AUDIO' || audio.paused || !isFinite(audio.duration)) return;
+      var before = audio._lastTime;
+      var now = audio.currentTime;
+      audio._lastTime = now;
+      if (typeof before !== 'number' || now <= before || now - before > 30) return;
+      if (before < audio.duration * 0.5 && now >= audio.duration * 0.5) track(audio, 'Mitad');
+      if (before < audio.duration * 0.95 && now >= audio.duration * 0.95) track(audio, 'Final');
+    }, true);
+  })();
 </script>
 <noscript><img referrerpolicy="no-referrer-when-downgrade" src="https://estadisticas.daizansoriano.com/matomo.php?idsite=2&amp;rec=1" style="border:0" alt="" width="1" height="1"></noscript>
 {%- endif -%}

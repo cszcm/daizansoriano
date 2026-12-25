@@ -105,41 +105,13 @@ Si un tema encaja, prioriza estas etiquetas antes de inventar variantes:
 
 Nota: si aparece una nueva etiqueta, intenta que siga el mismo estilo (sin tildes/guiones) y que no duplique otra existente (p. ej. compasion en vez de compasión).
 
-## Estadísticas por entrada
+## Estadísticas
 
-El blog registra estadísticas por post con GoatCounter, pero no muestra un contador público de visitas en las entradas.
+La web usa solo Matomo, en `estadisticas.daizansoriano.com` (sitio 2), sin cookies y únicamente en producción.
 
-- Tracking opcional: `GoatCounter` si configuras `goatcounter.code`.
-
-### Cómo funciona
-
-- Si defines `goatcounter.code` en `_config.yml`, las visitas se envían a GoatCounter.
-- No se renderiza ningún bloque visible con el número de visitas en la página.
-
-### Activar GoatCounter
-
-En `_config.yml`:
-
-```yaml
-goatcounter:
-  code: "TU_CODIGO"
-```
-
-Tu código es el subdominio de GoatCounter (ejemplo: `midominio` en `https://midominio.goatcounter.com`).
-
-### Desactivar en un post
-
-Añade en el front matter:
-
-```yaml
-views: false
-```
-
-Por defecto, si no se define `views`, el tracking de GoatCounter se carga en la entrada.
-
-### Archivo relacionado
-
-- Include de estadísticas: `_includes/post-views.html`
+- Include: `_includes/matomo.html`
+- Además de las páginas, registra eventos de la categoría `Audio`: `Inicio`, `Mitad` y `Final` (95 %). Solo cuenta lo que se escucha en la web, no en Spotify ni otras plataformas.
+- GoatCounter se retiró el 25 de diciembre de 2026.
 
 ## Licencia
 
