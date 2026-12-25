@@ -12,6 +12,7 @@ duration: "43:02"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2025/03/01/introduccion-a-los-cinco-obstaculos/"
 image: "/assets/images/2025/2025-03-01-introduccion-a-los-cinco-obstaculos.jpg"
+series: "Los cinco obstáculos"
 ---
 
 ## Resumen de la enseñanza

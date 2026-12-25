@@ -4,7 +4,7 @@ title: La cocina de Ryūan
 subtitle: Sobre servir sin convertirlo en sacrificio ni en compensación
 description: "Un practicante se hace cargo de la cocina durante un retiro y siente que se pierde el zazen. Su maestro le muestra dónde está la práctica."
 date: 2026-08-28 09:00:00 +0200
-categories: [Practica]
+categories: [Práctica]
 tags: [zazen, practica, ego, presencia, soto zen, servicio]
 ---
 

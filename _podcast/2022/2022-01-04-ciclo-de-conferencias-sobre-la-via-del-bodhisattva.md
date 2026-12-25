@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 50240654
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/01/04/ciclo-de-conferencias-sobre-la-via-del-bodhisattva/"
+series: "La Vía del Bodhisattva"
 ---
 
 ## Notas

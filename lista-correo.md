@@ -14,20 +14,19 @@ image: /assets/daizan.jpg
 
   <div class="post-content">
     <form id="WebToLeadForm" action="https://caminomedio.sinergiacrm.org/index.php?entryPoint=WebToPersonCapture" method="POST" name="WebToLeadForm" target="newsletter_submit_frame" novalidate>
-      <h2></h2>
       <p>Esta lista de correo es un espacio sencillo para compartir reflexiones, entradas de blog y episodios del podcast que voy publicando como parte de mi práctica y enseñanza del budismo Soto Zen. Los envíos son ocasionales y puedes darte de baja cuando lo desees.</p>
       <div class="row">
-        <div class="col"><label>Nombre: </label><input name="first_name" id="first_name" type="text" /></div>
+        <div class="col"><label for="first_name">Nombre: </label><input name="first_name" id="first_name" type="text" autocomplete="given-name" /></div>
         <div class="col">&nbsp;</div>
         <div class="clear">&nbsp;</div>
       </div>
       <div class="row">
-        <div class="col"><label>Apellidos: <span class="required">*</span></label><input name="last_name" id="last_name" type="text" required="" /></div>
+        <div class="col"><label for="last_name">Apellidos: <span class="required">*</span></label><input name="last_name" id="last_name" type="text" autocomplete="family-name" required="" /></div>
         <div class="col">&nbsp;</div>
         <div class="clear">&nbsp;</div>
       </div>
       <div class="row">
-        <div class="col"><label>Correo electrónico: <span class="required">*</span></label><input name="email1" id="email1" type="email" required="" /></div>
+        <div class="col"><label for="email1">Correo electrónico: <span class="required">*</span></label><input name="email1" id="email1" type="email" autocomplete="email" required="" /></div>
         <div class="col">&nbsp;</div>
         <div class="clear">&nbsp;</div>
       </div>
@@ -50,6 +49,7 @@ image: /assets/daizan.jpg
       // STIC#489
       var formHasAlreadyBeenSent = false;
       var hasSubmittedInCurrentPage = false;
+      var slowTimer = null;
       var feedbackEl = document.getElementById("newsletter-feedback");
       var submitFrame = document.querySelector('iframe[name="newsletter_submit_frame"]');
       var submitButton = document.querySelector('#WebToLeadForm input[type="submit"]');
@@ -59,6 +59,16 @@ image: /assets/daizan.jpg
        * @return void
        */
       function lockMultipleSubmissions(event) {
+        var lastNameField = document.getElementById("last_name");
+        if (lastNameField && !lastNameField.value.trim()) {
+          event.preventDefault();
+          if (feedbackEl) {
+            feedbackEl.textContent = "Escribe tus apellidos.";
+            feedbackEl.classList.add("is-visible");
+          }
+          lastNameField.focus();
+          return;
+        }
         var emailField = document.getElementById("email1");
         if (emailField && !emailField.checkValidity()) {
           event.preventDefault();
@@ -88,6 +98,18 @@ image: /assets/daizan.jpg
           feedbackEl.textContent = "Enviando suscripción...";
           feedbackEl.classList.add("is-visible");
         }
+        // The CRM answers from another domain, so its result cannot be read here.
+        slowTimer = window.setTimeout(function () {
+          formHasAlreadyBeenSent = false;
+          hasSubmittedInCurrentPage = false;
+          if (submitButton) {
+            submitButton.disabled = false;
+            submitButton.value = "Enviar";
+          }
+          if (feedbackEl) {
+            feedbackEl.textContent = "No hemos tenido respuesta. Comprueba tu conexión y vuelve a intentarlo.";
+          }
+        }, 25000);
       }
       // Attach function to event
       document.getElementById("WebToLeadForm").addEventListener("submit", lockMultipleSubmissions);
@@ -96,8 +118,9 @@ image: /assets/daizan.jpg
           if (!hasSubmittedInCurrentPage) {
             return;
           }
+          window.clearTimeout(slowTimer);
           if (feedbackEl) {
-            feedbackEl.textContent = "Suscripción recibida. Gracias.";
+            feedbackEl.textContent = "Solicitud enviada. Gracias. Desde aquí no podemos confirmar que haya llegado: si tienes dudas, escríbenos a daizansoriano@caminomedio.org.";
             feedbackEl.classList.add("is-visible");
           }
           var formEl = document.getElementById("WebToLeadForm");
@@ -105,7 +128,7 @@ image: /assets/daizan.jpg
             formEl.reset();
           }
           if (submitButton) {
-            submitButton.value = "Suscrito";
+            submitButton.value = "Enviado";
           }
         });
       }

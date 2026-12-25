@@ -8,7 +8,7 @@ duration: "5:10"
 date: 2026-02-14 09:00:00 +0100
 redirect_from:
   - /2026/02/14/enfado-y-tristeza/
-categories: [Practica]
+categories: [Práctica]
 tags: [emociones, enfado, tristeza, zazen, soto zen]
 audio_length: 5335680
 ---

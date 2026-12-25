@@ -7,7 +7,7 @@ image: /assets/images/2026/zafu.png
 date: 2026-03-31 09:00:00 +0200
 redirect_from:
   - /2026/03/31/normalidad-o-domesticacion/
-categories: [Practica]
+categories: [Práctica]
 tags: [gabor mate, trauma, zazen, budismo, despertar, practica, soto zen]
 ---
 

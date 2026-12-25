@@ -14,6 +14,7 @@ audio_length: 11379857
 duration: "10:04"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/11/24/08-es-precisamente-por-aferrarnos-y-rechazar/"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

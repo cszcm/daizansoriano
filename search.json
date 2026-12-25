@@ -13,7 +13,7 @@ permalink: /search.json
       "type": "articulo",
       "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
       "description": {{ post.description | default: post.subtitle | default: post.excerpt | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }},
-      "content": {{ post.content | strip_html | strip_newlines | replace: "  ", " " | strip | truncate: 1800 | jsonify }}
+      "content": {{ post.content | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }}
     }
     {% assign first_item = false %}
   {% endunless %}
@@ -27,7 +27,7 @@ permalink: /search.json
       "type": "podcast",
       "date": {{ episode.date | date: "%Y-%m-%d" | jsonify }},
       "description": {{ episode.description | default: episode.subtitle | default: episode.excerpt | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }},
-      "content": {{ episode.content | strip_html | strip_newlines | replace: "  ", " " | strip | truncate: 1800 | jsonify }}
+      "content": {{ episode.content | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }}
     }
     {% assign first_item = false %}
   {% endunless %}
@@ -41,7 +41,7 @@ permalink: /search.json
       "type": "articulo",
       "date": {{ item.date | date: "%Y-%m-%d" | jsonify }},
       "description": {{ item.description | default: item.subtitle | default: item.excerpt | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }},
-      "content": {{ item.content | strip_html | strip_newlines | replace: "  ", " " | strip | truncate: 1800 | jsonify }}
+      "content": {{ item.content | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }}
     }
     {% assign first_item = false %}
   {% endunless %}
@@ -55,7 +55,7 @@ permalink: /search.json
       "type": "articulo",
       "date": {{ item.date | date: "%Y-%m-%d" | jsonify }},
       "description": {{ item.description | default: item.subtitle | default: item.excerpt | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }},
-      "content": {{ item.content | strip_html | strip_newlines | replace: "  ", " " | strip | truncate: 1800 | jsonify }}
+      "content": {{ item.content | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }}
     }
     {% assign first_item = false %}
   {% endunless %}
@@ -69,10 +69,22 @@ permalink: /search.json
       "type": "articulo",
       "date": {{ item.date | date: "%Y-%m-%d" | jsonify }},
       "description": {{ item.description | default: item.subtitle | default: item.excerpt | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }},
-      "content": {{ item.content | strip_html | strip_newlines | replace: "  ", " " | strip | truncate: 1800 | jsonify }}
+      "content": {{ item.content | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }}
     }
     {% assign first_item = false %}
   {% endunless %}
+{% endfor %}
+{% for item in site.xinxinming_versos %}
+  {% unless first_item %},{% endunless %}
+  {
+    "title": {{ item.title | jsonify }},
+    "url": {{ item.url | relative_url | jsonify }},
+    "type": "verso",
+    "date": null,
+    "description": {{ item.verse_text | strip | jsonify }},
+    "content": {{ item.content | strip_html | strip_newlines | replace: "  ", " " | strip | jsonify }}
+  }
+  {% assign first_item = false %}
 {% endfor %}
 {% for page in site.pages %}
   {% assign page_url = page.url | default: page.permalink %}

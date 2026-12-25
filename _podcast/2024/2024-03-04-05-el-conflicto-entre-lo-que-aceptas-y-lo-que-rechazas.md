@@ -14,6 +14,7 @@ audio_type: "audio/mpeg"
 audio_length: 3205301
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/03/04/05-el-conflicto-entre-lo-que-aceptas-y-lo-que-rechazas/"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

@@ -12,6 +12,7 @@ duration: "9:56"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2025/02/25/00-texto-del-xin-xin-ming/"
 image: "/assets/images/2025/2025-02-25-00-texto-del-xin-xin-ming.jpg"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

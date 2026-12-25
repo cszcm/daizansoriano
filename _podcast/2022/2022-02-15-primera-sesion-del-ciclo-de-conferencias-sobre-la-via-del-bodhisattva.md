@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 40244741
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/02/15/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/"
+series: "La Vía del Bodhisattva"
 ---
 
 ## Resumen de la enseñanza

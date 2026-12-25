@@ -6,7 +6,7 @@ permalink: /general/jataka-la-virtud-de-la-paciencia/
 image: /assets/daizan.jpg
 date: 2012-02-22
 archive_entry: true
-categories: [Practica]
+categories: [Práctica]
 tags: [archivo-recuperado, paciencia, jataka]
 ---
 

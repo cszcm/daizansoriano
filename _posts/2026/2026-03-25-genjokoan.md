@@ -7,7 +7,7 @@ image: /assets/daizan.jpg
 date: 2026-03-29 09:00:00 +0100
 redirect_from:
   - /2026/03/29/genjokoan/
-categories: [Practica]
+categories: [Práctica]
 tags: [genjokoan, dogen, shobogenzo, zazen, practica, soto zen]
 ---
 

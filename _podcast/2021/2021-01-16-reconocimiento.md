@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 4469442
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/01/16/reconocimiento/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

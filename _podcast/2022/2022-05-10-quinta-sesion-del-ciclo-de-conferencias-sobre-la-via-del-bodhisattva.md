@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 54442299
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/05/10/quinta-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/"
+series: "La Vía del Bodhisattva"
 ---
 
 ## Resumen de la enseñanza

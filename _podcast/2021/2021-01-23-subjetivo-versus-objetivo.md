@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 5945956
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/01/23/subjetivo-versus-objetivo/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

@@ -73,6 +73,7 @@ sitemap: false
     function formatTypeLabel(type) {
       if (type === 'podcast') return 'Podcast';
       if (type === 'pagina') return 'Página';
+      if (type === 'verso') return 'Xin Xin Ming';
       return 'Artículo';
     }
 
@@ -84,7 +85,13 @@ sitemap: false
     }
 
     function buildSnippet(item, terms) {
-      var source = item.description || item.content || '';
+      var inDescription = terms.some(function (term) {
+        return normalizeText(item.description).indexOf(term) !== -1;
+      });
+      var inContent = terms.some(function (term) {
+        return normalizeText(item.content).indexOf(term) !== -1;
+      });
+      var source = (!inDescription && inContent ? item.content : item.description) || item.content || '';
       if (!source) return '';
       var lowered = normalizeText(source);
       var index = -1;
@@ -143,7 +150,7 @@ sitemap: false
           if (right.score !== left.score) return right.score - left.score;
           return String(right.item.date || '').localeCompare(String(left.item.date || ''));
         })
-        .slice(0, 24);
+        .slice(0, 60);
 
       if (!matches.length) {
         results.hidden = true;
@@ -188,7 +195,7 @@ sitemap: false
         }
       })
       .catch(function () {
-        status.textContent = 'No he podido cargar el indice de busqueda.';
+        status.textContent = 'No he podido cargar el índice de búsqueda.';
       });
 
     input.addEventListener('input', function () {

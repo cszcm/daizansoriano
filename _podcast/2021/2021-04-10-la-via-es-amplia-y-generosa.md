@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 15897846
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/04/10/la-via-es-amplia-y-generosa/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

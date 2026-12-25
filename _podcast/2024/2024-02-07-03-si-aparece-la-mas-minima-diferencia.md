@@ -14,6 +14,7 @@ audio_type: "audio/mpeg"
 audio_length: 3084197
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/02/07/03-si-aparece-la-mas-minima-diferencia/"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

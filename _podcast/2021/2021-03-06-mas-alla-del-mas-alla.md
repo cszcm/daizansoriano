@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 16441306
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/03/06/mas-alla-del-mas-alla/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

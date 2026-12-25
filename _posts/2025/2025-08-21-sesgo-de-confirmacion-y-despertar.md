@@ -7,7 +7,7 @@ duration: "6:43"
 date: 2025-08-21 09:00:00 +0100
 redirect_from:
   - /2025/08/21/sesgo-de-confirmacion-y-despertar/
-categories: [Psicologia]
+categories: [Psicología]
 tags:
   [
     "sesgo cognitivo",

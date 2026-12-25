@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 17955742
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/03/22/atencion-lucida/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

@@ -7,7 +7,7 @@ image: /assets/images/2026/zafu.png
 date: 2026-03-24 09:00:00 +0100
 redirect_from:
   - /2026/03/24/es-bueno-descansar/
-categories: [Practica]
+categories: [Práctica]
 tags: [descanso, zazen, practica, identidad, soto zen]
 ---
 

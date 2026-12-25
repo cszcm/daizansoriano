@@ -14,6 +14,7 @@ audio_type: "audio/mpeg"
 audio_length: 3138197
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/03/04/04-si-deseas-ver-la-verdad-ante-ti/"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

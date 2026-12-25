@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 2245860
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2020/12/29/sonriendo/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

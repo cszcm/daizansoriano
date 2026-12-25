@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 12347049
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/07/10/zazen-es-un-acto-de-entrega/"
+series: "Vida Simple, Corazón Profundo"
 ---
 
 ## Notas

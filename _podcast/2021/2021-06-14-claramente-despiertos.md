@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 20522969
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/06/14/claramente-despiertos/"
+series: "Vida Simple, Corazón Profundo"
 ---
 
 ## Notas

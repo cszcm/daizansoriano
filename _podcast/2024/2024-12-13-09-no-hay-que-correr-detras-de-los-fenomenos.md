@@ -14,6 +14,7 @@ audio_length: 9240993
 duration: "8:51"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/12/13/09-no-hay-que-correr-detras-de-los-fenomenos/"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 31316926
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/02/06/montana-y-rio/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

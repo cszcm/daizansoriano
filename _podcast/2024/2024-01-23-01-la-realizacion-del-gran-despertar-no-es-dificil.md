@@ -14,6 +14,7 @@ audio_length: 5653114
 duration: "4:24"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/01/23/01-la-realizacion-del-gran-despertar-no-es-dificil/"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

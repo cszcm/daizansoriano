@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 40125104
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/04/06/preguntas-y-respuestas-retiro-de-primavera/"
+series: "Preguntas y respuestas"
 ---
 
 ## Notas

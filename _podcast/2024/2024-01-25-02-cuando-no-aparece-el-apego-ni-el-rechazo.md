@@ -14,6 +14,7 @@ audio_length: 2940790
 duration: "2:20"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/01/25/02-cuando-no-aparece-el-apego-ni-el-rechazo/"
+series: "Xin Xin Ming"
 ---
 
 ## Notas

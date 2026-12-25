@@ -12,6 +12,7 @@ duration: "42:56"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2025/03/22/continuacion-los-cinco-obstaculos-el-rechazo/"
 image: "/assets/images/2025/2025-03-22-continuacion-los-cinco-obstaculos-el-rechazo.jpg"
+series: "Los cinco obstáculos"
 ---
 
 ## Resumen de la enseñanza

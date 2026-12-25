@@ -11,6 +11,7 @@ audio_type: "audio/mpeg"
 audio_length: 6320421
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/02/13/calma-y-lucidez/"
+series: "Fluyendo en el Presente Eterno"
 ---
 
 ## Notas

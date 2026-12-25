@@ -147,28 +147,43 @@ layout: default
       <h2 class="post-title">Más audios</h2>
     </header>
     <div class="post-grid">
+      {% comment %}Primero la misma serie (lo que sigue y luego lo anterior) y, si faltan, los más recientes.{% endcomment %}
+      {% assign recent_items = podcast_items | reverse %}
+      {% if current_series != "" %}
       {% for item in podcast_items %}
-        {% if item.url != page.url %}
-          {% assign item_series = item.series | default: "" | strip %}
-          {% assign same_series = false %}
-          {% assign same_category = false %}
-          {% if current_series != "" and item_series == current_series %}
-            {% assign same_series = true %}
-          {% endif %}
-          {% if current_category != "" and item.categories contains current_category %}
-            {% assign same_category = true %}
-          {% endif %}
-          {% if same_series or same_category or related_episodes_count < 3 %}
+        {% if related_episodes_count >= 3 %}{% break %}{% endif %}
+        {% if item.url != page.url and item.series == current_series and item.date > page.date %}
             {% assign related_episodes_count = related_episodes_count | plus: 1 %}
             <article class="post-card">
-              <p class="post-meta">{{ item.date | date: "%d %b %Y" }}{% if item.categories %} · {{ item.categories | join: ", " }}{% endif %}</p>
+              <p class="post-meta">{{ item.date | date: "%d %b %Y" }}{% if item.series %} · {{ item.series }}{% elsif item.categories %} · {{ item.categories | join: ", " }}{% endif %}</p>
               <h3><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
               <p>{{ item.description | default: item.excerpt | strip_html | strip_newlines | replace: '&#8230;', '...' | split: '[' | first | strip | truncate: 160 }}</p>
             </article>
-          {% endif %}
-          {% if related_episodes_count >= 3 %}
-            {% break %}
-          {% endif %}
+        {% endif %}
+      {% endfor %}
+      {% for item in recent_items %}
+        {% if related_episodes_count >= 3 %}{% break %}{% endif %}
+        {% if item.url != page.url and item.series == current_series and item.date <= page.date %}
+            {% assign related_episodes_count = related_episodes_count | plus: 1 %}
+            <article class="post-card">
+              <p class="post-meta">{{ item.date | date: "%d %b %Y" }}{% if item.series %} · {{ item.series }}{% elsif item.categories %} · {{ item.categories | join: ", " }}{% endif %}</p>
+              <h3><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+              <p>{{ item.description | default: item.excerpt | strip_html | strip_newlines | replace: '&#8230;', '...' | split: '[' | first | strip | truncate: 160 }}</p>
+            </article>
+        {% endif %}
+      {% endfor %}
+      {% endif %}
+      {% for item in recent_items %}
+        {% if related_episodes_count >= 3 %}{% break %}{% endif %}
+        {% assign already_shown = false %}
+        {% if current_series != "" and item.series == current_series %}{% assign already_shown = true %}{% endif %}
+        {% if item.url != page.url and already_shown == false %}
+            {% assign related_episodes_count = related_episodes_count | plus: 1 %}
+            <article class="post-card">
+              <p class="post-meta">{{ item.date | date: "%d %b %Y" }}{% if item.series %} · {{ item.series }}{% elsif item.categories %} · {{ item.categories | join: ", " }}{% endif %}</p>
+              <h3><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+              <p>{{ item.description | default: item.excerpt | strip_html | strip_newlines | replace: '&#8230;', '...' | split: '[' | first | strip | truncate: 160 }}</p>
+            </article>
         {% endif %}
       {% endfor %}
     </div>
