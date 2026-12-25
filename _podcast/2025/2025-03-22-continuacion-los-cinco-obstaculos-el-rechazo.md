@@ -61,4 +61,4 @@ Lo que surge forma parte de nuestra experiencia y de nuestra historia, pero no e
 
 ## Notas
 
-<p>Sesión de enseñanza realizada en el dojo zen de Elche en el contexto del <a href="https://www.caminomedio.org/curso/introduccion-a-la-meditacion-zen/">Curso de Introducción a la Meditación Zen II </a>el 14 de marzo de 2025.</p>
+<p>Sesión de enseñanza realizada en el dojo zen de Elche en el contexto del <a href="https://caminomedio.org/como-practicar-con-nosotros/">Curso de Introducción a la Meditación Zen II </a>el 14 de marzo de 2025.</p>

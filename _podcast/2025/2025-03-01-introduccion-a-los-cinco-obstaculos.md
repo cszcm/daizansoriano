@@ -64,4 +64,4 @@ En el diálogo final surge la pregunta por el ego. Daizan responde que no hay qu
 
 ## Notas
 
-<p>Sesión de enseñanza realizada en el dojo zen de Elche en el contexto del <a href="https://www.caminomedio.org/curso/introduccion-a-la-meditacion-zen/">Curso de Introducción a la Meditación Zen II </a>el 28 de febrero de 2025.</p>
+<p>Sesión de enseñanza realizada en el dojo zen de Elche en el contexto del <a href="https://caminomedio.org/como-practicar-con-nosotros/">Curso de Introducción a la Meditación Zen II </a>el 28 de febrero de 2025.</p>

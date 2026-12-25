@@ -837,7 +837,8 @@ img {
 }
 
 .post-subtitle {
-  color: var(--muted);
+  color: var(--ink-soft);
+  font-weight: 500;
   font-size: 1.4rem;
   margin-top: 0;
 }
@@ -1701,6 +1702,30 @@ html[data-font-size="large"] .newsletter-page #WebToLeadForm textarea {
   display: none;
 }
 
+/* Menú de escritorio en una sola línea cuando hay sitio. */
+@media (min-width: 1240px) {
+  .site-header .container {
+    width: min(calc(100% - 2.5rem), 1240px);
+  }
+
+  .site-nav {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.1rem;
+  }
+
+  .site-nav__row {
+    flex-wrap: nowrap;
+    gap: 0.1rem;
+  }
+
+  .site-nav a {
+    padding-inline: 0.6rem;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 900px) {
   .hero-inner {
     grid-template-columns: 1fr;
@@ -1745,15 +1770,18 @@ html[data-font-size="large"] .newsletter-page #WebToLeadForm textarea {
     display: none;
   }
 
-  .accessibility-widget {
-    right: 0.5rem;
-    bottom: 0.5rem;
-    left: 0.5rem;
-    justify-items: stretch;
+  /* En móvil el botón «Aa» vive en la cabecera fija, junto al menú, para no tapar el texto. */
+  .accessibility-widget,
+  body.has-global-audio-dock .accessibility-widget {
+    top: 0.75rem;
+    right: 1.25rem;
+    bottom: auto;
+    left: 1.25rem;
+    justify-items: end;
   }
 
-  body.has-global-audio-dock .accessibility-widget {
-    bottom: calc(0.5rem + 9rem);
+  .header-controls {
+    padding-right: 3.6rem;
   }
 
   .accessibility-trigger {
