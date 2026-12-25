@@ -4,7 +4,7 @@ title: "Imposible de aferrar"
 date: 2021-07-19 15:46:51 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "«Imposible de aferrar»: kusen de Daizan Soriano extraído de Vida simple, corazón profundo, del maestro zen Dokushô Villalba."
+description: "El mono y la luna en el agua: por qué sufrimos al querer retener lo que cambia. Lectura de Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-07-19-ImposibleDeAferrar.mp3"
 duration: "12:22"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/07/19/imposible-de-aferrar/"
 series: "Vida Simple, Corazón Profundo"
 ---
+
+## De qué trata
+
+Un mono intenta atrapar el reflejo de la luna y acaba en el agua. Esa imagen de la pintura zen ilustra *fukatoku*, lo imposible de aferrar. Ni el cuerpo ni las emociones ni las circunstancias se dejan retener. **Soltar es confiar en la corriente** en lugar de vivir con el freno de mano puesto.
 
 ## Notas
 

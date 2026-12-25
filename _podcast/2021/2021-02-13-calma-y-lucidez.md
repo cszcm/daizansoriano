@@ -4,7 +4,7 @@ title: "Calma y lucidez"
 date: 2021-02-13 09:57:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "«Calma y lucidez»: kusen extraído de Fluyendo en el presente eterno, de Dokushô Villalba, grabado en la práctica online de la CBSZ el 12 de febrero de 2021."
+description: "Dispersión y somnolencia, dos dificultades de la meditación, y cómo equilibrarlas con concentración y observación. Lectura de Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-02-13-Calma-y-lucidez-editado.mp3"
 duration: "4:23"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/02/13/calma-y-lucidez/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+Una lectura breve y muy práctica sobre dos dificultades habituales. Si la mente se dispersa, conviene reforzar la concentración. Si se adormece, la observación. **Calma y lucidez se cultivan juntas**, como las dos alas de un pájaro.
 
 ## Notas
 

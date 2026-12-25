@@ -4,7 +4,7 @@ title: "Sonriendo"
 date: 2020-12-29 17:04:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba . Grabación realizada en el Dojo Zen Kômyô de Alicante"
+description: "La sonrisa interior en zazen: relajar el rostro y quitarse importancia. Lectura de Dokushô Villalba en la voz de Daizan Soriano."
 audio_url: "/assets/mp3/2020/2020-12-29-Sonriendo-Fluyendo-en-el-Presente-Eterno.mp3"
 duration: "5:24"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2020/12/29/sonriendo/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+La firmeza de zazen no está reñida con la ligereza. Este texto invita a relajar el rostro y a dejar que nazca **una sonrisa interior**, capaz de aflojar las ideas que nos obsesionan. Tomarse demasiado en serio también es una forma de rigidez.
 
 ## Notas
 

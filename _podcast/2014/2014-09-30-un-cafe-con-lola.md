@@ -4,7 +4,7 @@ title: "Un café con Lola"
 date: 2014-09-30 22:08:34 +0000
 categories: [podcast]
 tags: [podcast, entrevista, entrevistas, radio, soto zen, dharma]
-description: "Conversación radiofónica con Lola Torrent sobre meditación, práctica y budismo zen en una primera experiencia en directo."
+description: "Entrevista en Onda Cero Alicante (2014): qué es el zen, por qué nos cuesta parar y cómo llevar la meditación a la vida diaria y a la escuela."
 image: /assets/images/2014/un-cafe-con-lola-img1.jpg
 audio_url: "/assets/mp3/2014/2014-09-30-UnCafeConLolaEditado.mp3"
 duration: "30:01"
@@ -13,6 +13,14 @@ audio_length: 21632887
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2014/09/30/un-cafe-con-lola/"
 ---
+
+## De qué trata
+
+En 2014, Lola Torrent invitó a Samuel Soriano al estreno de su programa en Onda Cero Alicante. Es una conversación cercana, buena para quien no sabe nada de zen.
+
+Hablan de la prisa, de lo que nos falta y de lo que solemos hacer para no sentirlo. Frente a eso, el zen propone algo muy simple: **sentarse y sentirse**. No se trata de vaciar la mente, sino de observar lo que aparece.
+
+También conversan sobre la responsabilidad que trae la conciencia, el miedo al cambio y la experiencia de guiar meditaciones con música para niñas y niños de primaria. El programa se cierra con un fragmento de *Canto al corazón de la confianza*, el comentario de Dokushô Villalba al *Xin Xin Ming*.
 
 ## Notas
 

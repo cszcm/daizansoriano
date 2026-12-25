@@ -4,7 +4,7 @@ title: "Meditación guiada: atención a los contenidos mentales."
 date: 2021-04-25 20:28:45 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Meditación guiada centrada en la atención a los contenidos mentales, compartida en un curso de profundización de la Escuela de Atención Plena."
+description: "Meditación guiada de 30 minutos para observar pensamientos y emociones sin engancharse a ellos, partiendo de la postura y la respiración."
 audio_url: "/assets/mp3/2021/2021-04-25-meditacionguiadacontenidosmentales.mp3"
 duration: "30:28"
 audio_type: "audio/mpeg"
@@ -12,6 +12,17 @@ audio_length: 29277178
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/04/25/meditacion-guiada-atencion-a-los-contenidos-mentales/"
 ---
+
+## Sobre esta meditación
+
+Esta meditación guiada, de media hora, enseña a **observar los contenidos mentales sin seguirlos ni rechazarlos**.
+
+1. **Postura y respiración.** Primero se establece la atención en el cuerpo que respira. Contar respiraciones puede ayudar.
+2. **Observar.** Después se atiende a lo que aparece con más fuerza: una sensación, una emoción, un recuerdo, un juicio. Basta con reconocerlo y nombrarlo.
+3. **Ecuanimidad.** Si surge apego o rechazo, eso mismo pasa a ser lo observado.
+4. **Dejar pasar.** Como quien se sienta a la orilla de un río y mira correr el agua.
+
+Si te dispersas o la emoción te desborda, vuelve a la respiración. Hay silencios largos: forman parte de la práctica. Termina con unos deseos de felicidad y ecuanimidad para todos los seres.
 
 ## Notas
 

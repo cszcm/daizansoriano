@@ -4,7 +4,7 @@ title: "Montaña y río"
 date: 2021-02-06 09:49:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "«Montaña y río»: kusen extraído de Fluyendo en el presente eterno, de Dokushô Villalba, grabado en la práctica online de la CBSZ el 5 de febrero de 2021."
+description: "La mente fluye como un río y la conciencia observa como una montaña: la imagen de Dōgen en una lectura de Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-02-06-Montanayrio.mp3"
 duration: "13:02"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/02/06/montana-y-rio/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+Meditar no es dejar la mente en blanco ni construir un dique contra los pensamientos. Con la imagen del *sansui* de Dōgen, el texto describe la actitud justa: **el río de la mente fluye y la montaña de la conciencia observa**, estable. También explica qué hacer cuando la corriente nos arrastra.
 
 ## Notas
 

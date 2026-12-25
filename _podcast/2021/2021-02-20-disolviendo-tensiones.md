@@ -4,7 +4,7 @@ title: "Disolviendo tensiones"
 date: 2021-02-20 11:44:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "«Disolviendo tensiones»: kusen extraído de Fluyendo en el presente eterno, de Dokushô Villalba, grabado en la práctica online de la CBSZ el 19 de febrero de 2021."
+description: "Cómo reconocer y soltar las tensiones del cuerpo, y su relación con el miedo y el control. Lectura zen de Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-02-20-Disolviendo-tensiones.mp3"
 duration: "7:16"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/02/20/disolviendo-tensiones/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+Detrás de una tensión del cuerpo puede haber miedo o deseo de controlarlo todo. El texto propone aprender a localizarla y observarla **sin añadir tensión a la tensión**. Así es más fácil comprender de dónde viene y dejar que se afloje.
 
 ## Notas
 

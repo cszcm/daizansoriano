@@ -4,7 +4,7 @@ title: "Reconocimiento"
 date: 2021-01-16 17:10:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba, grabado en el Dojo Zen Kômyô de Alicante."
+description: "Estudiarse es olvidarse de uno mismo: una lectura de Dokushô Villalba sobre Dōgen, la identidad y la necesidad de reconocimiento."
 audio_url: "/assets/mp3/2021/2021-01-16-Reconocimiento-Fluyendo-en-el-eterno-presente.mp3"
 duration: "7:29"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/01/16/reconocimiento/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+Parte de una conocida enseñanza de Dōgen: estudiar la Vía es estudiarse, y estudiarse es olvidarse de uno mismo. ¿Qué queda cuando soltamos la imagen que tenemos de quiénes somos? Quien está de verdad en lo que hace **deja de necesitar que lo reconozcan**.
 
 ## Notas
 

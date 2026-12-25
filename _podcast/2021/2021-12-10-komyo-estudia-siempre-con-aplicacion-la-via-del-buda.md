@@ -4,7 +4,7 @@ title: "Kômyô – Estudia siempre con aplicación la Vía del Buda"
 date: 2021-12-10 05:28:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Lectura de un texto del libro Kômyô. Clara Luz, del maestro zen Dokushô Villalba, en el dojo zen Kômyô de Alicante."
+description: "La atención constante despeja la mente como un cielo nublado. Lectura de Kômyô. Clara luz, de Dokushô Villalba."
 audio_url: "/assets/mp3/2021/Komyo-Estudia-siempre-con-aplicacion-la-Via-del-Buddha.mp3"
 duration: "7:06"
 audio_type: "audio/mpeg"
@@ -12,6 +12,10 @@ audio_length: 7413888
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/12/10/komyo-estudia-siempre-con-aplicacion-la-via-del-buda/"
 ---
+
+## De qué trata
+
+Acumular horas de meditación no basta: lo decisivo es la calidad de la presencia. El texto advierte del riesgo de acomodarse o de usar el zen para adornar la propia imagen. Con una atención sostenida, **entre un pensamiento y otro empieza a asomar la claridad**, como el sol entre las nubes.
 
 ## Notas
 

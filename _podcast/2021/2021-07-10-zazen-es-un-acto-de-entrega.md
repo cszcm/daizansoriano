@@ -4,7 +4,7 @@ title: "Zazen es un acto de entrega"
 date: 2021-07-10 07:33:20 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "«Zazen es un acto de entrega»: kusen de Daizan Soriano extraído de Vida simple, corazón profundo, del maestro zen Dokushô Villalba."
+description: "Zazen como entrega: observar sin elegir ni rechazar, y soltar. Lectura de Vida simple, corazón profundo, de Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-07-10-ZazenEsUnActoDeEntrega.mp3"
 duration: "12:51"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/07/10/zazen-es-un-acto-de-entrega/"
 series: "Vida Simple, Corazón Profundo"
 ---
+
+## De qué trata
+
+Podemos meditar encerrados en nuestras propias emociones o aprender a observarlas con claridad. El texto describe esa conciencia que es testigo y no toma partido. Después da un paso más: **soltar incluso el esfuerzo de meditar** y confiar el cuerpo y la mente al instante presente.
 
 ## Notas
 

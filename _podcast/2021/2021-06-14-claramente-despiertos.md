@@ -4,7 +4,7 @@ title: "Claramente despiertos"
 date: 2021-06-14 17:13:39 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "«Claramente despiertos»: kusen de Daizan Soriano extraído de Vida simple, corazón profundo, del maestro zen Dokushô Villalba."
+description: "Permanecer despiertos instante tras instante, en el dojo y en la vida diaria. Lectura zen de Vida simple, corazón profundo, de Dokushô Villalba."
 audio_url: "/assets/mp3/2021/2021-06-14-ClaramenteDespiertos.mp3"
 duration: "21:21"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/06/14/claramente-despiertos/"
 series: "Vida Simple, Corazón Profundo"
 ---
+
+## De qué trata
+
+¿Y si no hubiera vacaciones para la conciencia? Descansar es necesario, pero también se puede descansar despiertos. El texto recorre los gestos del templo, el pez de madera que nunca cierra los ojos y la conocida imagen de las montañas que dejan de ser montañas y vuelven a serlo. **La práctica es una costura hecha instante a instante.**
 
 ## Notas
 

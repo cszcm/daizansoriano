@@ -4,7 +4,7 @@ title: "El santo olvido de sí"
 date: 2021-02-27 12:06:15 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba sobre el santo olvido de sí."
+description: "«No hago nada», responde un monje sentado en zazen. Lectura de Dokushô Villalba sobre el olvido de sí y la atención sin dueño."
 audio_url: "/assets/mp3/2021/2021-02-27-El-olvido-de-si.mp3"
 duration: "7:19"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/02/27/el-santo-olvido-de-si/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+Un maestro pregunta a un monje sentado en zazen qué está haciendo. «Nada», responde. A partir de esta historia, el texto explora qué ocurre cuando se desvanece la idea de «yo estoy meditando» y queda solo **una atención que no pertenece a nadie**.
 
 ## Notas
 

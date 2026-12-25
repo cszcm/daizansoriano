@@ -4,7 +4,7 @@ title: "Más allá del más allá"
 date: 2021-03-06 09:39:37 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba sobre ir más allá del más allá."
+description: "El dolor muestra nuestros límites y nos invita a ampliarlos poco a poco. Lectura de Dokushô Villalba sobre atención y compasión en zazen."
 audio_url: "/assets/mp3/2021/2021-03-06-MasAllaDelMasAlla.mp3"
 duration: "6:51"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/03/06/mas-alla-del-mas-alla/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+¿Qué nos enseña el dolor en zazen? Primero, humildad: nos muestra dónde están ahora nuestros límites. Después, la posibilidad de ampliarlos poco a poco, **con atención y compasión hacia uno mismo**. El «paso al frente ante el abismo» del que habla el zen es una imagen, no un consejo literal.
 
 ## Notas
 

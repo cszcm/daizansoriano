@@ -4,7 +4,7 @@ title: "Trascendiendo la dualidad"
 date: 2021-03-12 17:40:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Kusen extraído del libro Fluyendo en el Presente Eterno de Dokushô Villalba sobre trascender la dualidad en la práctica."
+description: "Luz y oscuridad se necesitan como los dos pies al caminar. Lectura de Dokushô Villalba sobre el Sandōkai y la vía del medio."
 audio_url: "/assets/mp3/2021/2021-03-12-TrascendiendoLaDualidad.mp3"
 duration: "7:27"
 audio_type: "audio/mpeg"
@@ -13,6 +13,10 @@ explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/03/12/trascendiendo-la-dualidad/"
 series: "Fluyendo en el Presente Eterno"
 ---
+
+## De qué trata
+
+Con unos versos del *Sandōkai*, de Shitou Xiqian (Sekitō Kisen), el texto cuestiona la costumbre de dividirlo todo en bueno o malo. **Luz y oscuridad se necesitan**, como los dos pies al caminar. Verlo así ayuda a no pasar de un extremo emocional al otro.
 
 ## Notas
 
