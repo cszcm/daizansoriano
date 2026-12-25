@@ -1,16 +1,16 @@
 ---
 layout: default
-title: "Cronica introduccion en Luz Serena"
+title: "Crónica introducción en Luz Serena"
 date: 2012-01-06
-description: "Cronica temprana de introduccion en Luz Serena sobre el paso del ritmo exterior al silencio y al reconocimiento interior."
+description: "Crónica temprana de introducción en Luz Serena sobre el paso del ritmo exterior al silencio y al reconocimiento interior."
 permalink: /cronicas/cronica-introduccion-en-luz-serena/
 image: /assets/images/2012/cronica-introduccion-en-luz-serena-img1.jpg
 ---
 
 <article class="post">
   <header class="post-header">
-    <p class="post-meta">Cronica - 06 Jan 2012</p>
-    <h1 class="post-title">Cronica introduccion en Luz Serena</h1>
+    <p class="post-meta">Crónica - 06 Jan 2012</p>
+    <h1 class="post-title">Crónica introducción en Luz Serena</h1>
     <p class="post-subtitle">Relato temprano sobre entrar en Luz Serena y dejar que el silencio transforme el ritmo de la experiencia.</p>
   </header>
 

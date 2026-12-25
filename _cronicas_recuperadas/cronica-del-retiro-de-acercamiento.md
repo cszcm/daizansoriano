@@ -1,16 +1,16 @@
 ---
 layout: default
-title: "Cronica del Retiro de Acercamiento"
+title: "Crónica del Retiro de Acercamiento"
 date: 2021-05-09
-description: "Cronica del retiro de acercamiento celebrado en Luz Serena del 30 de abril al 2 de mayo de 2021, con testimonio de Luz."
+description: "Crónica del retiro de acercamiento celebrado en Luz Serena del 30 de abril al 2 de mayo de 2021, con testimonio de Luz."
 permalink: /cronicas/cronica-del-retiro-de-acercamiento/
 image: /assets/images/2021/cronica-del-retiro-de-acercamiento-img1.jpg
 ---
 
 <article class="post">
   <header class="post-header">
-    <p class="post-meta">Cronica - 09 May 2021</p>
-    <h1 class="post-title">Cronica del Retiro de Acercamiento</h1>
+    <p class="post-meta">Crónica - 09 May 2021</p>
+    <h1 class="post-title">Crónica del Retiro de Acercamiento</h1>
     <p class="post-subtitle">Memoria del retiro celebrado en Luz Serena del 30 de abril al 2 de mayo de 2021.</p>
   </header>
 

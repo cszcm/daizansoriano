@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "Recuerdos del retiro de introduccion, Ango de verano del 2023"
+title: "Recuerdos del retiro de introducción, Ango de verano del 2023"
 date: 2023-09-27
-description: "Carta de Gaspar sobre el retiro de introduccion a zazen celebrado en Luz Serena durante el Ango de verano del 2023."
+description: "Carta de Gaspar sobre el retiro de introducción a zazen celebrado en Luz Serena durante el Ango de verano del 2023."
 permalink: /cronicas/recuerdos-del-retiro-de-introduccion-ango-de-verano-2023/
 image: /assets/images/2023/recuerdos-del-retiro-de-introduccion-ango-de-verano-2023-img1.jpg
 ---
 
 <article class="post">
   <header class="post-header">
-    <p class="post-meta">Cronica - 27 Sep 2023</p>
-    <h1 class="post-title">Recuerdos del retiro de introduccion, Ango de verano del 2023</h1>
-    <p class="post-subtitle">Carta de Gaspar y memoria viva de un retiro de introduccion a zazen en Luz Serena.</p>
+    <p class="post-meta">Crónica - 27 Sep 2023</p>
+    <h1 class="post-title">Recuerdos del retiro de introducción, Ango de verano del 2023</h1>
+    <p class="post-subtitle">Carta de Gaspar y memoria viva de un retiro de introducción a zazen en Luz Serena.</p>
   </header>
 
   <div class="post-content">

@@ -40,8 +40,8 @@ En lugar de rechazar esta insatisfacción, el practicante de la Vía la observa,
 
 No hay que confundir este estado de aceptación ecuánime con pasividad, todo lo contrario, es una tarea activa y profunda de autoconocimiento que requiere un gran desarrollo de la atención plena y la compasión hacia uno mismo y los demás. Naturalmente, sin violentar ni forzar absolutamente nada, caminando paso a paso hacia una vida más plena y armoniosa, en conexión con la totalidad de la existencia.
 
-> Si deseas ver la verdad ante ti,
-> no tomes partido a favor ni en contra de nada.
+> No persigas lo que surge de los fenómenos,
+> ni te aferres a la vacuidad.
 
 En nuestra vida cotidiana, estamos inmersos en un flujo constante de estímulos, eventos, emociones y pensamientos, lo que en budismo se llama «fenómenos» o «dharmas». Estos fenómenos son cambiantes, transitorios y carecen de esencia fija. Sin embargo, la mente condicionada tiende a aferrarse a ellos, a verlos como algo concreto y estable. Este apego a los fenómenos provoca sufrimiento porque olvidamos su naturaleza impermanente. Corremos detrás de ellos en un esfuerzo inútil por encontrar seguridad o felicidad en lo que, por su misma naturaleza, no puede ofrecernos estabilidad.
 

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Un maestro zen en la prision de Villena"
-description: "Entrada recuperada del archivo antiguo sobre una conferencia y un curso de mindfulness basado en la tradicion budista en el centro penitenciario de Villena."
+title: "Un maestro zen en la prisión de Villena"
+description: "Entrada recuperada del archivo antiguo sobre una conferencia y un curso de mindfulness basado en la tradición budista en el centro penitenciario de Villena."
 permalink: /general/un-maestro-zen-en-la-prision-de-villena/
 image: /assets/daizan.jpg
 date: 2023-01-28
@@ -13,8 +13,8 @@ tags: [archivo-recuperado, prision, mindfulness]
 <article class="post">
   <header class="post-header">
     <p class="post-meta">Archivo recuperado · Testimonio · 28 Jan 2023</p>
-    <h1 class="post-title">Un maestro zen en la prision de Villena</h1>
-    <p class="post-subtitle">Entrada recuperada integramente del archivo antiguo sobre una conferencia y un curso de cinco semanas en el centro penitenciario de Villena.</p>
+    <h1 class="post-title">Un maestro zen en la prisión de Villena</h1>
+    <p class="post-subtitle">Entrada recuperada íntegramente del archivo antiguo sobre una conferencia y un curso de cinco semanas en el centro penitenciario de Villena.</p>
   </header>
 
   <div class="post-content">

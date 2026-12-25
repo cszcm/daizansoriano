@@ -2,14 +2,14 @@
 layout: default
 title: "La experiencia presente"
 date: 2015-08-18
-description: "Cronica de Lola Torrent sobre una sesshin de introduccion en Luz Serena y el modo en que el silencio transforma la experiencia."
+description: "Crónica de Lola Torrent sobre una sesshin de introducción en Luz Serena y el modo en que el silencio transforma la experiencia."
 permalink: /cronicas/la-experiencia-presente/
 image: /assets/images/2015/la-experiencia-presente-img1.jpg
 ---
 
 <article class="post">
   <header class="post-header">
-    <p class="post-meta">Cronica - 18 Aug 2015</p>
+    <p class="post-meta">Crónica - 18 Aug 2015</p>
     <h1 class="post-title">La experiencia presente</h1>
     <p class="post-subtitle">Texto de archivo sobre la dificultad de transmitir con palabras una experiencia de sesshin.</p>
   </header>

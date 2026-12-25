@@ -1,5 +1,6 @@
 ---
 title: "Ficha técnica"
+description: "Ficha técnica del libro Xin Xin Ming de Daizan Soriano: autoría, primera edición de abril de 2025, ISBN y licencia."
 xxm_order: 1
 source_file: "Section0001.md"
 xxm_is_appendix: true

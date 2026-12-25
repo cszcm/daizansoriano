@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "Transmision del Dharma a Daizan Soriano"
+title: "Transmisión del Dharma a Daizan Soriano"
 date: 2020-12-24
-description: "Texto completo de Jose Manuel Maceiras sobre la transmision del Dharma a Daizan Soriano en Luz Serena."
+description: "Texto completo de José Manuel Maceiras sobre la transmisión del Dharma a Daizan Soriano en Luz Serena."
 permalink: /cronicas/transmision-del-dharma-a-daizan-soriano/
 image: /assets/images/2020/transmision-del-dharma-a-daizan-soriano-img1.png
 ---
 
 <article class="post">
   <header class="post-header">
-    <p class="post-meta">Cronica - 24 Dec 2020</p>
-    <h1 class="post-title">Transmision del Dharma a Daizan Soriano</h1>
-    <p class="post-subtitle">Texto testimonial de Jose Manuel Maceiras sobre la ceremonia celebrada en Luz Serena.</p>
+    <p class="post-meta">Crónica - 24 Dec 2020</p>
+    <h1 class="post-title">Transmisión del Dharma a Daizan Soriano</h1>
+    <p class="post-subtitle">Texto testimonial de José Manuel Maceiras sobre la ceremonia celebrada en Luz Serena.</p>
   </header>
 
   <div class="post-content">

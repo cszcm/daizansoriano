@@ -1,5 +1,6 @@
 ---
 title: "Glosario"
+description: "Glosario del Xin Xin Ming: significado de Dharma, zazen y otros términos del budismo zen que aparecen en el libro."
 xxm_order: 21
 source_file: "Section0021.md"
 xxm_is_appendix: true

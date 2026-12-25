@@ -1,5 +1,6 @@
 ---
 title: "Bibliografía"
+description: "Bibliografía sobre el Xin Xin Ming: traducciones y comentarios consultados por Daizan Soriano para su libro."
 xxm_order: 22
 source_file: "Section0022.md"
 xxm_is_appendix: true

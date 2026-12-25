@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "La Danza de la Luz y la Sombra"
-description: "Poema dedicado a la relacion entre luz y sombra en el sendero del despertar, recuperado integramente del archivo antiguo."
+description: "Poema dedicado a la relación entre luz y sombra en el sendero del despertar, recuperado íntegramente del archivo antiguo."
 permalink: /general/la-danza-de-la-luz-y-la-sombra/
 image: /assets/daizan.jpg
 date: 2023-06-30
@@ -14,7 +14,7 @@ tags: [archivo-recuperado, poesia, no-dualidad]
   <header class="post-header">
     <p class="post-meta">Archivo recuperado · Ensayo poetico · 30 Jun 2023</p>
     <h1 class="post-title">La Danza de la Luz y la Sombra</h1>
-    <p class="post-subtitle">Poema inspirado en la ensenanza del maestro y los ancestros, recuperado integramente del archivo antiguo.</p>
+    <p class="post-subtitle">Poema inspirado en la enseñanza del maestro y los ancestros, recuperado íntegramente del archivo antiguo.</p>
   </header>
 
   <div class="post-content">

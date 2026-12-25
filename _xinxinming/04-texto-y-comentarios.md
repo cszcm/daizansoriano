@@ -1,5 +1,6 @@
 ---
 title: "Texto y Comentarios"
+description: "Versión libre y actual del Xin Xin Ming, el tratado zen sobre la confianza en la naturaleza original, con comentarios de Daizan Soriano."
 xxm_order: 4
 source_file: "Section0004.md"
 xxm_is_appendix: true

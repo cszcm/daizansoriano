@@ -2,7 +2,7 @@
 layout: post
 title: "Ser discípulo desde dentro"
 subtitle: "Sobre la experiencia real del discipulado: admiración, ambivalencia, proyecciones y lo que el espejo muestra"
-description: "Reflexión sobre lo que significa ser discípulo o discípula desde dentro: la diferencia entre entenderlo intelectualmente y vivirlo, las motivaciones ocultas, las proyecciones, y por qué la relación discipular puede convertirse en un espejo de práctica."
+description: "Qué significa ser discípulo o discípula desde dentro: motivaciones ocultas, proyecciones y la relación discipular como espejo de práctica."
 date: 2026-05-25 10:00:00 +0200
 categories: [Práctica]
 tags: [discipulado, maestro, practica, proyecciones, ego, soto zen, comunidad]

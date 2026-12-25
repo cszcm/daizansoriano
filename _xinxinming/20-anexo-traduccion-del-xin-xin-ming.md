@@ -1,5 +1,6 @@
 ---
 title: "Anexo: Traducción del Xìn Xīn Míng"
+description: "Traducción del Xin Xin Ming al castellano, verso a verso, con el texto original en chino y su transcripción en pinyin."
 xxm_order: 20
 source_file: "Section0020.md"
 xxm_is_appendix: true

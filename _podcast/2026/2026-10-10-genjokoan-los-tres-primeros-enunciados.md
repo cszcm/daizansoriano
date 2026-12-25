@@ -4,7 +4,7 @@ title: "Genjōkōan: los tres primeros enunciados"
 date: 2026-10-10 09:00:00 +0000
 categories: [podcast]
 tags: [podcast, genjokoan, dogen, soto zen, teisho, retiro, dharma]
-description: "Primer teisho del retiro de verano 2026 sobre el Genjōkōan de Dōgen: ser, vacuidad y más allá. La serie completa, con audios y textos, está en el curso de caminomedio.org."
+description: "Primer teisho del retiro de verano de 2026 sobre el Genjōkōan de Dōgen: ser, vacuidad y más allá."
 audio_url: "/assets/mp3/2026/2026-10-10-genjokoan-tres-primeros-enunciados.mp3"
 audio_type: "audio/mpeg"
 audio_length: 47275833

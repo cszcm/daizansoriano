@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Jataka. La virtud de la paciencia"
-description: "Jataka clasico sobre la paciencia como virtud central del camino, recuperado integramente del archivo antiguo."
+description: "Jataka clásico sobre la paciencia como virtud central del camino, recuperado íntegramente del archivo antiguo."
 permalink: /general/jataka-la-virtud-de-la-paciencia/
 image: /assets/daizan.jpg
 date: 2012-02-22
@@ -14,7 +14,7 @@ tags: [archivo-recuperado, paciencia, jataka]
   <header class="post-header">
     <p class="post-meta">Archivo recuperado · Recurso · 22 Feb 2012</p>
     <h1 class="post-title">Jataka. La virtud de la paciencia</h1>
-    <p class="post-subtitle">Relato budista clasico sobre la paciencia recuperado integramente del archivo antiguo.</p>
+    <p class="post-subtitle">Relato budista clásico sobre la paciencia recuperado íntegramente del archivo antiguo.</p>
   </header>
 
   <div class="post-content">

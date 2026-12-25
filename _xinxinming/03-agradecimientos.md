@@ -1,5 +1,6 @@
 ---
 title: "Agradecimientos"
+description: "Agradecimientos de Daizan Soriano a las personas que hicieron posible su libro de comentarios al Xin Xin Ming."
 xxm_order: 3
 source_file: "Section0003.md"
 xxm_is_appendix: true

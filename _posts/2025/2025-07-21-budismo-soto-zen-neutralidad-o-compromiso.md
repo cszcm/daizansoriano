@@ -12,9 +12,9 @@ tags: [compromiso, budismo, politica, neutralidad, soto zen]
 audio_length: 4020864
 ---
 
-En los años sesenta, el poeta Gary Snyder escribió un texto que se convirtió en un pequeño manifiesto para toda una generación. Lo llamó _Buddhism and the Coming Revolution_ [1] y allí planteaba que el budismo, en su esencia, era una forma natural de anarquismo: comunidades libres, sencillez de vida, respeto por la tierra y rechazo a toda forma de dominación. Aquella visión, nacida en el cruce entre la práctica zen y la contracultura de la época, inspiró a muchas personas.
+En los años sesenta, el poeta Gary Snyder escribió un texto que se convirtió en un pequeño manifiesto para toda una generación. Lo llamó _Buddhism and the Coming Revolution_ [^1] y allí planteaba que el budismo, en su esencia, era una forma natural de anarquismo: comunidades libres, sencillez de vida, respeto por la tierra y rechazo a toda forma de dominación. Aquella visión, nacida en el cruce entre la práctica zen y la contracultura de la época, inspiró a muchas personas.
 
-Lo cierto es que el budismo Soto Zen, tal y como lo practicamos y transmitimos en la CSZCM [2], no es un proyecto político ni un programa de transformación social. El budismo nació como un camino de liberación, como una vía directa para descubrir en la experiencia inmediata la raíz del sufrimiento y la posibilidad de vivir sin estar apegados ciegamente al ego. El riesgo de traducir el dharma en términos de ideología —sea anarquismo, marxismo o liberalismo— es reducir una enseñanza radicalmente universal a un molde histórico por definición limitado.
+Lo cierto es que el budismo Soto Zen, tal y como lo practicamos y transmitimos en la CSZCM [^2], no es un proyecto político ni un programa de transformación social. El budismo nació como un camino de liberación, como una vía directa para descubrir en la experiencia inmediata la raíz del sufrimiento y la posibilidad de vivir sin estar apegados ciegamente al ego. El riesgo de traducir el dharma en términos de ideología —sea anarquismo, marxismo o liberalismo— es reducir una enseñanza radicalmente universal a un molde histórico por definición limitado.
 
 Por otro lado, decir que el budismo “no es político” puede convertirse en una excusa para mirar hacia otro lado. Y la historia nos muestra que esa neutralidad significa complicidad con órdenes sociales injustos, como por ejemplo monjes legitimando guerras, templos sosteniendo castas, instituciones religiosas acomodadas al poder. Cuando el budismo olvida la dimensión social del sufrimiento, se traiciona a sí mismo.
 
@@ -28,5 +28,6 @@ En definitiva, no se trata de fundar un nuevo sistema socioeconómico ideal. Se 
 
 Ese es, quizá, el verdadero manifiesto del budismo Soto Zen: **continuar**. Continuar sentándonos, levantándonos, respirando, actuando, cuidando. Continuar sin esperar nada a cambio. Continuar porque ya en este mismo instante, la vida se manifiesta completa.
 
-[1]: Versión traducida https://caminomedio.org/zendodigital/articulos/buddhismo-la-revolucion-venidera-gary-snyder/
-[2]: Sitio oficial de la Comunidad Soto Zen Camino Medio https://caminomedio.org
+[^1]: Versión traducida <https://caminomedio.org/zendodigital/articulos/buddhismo-la-revolucion-venidera-gary-snyder/>
+
+[^2]: Sitio oficial de la Comunidad Soto Zen Camino Medio <https://caminomedio.org>

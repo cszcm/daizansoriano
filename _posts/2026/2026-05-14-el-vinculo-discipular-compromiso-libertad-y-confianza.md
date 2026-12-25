@@ -2,7 +2,7 @@
 layout: post
 title: "El vínculo discipular: compromiso, libertad y confianza"
 subtitle: "Sobre la asimetría funcional, la duda legítima y la autonomía espiritual en la relación maestro-discípulo"
-description: "Reflexión sobre lo que implica el vínculo discipular en la práctica Zen: igualdad esencial, diferencia funcional, el lugar de la duda y la libertad como fundamento del compromiso."
+description: "El vínculo discipular en el zen: igualdad esencial, diferencia funcional, el lugar de la duda y la libertad como base del compromiso."
 date: 2026-05-14 10:00:00 +0200
 categories: [Práctica]
 tags: [discipulado, maestro, confianza, libertad, practica, soto zen, comunidad]

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Entrevista a Samuel Soriano, instructor de meditacion zen"
+title: "Entrevista a Samuel Soriano, instructor de meditación zen"
 date: 2018-01-14
-description: "Entrevista integra publicada originalmente en Soto Zen sobre la practica en Alicante, el recorrido de Samuel Soriano y su experiencia en la via."
+description: "Entrevista íntegra publicada originalmente en Soto Zen sobre la práctica en Alicante, el recorrido de Samuel Soriano y su experiencia en la Vía."
 permalink: /entrevistas/entrevista-samuel-soriano-instructor-meditacion-zen/
 image: /assets/images/2018/entrevista-samuel-soriano-instructor-meditacion-zen-img1.jpeg
 ---
@@ -10,8 +10,8 @@ image: /assets/images/2018/entrevista-samuel-soriano-instructor-meditacion-zen-i
 <article class="post">
   <header class="post-header">
     <p class="post-meta">Entrevista · 14 Jan 2018</p>
-    <h1 class="post-title">Entrevista a Samuel Soriano, instructor de meditacion zen</h1>
-    <p class="post-subtitle">Conversacion publicada originalmente en Soto Zen sobre practica, comunidad y recorrido personal en la Via.</p>
+    <h1 class="post-title">Entrevista a Samuel Soriano, instructor de meditación zen</h1>
+    <p class="post-subtitle">Conversación publicada originalmente en Soto Zen sobre práctica, comunidad y recorrido personal en la Vía.</p>
   </header>
 
   <div class="post-content">
