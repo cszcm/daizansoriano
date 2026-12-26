@@ -16,7 +16,7 @@ tags:
     "zazen",
     "discernimiento",
   ]
-audio_length: 7054430
+audio_length: 7048160
 voz_sintetica: true
 ---
 
