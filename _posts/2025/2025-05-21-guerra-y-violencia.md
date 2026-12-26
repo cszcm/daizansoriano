@@ -9,7 +9,7 @@ redirect_from:
   - /2025/05/21/guerra-y-violencia/
 categories: [Paz]
 tags: [no violencia, guerra, paz, compasion, interdependencia]
-audio_length: 11109872
+audio_length: 11114887
 voz_sintetica: true
 ---
 
