@@ -26,6 +26,15 @@ Le acompaña su vecino Sancho Pacha, que entiende poco del tercer ojo, pero llev
 
 En el camino aparecen el coaching cuántico, los retiros de silencio, las constelaciones familiares, las canalizaciones por suscripción y el gurú que promete no morir nunca. Una geografía reconocible, habitada aquí por personajes y situaciones de ficción.
 
+## Un olivo en el camino
+
+En una de las paradas de su viaje, Alonso y Sancho se encuentran con un viejo que poda un olivo. No vende nada ni promete nada. Este vídeo, de menos de un minuto, recrea ese momento.
+
+<video controls playsinline preload="none" width="720" height="1280" poster="/assets/images/2026/los-molinos-del-despertar-olivo.jpg" aria-label="Vídeo de animación: Alonso y Sancho se detienen junto a un viejo que poda un olivo" style="display:block;max-width:360px;width:100%;height:auto;margin:0 auto 2rem;">
+  <source src="/assets/videos/2026/los-molinos-del-despertar-olivo.mp4" type="video/mp4">
+  <a href="/assets/videos/2026/los-molinos-del-despertar-olivo.mp4">Ver el vídeo</a>
+</video>
+
 ## Reírnos también de nuestra búsqueda
 
 La sátira tiene una ventaja: permite acercarnos a nuestras contradicciones sin tener que resolverlas enseguida. Podemos sonreír ante la credulidad de Alonso y, unas páginas después, reconocer algo nuestro en su necesidad de encontrar a alguien que le explique cómo vivir.
