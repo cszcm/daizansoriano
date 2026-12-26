@@ -3,13 +3,14 @@ layout: post
 title: "Harari, la ética de la IA y la mirada budista: deontología, utilitarismo y compasión en diálogo"
 subtitle: ""
 description: "Diálogo entre Harari, deontología, utilitarismo y ética budista para pensar la IA desde la compasión."
-duration: "10:39"
+duration: "12:37"
 date: 2025-06-21 09:00:00 +0100
 redirect_from:
   - /2025/06/21/la-etica-de-la-ia/
 categories: [Ética]
 tags: [IA, etica, tecnologia, compasion, harari]
-audio_length: 10224000
+audio_length: 12115562
+voz_sintetica: true
 ---
 
 Estoy leyendo el último libro de **_Yuval Noah Harari_**, _Nexus: Una breve historia de las redes de información desde la Edad de Piedra hasta la IA_. En él, Harari explora cómo la información ha tejido la historia humana y cómo la irrupción de la inteligencia artificial abre un capítulo sin precedentes. Entre sus reflexiones, dedica un espacio a un asunto que como budista me parece clave: qué principios éticos deberían guiar a la IA. Este texto no es un resumen del libro, sino un diálogo con sus propuestas desde la práctica del budismo soto zen.
