@@ -26,6 +26,15 @@ Le acompaña su vecino Sancho Pacha, que entiende poco del tercer ojo, pero llev
 
 En el camino aparecen el coaching cuántico, los retiros de silencio, las constelaciones familiares, las canalizaciones por suscripción y el gurú que promete no morir nunca. Una geografía reconocible, habitada aquí por personajes y situaciones de ficción.
 
+## Un molino que acepta tarjeta
+
+Donde don Quijote veía gigantes, Alonso ve maestros. En este vídeo se encuentra con un molino muy dispuesto a despertarle, mientras Sancho apunta los gastos.
+
+<video controls playsinline preload="none" width="720" height="1280" poster="/assets/images/2026/los-molinos-del-despertar-molino.jpg" aria-label="Vídeo de animación: Alonso paga con tarjeta a un molino que promete el despertar y Sancho anota los gastos" style="display:block;max-width:360px;width:100%;height:auto;margin:0 auto 2rem;">
+  <source src="/assets/videos/2026/los-molinos-del-despertar-molino.mp4" type="video/mp4">
+  <a href="/assets/videos/2026/los-molinos-del-despertar-molino.mp4">Ver el vídeo</a>
+</video>
+
 ## Un olivo en el camino
 
 En una de las paradas de su viaje, Alonso y Sancho se encuentran con un viejo que poda un olivo. No vende nada ni promete nada. Este vídeo, de menos de un minuto, recrea ese momento.
