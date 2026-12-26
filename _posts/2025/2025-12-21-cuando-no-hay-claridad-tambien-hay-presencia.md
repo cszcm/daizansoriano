@@ -9,7 +9,7 @@ redirect_from:
   - /2025/12/21/cuando-no-hay-claridad-tambien-hay-presencia/
 categories: [Zen]
 tags: [zazen, presencia, no dualidad, soto zen, dongshan]
-audio_length: 7292678
+audio_length: 7293514
 voz_sintetica: true
 ---
 
