@@ -4,13 +4,14 @@ title: "Avatar y la pedagogía invisible de la violencia"
 subtitle: ""
 description: "Lectura crítica de Avatar y de cómo ciertas narrativas culturales normalizan la violencia como respuesta al conflicto."
 image: /assets/daizan.jpg
-duration: "5:04"
+duration: "5:59"
 date: 2026-01-11 09:00:00 +0100
 redirect_from:
   - /2026/01/11/avatar-y-la-pedagogia-invisible-de-la-violencia/
 categories: [Sociedad]
 tags: [no violencia, violencia, cultura, familia, compasion]
-audio_length: 4869120
+audio_length: 5757098
+voz_sintetica: true
 ---
 
 El fin de semana fui al cine con mi familia a ver _Avatar: Fuego y ceniza_. Fue una tarde tranquila, con palomitas y la sensación agradable que da estar compartiendo algo bonito con seres queridos. Salimos contentos por el espectáculo visual, pero personalmente me quedé con una sensación de incomodidad.
