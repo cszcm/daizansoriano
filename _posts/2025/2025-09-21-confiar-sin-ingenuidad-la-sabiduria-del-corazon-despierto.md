@@ -9,7 +9,7 @@ redirect_from:
   - /2025/09/21/confiar-sin-ingenuidad-la-sabiduria-del-corazon-despierto/
 categories: [Práctica]
 tags: [confianza, buenismo, compasion, zazen, discernimiento]
-audio_length: 12298148
+audio_length: 12297312
 voz_sintetica: true
 ---
 
