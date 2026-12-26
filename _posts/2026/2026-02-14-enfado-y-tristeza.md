@@ -4,13 +4,14 @@ title: Cuando el enfado y la tristeza también son la Vía
 subtitle: "Practicar zazen cuando el corazón está enfadado o triste"
 description: "Reflexión sobre el enfado y la tristeza y cómo practicar cuando están presentes."
 image: /assets/images/2026/zafu.png
-duration: "5:10"
+duration: "6:22"
 date: 2026-02-14 09:00:00 +0100
 redirect_from:
   - /2026/02/14/enfado-y-tristeza/
 categories: [Práctica]
 tags: [emociones, enfado, tristeza, zazen, soto zen]
-audio_length: 5335680
+audio_length: 6124070
+voz_sintetica: true
 ---
 
 Hay momentos en la vida en los que a uno le gustaría que todo fuese más sencillo pero... la tristeza, el enfado y todo tipo de emociones difíciles aparecen en el día a día. Después de años sentándome, estudiando, acompañando a otras personas en la Vía, de pronto aparece una contracción interior que no encaja con la imagen que se espera de un maestro zen. ¿no debería estar ya más allá de todo esto?
