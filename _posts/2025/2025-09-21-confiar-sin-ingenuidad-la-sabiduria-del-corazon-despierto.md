@@ -3,13 +3,14 @@ layout: post
 title: "La sabiduría del corazón despierto"
 subtitle: ""
 description: "Diferencia entre confianza incondicional y buenismo, y cómo cultivarla con discernimiento en la práctica."
-duration: "12:26"
+duration: "12:48"
 date: 2025-09-21 09:00:00 +0100
 redirect_from:
   - /2025/09/21/confiar-sin-ingenuidad-la-sabiduria-del-corazon-despierto/
 categories: [Práctica]
 tags: [confianza, buenismo, compasion, zazen, discernimiento]
-audio_length: 11934336
+audio_length: 12298148
+voz_sintetica: true
 ---
 
 La confianza es una de las cualidades más profundas del corazón humano. Sin ella, la vida se vuelve una defensa constante, pero con ella se abre la posibilidad de una existencia plena, sin miedo ni control. Pero en el camino espiritual es necesario distinguir entre la **confianza incondicional**, que surge de la comprensión profunda de la realidad, y el **buenismo**, que es una forma de ingenuidad disfrazada de bondad. Esta diferencia no es un matiz intelectual, sino una cuestión vital, ya que de ella depende que nuestra práctica sea auténtica o una ilusión amable.
