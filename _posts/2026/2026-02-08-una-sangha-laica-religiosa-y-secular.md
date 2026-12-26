@@ -4,13 +4,14 @@ title: Una sangha laica, religiosa y secular
 subtitle: "Prefacio del libro Camino Medio"
 description: "Fragmento del libro Camino Medio sobre la forma de una sangha laica, religiosa y secular en el mundo contemporáneo."
 image: /assets/images/2026/librocaminomedio.png
-duration: "7:56"
+duration: "9:02"
 date: 2026-02-08 09:00:00 +0100
 redirect_from:
   - /2026/02/08/una-sangha-laica-religiosa-y-secular/
 categories: [Comunidad]
 tags: [libros, sangha, soto zen, secularizacion, camino medio]
-audio_length: 7622784
+audio_length: 8674860
+voz_sintetica: true
 ---
 
 **Esta entrada forma parte de mi libro [_Camino Medio_](https://amzn.to/46ESKlj), que ya está publicado.**
