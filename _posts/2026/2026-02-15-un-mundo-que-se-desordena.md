@@ -4,13 +4,14 @@ title: Un mundo que se desordena y la práctica del dharma del buda
 subtitle: "Impermanencia, miedo y lucidez en tiempos de fractura"
 description: "Reflexión desde el dharma sobre el desorden global, el miedo colectivo y la práctica de una acción lúcida sin odio ni cinismo."
 image: /assets/daizan.jpg
-duration: "13:35"
+duration: "16:05"
 date: 2026-02-15 09:00:00 +0100
 redirect_from:
   - /2026/02/15/un-mundo-que-se-desordena/
 categories: [Sociedad]
 tags: [dharma, impermanencia, interdependencia, politica, sufrimiento]
-audio_length: 13898496
+audio_length: 15446658
+voz_sintetica: true
 ---
 
 Hay épocas en las que la realidad parece perder su forma habitual, como si el suelo bajo los pies se volviera arena y las narrativas que la mantenían estable en nuestra mente comenzaran a tambalearse. Cuando una época así llega, muchas personas sienten que lo viejo se desmorona y que lo nuevo no termina de aparecer. En muchas personas esto produce un estado en el que el cuerpo se tensa, la imaginación se vuelve apocalíptica o, al contrario, se aferra a una esperanza voluntarista, a un buenismo optimista a prueba de bombas. Desde el dharma del buda, ambos movimientos son comprensibles, pero también son dos formas de evitar el contacto directo con lo que está ocurriendo: la primera convierte el presente en una condena; la segunda, en promesa idealizada. La práctica del dharma nos da otra opción: mirar sin fabricar un refugio mental, y ver qué revela esa mirada.
