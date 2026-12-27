@@ -6,6 +6,9 @@ description: "Reflexión crítica sobre el uso de redes libres y software libre 
 date: 2026-04-10 10:00:00 +0200
 categories: [Sociedad]
 tags: [tecnologia, software libre, redes libres, etica, practica, soto zen]
+duration: "10:36"
+audio_length: 10187051
+voz_sintetica: true
 ---
 
 Se suele decir que la tecnología es neutral, que todo depende del uso que hagamos de ella. Esta idea resulta cómoda porque nos permite beneficiarnos de herramientas profundamente invasivas sin interrogarnos demasiado por la estructura ética que las sostiene. Pero no es verdad. La tecnología nunca es del todo neutral. Toda herramienta incorpora una visión del mundo, una forma de ordenar la atención, de distribuir el poder y de modelar el comportamiento. Y cuando una tecnología penetra en la vida cotidiana de millones de personas, deja de ser un simple instrumento personal para convertirse en una herramienta muy poderosa en manos de personas que en muchas ocasiones se ha demostrado con principios muy alejados de una ética sana.
