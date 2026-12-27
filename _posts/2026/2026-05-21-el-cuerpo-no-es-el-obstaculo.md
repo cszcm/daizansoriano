@@ -6,6 +6,9 @@ description: "El cuerpo no es un obstáculo para zazen, sino el camino mismo: el
 date: 2026-05-21 10:00:00 +0200
 categories: [Práctica]
 tags: [zazen, cuerpo, impermanencia, dogen, soto zen, practica, dolor, shikantaza]
+duration: "9:14"
+audio_length: 8878399
+voz_sintetica: true
 ---
 
 Muchas personas llegan a la práctica de zazen con un cuerpo cansado. A veces hay dolor en las cervicales, tensión en la espalda, molestias en las rodillas o en los hombros. El paso de los años deja su huella. También la vida cotidiana, con sus exigencias, preocupaciones y esfuerzos, se inscribe silenciosamente en la musculatura, en la respiración, en la postura.
