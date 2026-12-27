@@ -4,13 +4,14 @@ title: El dedo, la luna y la inquietud de preguntar
 subtitle: "Las preguntas que abren la práctica"
 description: "Reflexión sobre la diferencia entre preguntas superficiales y preguntas profundas en la práctica Soto Zen."
 image: /assets/images/2026/zafu.png
-duration: "10:20"
+duration: "7:22"
 date: 2026-02-21 09:00:00 +0100
 redirect_from:
   - /2026/02/21/el-dedo-la-luna-y-la-inquietud-de-preguntar/
 categories: [Práctica]
 tags: [preguntas, ensenanzas, practica, zazen, soto zen]
-audio_length: 5712768
+audio_length: 7076592
+voz_sintetica: true
 ---
 
 En la tradición Soto Zen decimos: «Las enseñanzas son el dedo que señala la luna». Esta frase es un antídoto para no quedarnos pegados a las palabras, a los libros ni a las explicaciones, porque eso no es la realidad. Si te quedas mirando el dedo, te pierdes el cielo.
