@@ -6,6 +6,9 @@ description: "El vínculo discipular en el zen: igualdad esencial, diferencia fu
 date: 2026-05-14 10:00:00 +0200
 categories: [Práctica]
 tags: [discipulado, maestro, confianza, libertad, practica, soto zen, comunidad]
+duration: "13:11"
+audio_length: 12667226
+voz_sintetica: true
 ---
 
 La relación discipular genera inquietudes que pueden ser incómodas. Y eso es exactamente como debe ser.
