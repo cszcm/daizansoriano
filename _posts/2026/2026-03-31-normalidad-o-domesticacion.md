@@ -9,6 +9,9 @@ redirect_from:
   - /2026/03/31/normalidad-o-domesticacion/
 categories: [Práctica]
 tags: [gabor mate, trauma, zazen, budismo, despertar, practica, soto zen]
+duration: "10:48"
+audio_length: 10373440
+voz_sintetica: true
 ---
 
 Vivir adaptado no es lo mismo que vivir sano. Esta idea, que Gabor Maté[^1] desarrolla con rigor y compasión en _El mito de la normalidad_[^2], resuena de manera particular con la práctica del budismo. Su manera de mirar al ser humano, honesta, profunda y compasiva, no es habitual en los textos que tratan el tema de la salud y el sufrimiento.
