@@ -6,6 +6,9 @@ description: "La figura del maestro en la relación discipular: las proyecciones
 date: 2026-05-21 10:00:00 +0200
 categories: [Práctica]
 tags: [discipulado, maestro, proyecciones, errores, practica, soto zen]
+duration: "11:03"
+audio_length: 10622568
+voz_sintetica: true
 ---
 
 Ocupar el lugar del maestro no me convierte en alguien que ha resuelto los problemas que el maestro se supone que debe haber resuelto. Me convierte, más bien, en alguien que tiene que vivir con la incomodidad de que otras personas proyecten en mí esa idea.
