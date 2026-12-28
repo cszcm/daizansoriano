@@ -9,6 +9,9 @@ redirect_from:
   - /2026/02/27/zazen-no-es-mindfulness/
 categories: [Práctica]
 tags: [zazen, mindfulness, soto zen, despertar]
+duration: "5:32"
+audio_length: 5314037
+voz_sintetica: true
 ---
 
 ![Zafu y zafutón preparados para la práctica de zazen.](/assets/images/2026/zafu.png)
