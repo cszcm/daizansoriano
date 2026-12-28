@@ -6,6 +6,9 @@ description: "Qué significa ser discípulo o discípula desde dentro: motivacio
 date: 2026-05-25 10:00:00 +0200
 categories: [Práctica]
 tags: [discipulado, maestro, practica, proyecciones, ego, soto zen, comunidad]
+duration: "6:49"
+audio_length: 6554126
+voz_sintetica: true
 ---
 
 Hay una diferencia importante entre entender intelectualmente qué es el discipulado y vivirlo.
