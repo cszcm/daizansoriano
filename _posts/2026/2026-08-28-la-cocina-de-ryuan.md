@@ -6,6 +6,9 @@ description: "Un practicante se hace cargo de la cocina durante un retiro y sien
 date: 2026-08-28 09:00:00 +0200
 categories: [Práctica]
 tags: [zazen, practica, ego, presencia, soto zen, servicio]
+duration: "9:42"
+audio_length: 9326441
+voz_sintetica: true
 ---
 
 Ryūan llevaba tres días sin pisar el dojo.
