@@ -11,6 +11,9 @@ env:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
 
     steps:
       - name: Checkout
@@ -27,16 +30,24 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Connect to Tailscale
+        uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4.4.0
+        with:
+          oauth-client-id: ${{ secrets.TS_CLIENT_ID }}
+          audience: ${{ secrets.TS_AUDIENCE }}
+          tags: tag:web-deploy
+          ping: ${{ secrets.DEPLOY_HOST }}
+
       - name: Setup SSH
         run: |
           mkdir -p ~/.ssh
           echo "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -p 2222 caminomedio.org >> ~/.ssh/known_hosts
+          ssh-keyscan -p 2222 "${{ secrets.DEPLOY_HOST }}" >> ~/.ssh/known_hosts
 
       - name: Deploy via rsync
         run: |
           rsync -avz --delete \
             -e "ssh -p 2222 -i ~/.ssh/deploy_key" \
             _site/ \
-            daizansoriano@caminomedio.org:/var/www/my_webapp__3/www/
+            daizansoriano@${{ secrets.DEPLOY_HOST }}:/var/www/my_webapp__3/www/
