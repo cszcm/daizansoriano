@@ -5,14 +5,12 @@ date: 2021-05-09 16:30:36 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Preguntas sobre zen: reencarnación, sufrimiento, pensamientos, psicoterapia, muerte, creatividad y cómo meditar cuando se tienen hijos y trabajo."
-audio_url: "/assets/mp3/2021/2021-05-09-preguntasyrespuestasretirodeacercamientomayo2021.mp3"
-duration: "55:19"
-audio_type: "audio/mpeg"
-audio_length: 39869952
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/05/09/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021/"
 series: "Preguntas y respuestas"
 ---
+
+> **El audio de esta sesión ya no está disponible.** Se mantiene el resumen de lo que se compartió.
 
 ## Resumen del coloquio
 
@@ -44,4 +42,4 @@ Es difícil, y conviene empezar por poco: cinco minutos al día bastan para crea
 
 ## Notas
 
-<p>La semana pasada tuve la oportunidad de dirigir el <a href="https://daizansoriano.com/cronicas/cronica-del-retiro-de-acercamiento/" data-type="post" data-id="4913">retiro de acercamiento</a> en el <a href="http://caminomedio.org">templo Luz Serena</a> y esta es la sesión de preguntas y respuestas que grabé durante el encuentro de la tarde. </p>  <figure><img src="{{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1.jpg" srcset="{{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1-300w.jpg 300w, {{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1-768w.jpg 768w, {{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1.jpg 1024w" sizes="(max-width: 1024px) 100vw, 1024px" alt="" loading="lazy"></figure>
+<p>La semana pasada tuve la oportunidad de dirigir el <a href="https://daizansoriano.com/cronicas/cronica-del-retiro-de-acercamiento/" data-type="post" data-id="4913">retiro de acercamiento</a> en el <a href="http://caminomedio.org">templo Luz Serena</a> y este es el resumen de la sesión de preguntas y respuestas que tuvimos durante el encuentro de la tarde. </p>  <figure><img src="{{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1.jpg" srcset="{{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1-300w.jpg 300w, {{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1-768w.jpg 768w, {{ site.baseurl }}/assets/images/2021/preguntas-y-respuestas-retiro-de-acercamiento-mayo-2021-img1.jpg 1024w" sizes="(max-width: 1024px) 100vw, 1024px" alt="" loading="lazy"></figure>

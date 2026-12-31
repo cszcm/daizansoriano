@@ -5,13 +5,11 @@ date: 2025-11-29 07:17:57 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Todo cambia: despierta. La impermanencia como maestra, la gratitud y la choza de paja de Shitou Xiqian, en una enseñanza zen de Daizan Soriano."
-audio_url: "/assets/mp3/2025/2025-11-29-impermanencia.mp3"
-audio_type: "audio/mpeg"
-audio_length: 46185219
-duration: "1:01:42"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2025/11/29/impermanencia/"
 ---
+
+> **El audio de esta sesión ya no está disponible.** Se mantiene el resumen de lo que se compartió.
 
 ## Resumen de la enseñanza
 
@@ -43,4 +41,4 @@ Habitarla no significa abandonar el mundo ni idealizar la pobreza. Significa **c
 
 ## Notas
 
-<p>El pasado 15 de noviembre celebramos en el dojo zen de Alicante un retiro urbano dentro del programa de práctica de la Comunidad Soto Zen Camino Medio. En ese contexto grabé un audio que recoge la enseñanza compartida aquella tarde, nacida del silencio, la presencia y la energía del grupo que nos reunimos para practicar. Lo comparto ahora con gratitud para que quienes no pudieron asistir puedan unirse a esa experiencia y para que, quienes sí estuvieron, puedan volver a resonar con ella.</p> <p>En gasshô.</p>
+<p>El pasado 15 de noviembre celebramos en el dojo zen de Alicante un retiro urbano dentro del programa de práctica de la Comunidad Soto Zen Camino Medio. Este resumen recoge la enseñanza compartida aquella tarde, nacida del silencio, la presencia y la energía del grupo que nos reunimos para practicar. Lo comparto ahora con gratitud para que quienes no pudieron asistir puedan acercarse a esa experiencia y para que, quienes sí estuvieron, puedan volver a resonar con ella.</p> <p>En gasshô.</p>
