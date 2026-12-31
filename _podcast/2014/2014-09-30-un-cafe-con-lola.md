@@ -6,7 +6,7 @@ categories: [podcast]
 tags: [podcast, entrevista, entrevistas, radio, soto zen, dharma]
 description: "Entrevista en Onda Cero Alicante (2014): qué es el zen, por qué nos cuesta parar y cómo llevar la meditación a la vida diaria y a la escuela."
 image: /assets/images/2014/un-cafe-con-lola-img1.jpg
-audio_url: "/assets/mp3/2014/2014-09-30-UnCafeConLolaEditado.mp3"
+audio_url: "/assets/mp3/2014/2014-09-30-UnCafeConLolaEditado-v2.mp3"
 duration: "27:03"
 audio_type: "audio/mpeg"
 audio_length: 22718832
