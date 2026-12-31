@@ -5,10 +5,10 @@ date: 2022-04-22 13:22:32 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Las cuatro nobles verdades como guía para la práctica: qué es dukkha, la segunda flecha y el camino hacia la plenitud. Enseñanza de Daizan Soriano."
-audio_url: "/assets/mp3/2022/2022-04-22-Teisho1.mp3"
-duration: "43:38"
+audio_url: "/assets/mp3/2022/2022-04-22-Teisho1-v2.mp3"
+duration: "42:07"
 audio_type: "audio/mpeg"
-audio_length: 26256334
+audio_length: 25272316
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/04/22/grabaciones-de-las-ensenanzas-del-retiro-de-primavera-2022/"
 ---

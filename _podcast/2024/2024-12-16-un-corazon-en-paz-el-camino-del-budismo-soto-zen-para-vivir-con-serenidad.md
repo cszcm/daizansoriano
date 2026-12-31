@@ -5,10 +5,10 @@ date: 2024-12-16 22:23:55 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Parar, respirar y observar sin luchar con los pensamientos: introducción al zen para una vida acelerada, con dos meditaciones guiadas y coloquio."
-audio_url: "/assets/mp3/2024/2024-12-16-Charla_Alquimia_Alcoi.mp3"
+audio_url: "/assets/mp3/2024/2024-12-16-Charla_Alquimia_Alcoi-v2.mp3"
 audio_type: "audio/mpeg"
-audio_length: 28930910
-duration: "1:30:28"
+audio_length: 40405121
+duration: "1:24:11"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2024/12/16/un-corazon-en-paz-el-camino-del-budismo-soto-zen-para-vivir-con-serenidad/"
 image: "/assets/images/2024/2024-12-16-un-corazon-en-paz-el-camino-del-budismo-soto-zen-para-vivir-con-serenidad.jpg"

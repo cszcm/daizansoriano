@@ -5,10 +5,10 @@ date: 2021-10-16 21:13:50 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Qué es un bodhisattva y cuáles son las cinco etapas de su camino, de la aspiración a despertar a la sabiduría. Teishô zen en Luz Serena."
-audio_url: "/assets/mp3/2021/2021-10-16-La_Via_del_Bodhisattva.mp3"
-duration: "59:41"
+audio_url: "/assets/mp3/2021/2021-10-16-La_Via_del_Bodhisattva-v2.mp3"
+duration: "51:59"
 audio_type: "audio/mpeg"
-audio_length: 50240654
+audio_length: 37430291
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/10/16/la-via-del-bodhisattva/"
 series: "La Vía del Bodhisattva"

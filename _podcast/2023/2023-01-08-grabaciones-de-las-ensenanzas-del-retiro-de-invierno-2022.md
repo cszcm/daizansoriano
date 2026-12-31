@@ -5,10 +5,10 @@ date: 2023-01-08 12:00:27 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Con qué actitud sentarse a meditar: apertura, contentamiento, paciencia y cómo relacionarse con el dolor y la duda. Enseñanza de Daizan Soriano."
-audio_url: "/assets/mp3/2023/2023-01-08-Primerasesionretiroinvierno2022.mp3"
-duration: "1:01:11"
+audio_url: "/assets/mp3/2023/2023-01-08-Primerasesionretiroinvierno2022-v2.mp3"
+duration: "55:25"
 audio_type: "audio/mpeg"
-audio_length: 19644091
+audio_length: 26598878
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2023/01/08/grabaciones-de-las-ensenanzas-del-retiro-de-invierno-2022/"
 ---

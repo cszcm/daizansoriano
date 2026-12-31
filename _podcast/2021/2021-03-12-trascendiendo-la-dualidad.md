@@ -5,10 +5,10 @@ date: 2021-03-12 17:40:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Luz y oscuridad se necesitan como los dos pies al caminar. Lectura de Dokushô Villalba sobre el Sandōkai y la vía del medio."
-audio_url: "/assets/mp3/2021/2021-03-12-TrascendiendoLaDualidad.mp3"
-duration: "7:27"
+audio_url: "/assets/mp3/2021/2021-03-12-TrascendiendoLaDualidad-v2.mp3"
+duration: "5:49"
 audio_type: "audio/mpeg"
-audio_length: 14320533
+audio_length: 5576996
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2021/03/12/trascendiendo-la-dualidad/"
 series: "Fluyendo en el Presente Eterno"

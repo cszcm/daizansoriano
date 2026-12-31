@@ -5,10 +5,10 @@ date: 2025-03-22 08:19:31 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "El rechazo como obstáculo en la meditación: ira, miedo y juicio, y cómo observarlos con ecuanimidad. Enseñanza zen de Daizan Soriano."
-audio_url: "/assets/mp3/2025/2025-03-22-Curso_Introduccion_al_Zen_II_Los_Cinco_Obstaculos_Rechazo-v2.mp3"
+audio_url: "/assets/mp3/2025/2025-03-22-Curso_Introduccion_al_Zen_II_Los_Cinco_Obstaculos_Rechazo-v3.mp3"
 audio_type: "audio/mpeg"
-audio_length: 22890799
-duration: "42:56"
+audio_length: 15158300
+duration: "31:35"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2025/03/22/continuacion-los-cinco-obstaculos-el-rechazo/"
 image: "/assets/images/2025/2025-03-22-continuacion-los-cinco-obstaculos-el-rechazo.jpg"

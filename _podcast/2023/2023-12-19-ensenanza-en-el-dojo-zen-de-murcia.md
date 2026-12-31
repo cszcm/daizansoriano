@@ -5,10 +5,10 @@ date: 2023-12-19 12:08:06 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "El despertar no se consigue: ya está aquí. La habitación y los muebles, el espejo y el agua turbia, en una enseñanza de Daizan Soriano en Murcia."
-audio_url: "/assets/mp3/2023/2023-12-19-26-nov-11.mp3"
+audio_url: "/assets/mp3/2023/2023-12-19-26-nov-11-v2.mp3"
 audio_type: "audio/mpeg"
-audio_length: 15051531
-duration: "32:27"
+audio_length: 14116330
+duration: "29:24"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2023/12/19/ensenanza-en-el-dojo-zen-de-murcia/"
 ---

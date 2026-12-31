@@ -5,10 +5,10 @@ date: 2025-05-11 10:02:07 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Somnolencia, inquietud y duda al meditar: causas y antídotos según el budismo zen, con consejos para crear el hábito. Por Daizan Soriano."
-audio_url: "/assets/mp3/2025/2025-05-11-Curso_Introduccion_al_Zen_II_Los_Cinco_Obstaculos_Ultima.mp3"
+audio_url: "/assets/mp3/2025/2025-05-11-Curso_Introduccion_al_Zen_II_Los_Cinco_Obstaculos_Ultima-v2.mp3"
 audio_type: "audio/mpeg"
-audio_length: 31150299
-duration: "53:34"
+audio_length: 27545799
+duration: "45:55"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2025/05/11/los-cinco-obstaculos-ultima-sesion/"
 series: "Los cinco obstáculos"

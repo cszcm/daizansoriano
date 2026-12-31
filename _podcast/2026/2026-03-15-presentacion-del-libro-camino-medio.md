@@ -5,10 +5,10 @@ date: 2026-03-15 10:00:00 +0000
 categories: [podcast]
 tags: [podcast, camino medio, libro, soto zen, dharma]
 description: "Presentación de «Camino Medio», de Daizan Soriano: cómo nació el libro, sus cinco partes y una práctica zen laica, ética y para la vida diaria."
-audio_url: "/assets/mp3/2026/Presentacion_Camino_Medio.mp3"
+audio_url: "/assets/mp3/2026/Presentacion_Camino_Medio-v2.mp3"
 audio_type: "audio/mpeg"
-audio_length: 49910112
-duration: "1:01:20"
+audio_length: 38338290
+duration: "53:15"
 explicit: false
 source_url: "https://daizansoriano.com/presentacion-del-libro-camino-medio/"
 image: "/assets/images/2026/librocaminomedio.png"
@@ -48,7 +48,7 @@ Siguiendo a Dōgen, no practicamos para convertirnos en otra persona, sino para 
 
 ## Notas
 
-En este episodio comparto la grabación completa de la presentación de **_Camino Medio_**, un libro que nace del deseo de acercar la tradición del budismo Soto Zen a la vida actual con claridad, profundidad y un lenguaje practicable.
+En este episodio comparto la grabación de la presentación de **_Camino Medio_**, un libro que nace del deseo de acercar la tradición del budismo Soto Zen a la vida actual con claridad, profundidad y un lenguaje practicable.
 
 A lo largo de esta presentación explico el sentido del libro, el tipo de recorrido que propone y por qué me parecía importante escribir una obra que uniera enseñanza, práctica y cuestiones muy concretas de la vida cotidiana. _Camino Medio_ no está pensado como una introducción abstracta, sino que relata la experiencia de practicar el Dharma en medio del trabajo, las relaciones, la incertidumbre y las decisiones de cada día.
 

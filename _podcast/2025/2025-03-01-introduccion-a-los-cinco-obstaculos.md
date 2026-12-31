@@ -5,10 +5,10 @@ date: 2025-03-01 10:49:03 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Los cinco obstáculos de la meditación en el budismo y cómo trabajar con el deseo. Enseñanza de Daizan Soriano en el dojo zen de Elche."
-audio_url: "/assets/mp3/2025/2025-03-01-Curso_Introduccion_al_Zen_II_Los_Cinco_Obstaculos.mp3"
+audio_url: "/assets/mp3/2025/2025-03-01-Curso_Introduccion_al_Zen_II_Los_Cinco_Obstaculos-v2.mp3"
 audio_type: "audio/mpeg"
-audio_length: 22831657
-duration: "43:02"
+audio_length: 15785661
+duration: "32:53"
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2025/03/01/introduccion-a-los-cinco-obstaculos/"
 image: "/assets/images/2025/2025-03-01-introduccion-a-los-cinco-obstaculos.jpg"
