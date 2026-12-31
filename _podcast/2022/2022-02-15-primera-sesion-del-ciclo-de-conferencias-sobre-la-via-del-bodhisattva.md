@@ -4,7 +4,7 @@ title: "Primera sesión del ciclo de conferencias sobre la Vía del Bodhisattva"
 date: 2022-02-15 20:58:56 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
-description: "Qué es un bodhisattva y por qué necesita una visión clara: las cuatro nobles verdades, el óctuple sendero y el triple sello. Por Daizan Soriano."
+description: "Qué es un bodhisattva y por qué necesita una visión clara: las cuatro nobles verdades, el óctuple sendero y el triple sello. Por Daizan Soriano. El ciclo completo, en el curso «El Camino del Bodhisattva» de intranet.caminomedio.org."
 audio_url: "/assets/mp3/2022/2022-02-15-Teisho1.mp3"
 duration: "56:24"
 audio_type: "audio/mpeg"
@@ -68,5 +68,7 @@ Ser bodhisattva no significa ser un santo. Es un compromiso con uno mismo que na
 - [Sexta sesión: las seis paramitas](/sexta-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/)
 
 ## Notas
+
+Compartimos en abierto la primera sesión del ciclo. **Las demás sesiones se pueden escuchar en el curso [El Camino del Bodhisattva](https://intranet.caminomedio.org/curso/el-camino-del-bodhisattva/)**, en la intranet de [caminomedio.org](https://www.caminomedio.org/).
 
 <p>Charla realizada en el <a href="https://caminomedio.org/alicante/" target="_blank" rel="noreferrer noopener">dojo zen Kômyô de Alicante</a>, más información sobre el ciclo completo <a href="https://daizansoriano.com/ciclo-de-conferencias-sobre-la-via-del-bodhisattva/">en este enlace</a>.</p>  <figure><img src="{{ site.baseurl }}/assets/images/2022/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva-img1.jpg" srcset="{{ site.baseurl }}/assets/images/2022/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva-img1-300w.jpg 300w, {{ site.baseurl }}/assets/images/2022/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva-img1-768w.jpg 768w, {{ site.baseurl }}/assets/images/2022/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva-img1.jpg 1024w" sizes="(max-width: 1024px) 100vw, 1024px" alt="" loading="lazy"></figure>

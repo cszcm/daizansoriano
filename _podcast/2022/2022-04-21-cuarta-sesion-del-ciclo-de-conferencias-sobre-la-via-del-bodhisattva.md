@@ -5,14 +5,12 @@ date: 2022-04-21 16:10:14 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Los preceptos budistas como sabiduría de vida, no como mandamientos: tres niveles de lectura y los tres primeros preceptos, por Daizan Soriano."
-audio_url: "/assets/mp3/2022/2022-04-21-Teisho4.mp3"
-duration: "1:17:40"
-audio_type: "audio/mpeg"
-audio_length: 60285937
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/04/21/cuarta-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/"
 series: "La Vía del Bodhisattva"
 ---
+
+> **El audio de esta sesión forma parte del curso [El Camino del Bodhisattva](https://intranet.caminomedio.org/curso/el-camino-del-bodhisattva/)**, en la intranet de caminomedio.org. En abierto se puede escuchar la [primera sesión del ciclo](/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/).
 
 ## Resumen de la enseñanza
 

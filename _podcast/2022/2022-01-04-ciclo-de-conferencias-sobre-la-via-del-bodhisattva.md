@@ -5,14 +5,12 @@ date: 2022-01-04 18:32:20 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Presentación del ciclo de conferencias sobre la Vía del Bodhisattva, dedicado a transformar el dolor en compasión desde la práctica zen."
-audio_url: "/assets/mp3/2021/2021-10-16-La_Via_del_Bodhisattva.mp3"
-duration: "59:41"
-audio_type: "audio/mpeg"
-audio_length: 50240654
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/01/04/ciclo-de-conferencias-sobre-la-via-del-bodhisattva/"
 series: "La Vía del Bodhisattva"
 ---
+
+> **El ciclo completo forma parte del curso [El Camino del Bodhisattva](https://intranet.caminomedio.org/curso/el-camino-del-bodhisattva/)**, en la intranet de caminomedio.org. En abierto se puede escuchar la [primera sesión del ciclo](/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/).
 
 ## Notas
 

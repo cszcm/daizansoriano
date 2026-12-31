@@ -5,14 +5,12 @@ date: 2022-03-04 08:00:00 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "La determinación en la Vía del Bodhisattva: bodhichitta, la relación con el maestro, vivir en el mundo sin ser del mundo y el valor de ser vulnerable."
-audio_url: "/assets/mp3/2022/2022-03-04-Teisho2.mp3"
-duration: "1:15:58"
-audio_type: "audio/mpeg"
-audio_length: 50590608
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/03/04/segunda-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/"
 series: "La Vía del Bodhisattva"
 ---
+
+> **El audio de esta sesión forma parte del curso [El Camino del Bodhisattva](https://intranet.caminomedio.org/curso/el-camino-del-bodhisattva/)**, en la intranet de caminomedio.org. En abierto se puede escuchar la [primera sesión del ciclo](/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/).
 
 ## Resumen de la enseñanza
 

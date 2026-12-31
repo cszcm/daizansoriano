@@ -5,14 +5,12 @@ date: 2022-05-10 06:13:48 +0000
 categories: [podcast]
 tags: [podcast, soto zen, dharma]
 description: "Del cuarto al décimo precepto budista: la palabra, la mente clara, el juicio, la avidez y la cólera en la vida diaria. Enseñanza de Daizan Soriano."
-audio_url: "/assets/mp3/2022/2022-05-10-Teisho5.mp3"
-duration: "1:08:10"
-audio_type: "audio/mpeg"
-audio_length: 54442299
 explicit: false
 source_url: "https://daizansoriano.com/Audioteca/episodios/2022/05/10/quinta-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/"
 series: "La Vía del Bodhisattva"
 ---
+
+> **El audio de esta sesión forma parte del curso [El Camino del Bodhisattva](https://intranet.caminomedio.org/curso/el-camino-del-bodhisattva/)**, en la intranet de caminomedio.org. En abierto se puede escuchar la [primera sesión del ciclo](/primera-sesion-del-ciclo-de-conferencias-sobre-la-via-del-bodhisattva/).
 
 ## Resumen de la enseñanza
 
