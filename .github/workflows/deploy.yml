@@ -39,15 +39,27 @@ jobs:
           ping: ${{ secrets.DEPLOY_HOST }}
 
       - name: Setup SSH
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
         run: |
+          umask 077
           mkdir -p ~/.ssh
-          echo "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/deploy_key
-          chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -p 2222 "${{ secrets.DEPLOY_HOST }}" >> ~/.ssh/known_hosts
+          : "${DEPLOY_SSH_KEY:?secret DEPLOY_SSH_KEY is not set}"
+          : "${DEPLOY_KNOWN_HOSTS:?secret DEPLOY_KNOWN_HOSTS is not set}"
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
 
+      # On the server, rrsync limits this key to its own site; "www/" is relative to it.
+      # Never use "/" here: without that limit, --delete would reach the whole server.
       - name: Deploy via rsync
         run: |
+          test -s _site/index.html
           rsync -avz --delete \
             -e "ssh -p 2222 -i ~/.ssh/deploy_key" \
             _site/ \
-            daizansoriano@${{ secrets.DEPLOY_HOST }}:/var/www/my_webapp__3/www/
+            daizansoriano@${{ secrets.DEPLOY_HOST }}:www/
+
+      - name: Remove SSH key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
