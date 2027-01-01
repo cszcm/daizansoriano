@@ -9,8 +9,8 @@ redirect_from:
   - /2026/02/27/zazen-no-es-mindfulness/
 categories: [Práctica]
 tags: [zazen, mindfulness, soto zen, despertar]
-duration: "5:32"
-audio_length: 5314037
+duration: "5:07"
+audio_length: 4919065
 voz_sintetica: true
 ---
 
@@ -24,7 +24,7 @@ Pero que algo funcione no significa que sea lo mismo que la práctica que realiz
 
 El mindfulness, tal como se enseña mayoritariamente, es una tecnología de la atención. Su objetivo es claro y legítimo: reducir el sufrimiento psicológico y optimizar el funcionamiento mental. No hay nada malo en querer vivir con menos ansiedad o más enfoque.
 
-El problema no es la técnica, sino la lógica que proyectamos sobre ella. En el mindfulness suele haber alguien que practica para conseguir algo. Hay un sujeto que aplica un método con la intención de obtener un beneficio: más calma, más rendimiento, más resiliencia. Es la estructura de nuestra cultura: invierto tiempo, obtengo un resultado.
+El problema está en la lógica que proyectamos sobre la técnica. En el mindfulness suele haber alguien que practica para conseguir algo. Hay un sujeto que aplica un método con la intención de obtener un beneficio: más calma, más rendimiento, más resiliencia. Es la estructura de nuestra cultura: invierto tiempo, obtengo un resultado.
 
 Para muchas personas, el mindfulness es una puerta de entrada valiosa. El problema no es la puerta; es confundirla con la casa entera.
 
@@ -46,10 +46,10 @@ Mientras el mindfulness puede ayudarnos a soportar mejor la presión dentro de l
 
 En mindfulness se habla de «atención intencional». Hay una voluntad que dirige: se focaliza la respiración, se etiqueta la emoción, se regula la reactividad.
 
-En zazen, soltamos incluso esa intención. No manipulamos la experiencia. No etiquetamos. No corregimos. Adoptamos la postura, respiramos y permitimos que todo aparezca y desaparezca sin interferencia. No es una técnica de relajación; es un acto de entrega a la realidad tal cual es, sin filtros.
+En zazen, soltamos incluso esa intención. No manipulamos la experiencia. No etiquetamos. No corregimos. Adoptamos la postura, respiramos y permitimos que todo aparezca y desaparezca sin interferencia. Es un acto de entrega a la realidad tal cual es.
 
-Esta práctica no es neutra ni aséptica. En la tradición Soto Zen, el silencio del cojín está cosido a la ética y a la interdependencia. No se trata solo de «sentirme bien», sino de comprender que no estoy aislado. La compasión no es un ejercicio mental de diez minutos, sino la consecuencia natural de ver que las fronteras de mi «yo» son porosas.
+Esta práctica no es neutra ni aséptica. En la tradición Soto Zen, el silencio del cojín está cosido a la ética y a la interdependencia. Nos sentamos y comprendemos que no estamos aislados. La compasión es la consecuencia natural de ver que las fronteras de mi «yo» son porosas.
 
-Zazen no es una versión avanzada de mindfulness. Es otra cosa. Es el gesto subversivo de dejar de intentar completarnos, de dejar de pulir nuestra imagen para que encaje en un ideal de «persona espiritual».
+Zazen es otra cosa. Es dejar de intentar completarnos, de dejar de pulir nuestra imagen para que encaje en un ideal de «persona espiritual».
 
-Es, sencillamente, la expresión de una comprensión que ya no necesita añadirse nada para estar completa. Y en una sociedad que vive de la sensación de carencia permanente, esa plenitud sin adornos es lo más transformador que podemos experimentar.
+Es la expresión de una comprensión que ya no necesita añadirse nada para estar completa.
