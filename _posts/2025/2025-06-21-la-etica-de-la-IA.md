@@ -3,13 +3,13 @@ layout: post
 title: "Harari, la ética de la IA y la mirada budista: deontología, utilitarismo y compasión en diálogo"
 subtitle: ""
 description: "Diálogo entre Harari, deontología, utilitarismo y ética budista para pensar la IA desde la compasión."
-duration: "12:37"
+duration: "12:14"
 date: 2025-06-21 09:00:00 +0100
 redirect_from:
   - /2025/06/21/la-etica-de-la-ia/
 categories: [Ética]
 tags: [IA, etica, tecnologia, compasion, harari]
-audio_length: 12115562
+audio_length: 11753192
 voz_sintetica: true
 ---
 
@@ -47,7 +47,7 @@ La idea de fondo es que ninguna ética por sí sola basta para la complejidad de
 
 - Contextualidad. Las acciones se valoran según la situación concreta y la red de relaciones implicadas. Nada existe aislado; todo está interconectado. Mirar el contexto evita lecturas rígidas y nos recuerda que un mismo acto puede tener efectos muy diferentes según las condiciones.
 
-- Intencionalidad. Lo decisivo no es solo el acto, sino la motivación que lo impulsa. ¿Nace de la codicia, la aversión o la ignorancia (los «tres venenos»)? ¿O surge de la compasión y la sabiduría? En términos modernos, podríamos hablar de nuestras tendencias kármikas: hábitos mentales y emocionales que condicionan cómo percibimos y actuamos. En IA, esto inspira a hacer visibles las intenciones del sistema: qué optimiza, qué prioriza y con qué límites.
+- Intencionalidad. Lo decisivo no es solo el acto, sino la motivación que lo impulsa. ¿Nace de la codicia, la aversión o la ignorancia (los «tres venenos»)? ¿O surge de la compasión y la sabiduría? En términos modernos, podríamos hablar de nuestras tendencias kármicas: hábitos mentales y emocionales que condicionan cómo percibimos y actuamos. En IA, esto inspira a hacer visibles las intenciones del sistema: qué optimiza, qué prioriza y con qué límites.
 
 - Orientación al despertar. El objetivo último del budismo no es cumplir deberes ni maximizar placeres, sino reducir el sufrimiento y favorecer la liberación de todos los seres. Los preceptos del budismo, como no dañar, no mentir, no robar, etc., son entrenamientos, no castigos ni dogmas. Nos ayudan a cultivar compasión (karuna) y sabiduría (prajñā) en coherencia con el fin. En este marco, una acción «eficiente» pero guiada por la codicia o la indiferencia no se considera plenamente correcta.
 
@@ -63,13 +63,13 @@ Educación. Un tutor virtual puede optimizar resultados de exámenes, pero ¿qu�
 
 ### Principios operativos para una IA compasiva y prudente
 
-No basta con bellas palabras; hacen falta guías prácticas. Propongo esta síntesis inspirada por Harari y por la ética budista:
+Propongo esta síntesis inspirada por Harari y por la ética budista:
 
 - Mínimo daño: priorizar no dañar, especialmente a personas y colectivos vulnerables. Cuando haya incertidumbre, elegir la opción más cuidadosa.
 - Intención explícita: declarar qué optimiza el sistema, qué límites tiene y qué nunca hará. Evitar objetivos opacos.
 - Humildad técnica: capacidad real de decir «no sé», pedir ayuda humana y detenerse. Los sistemas deben poder fallar con seguridad.
 - Contexto e interdependencia: evaluar efectos más allá del caso individual: en el ecosistema social, cultural y ambiental.
-- Medios hábiles (upaya): adaptar la respuesta al caso sin traicionar los valores de fondo. Flexibilidad con brújula ética.
+- Medios hábiles (upaya): adaptar la respuesta al caso sin traicionar los valores de fondo.
 - Rendición de cuentas: auditorías independientes, trazabilidad de decisiones y vías de reparación cuando haya daños.
 - Formación y práctica: equipos que cultiven atención plena, escucha y ética aplicada. La calidad humana del equipo se refleja en el código de programación de las IA.
 
@@ -77,10 +77,10 @@ No basta con bellas palabras; hacen falta guías prácticas. Propongo esta sínt
 
 Si aplicamos esta mirada al problema que plantea Harari, podríamos decir que la deontología aporta claridad de principios, pero necesita flexibilidad; el utilitarismo aporta atención a resultados, pero necesita cuidar los medios y las motivaciones; y la ética budista propone sostener juntas las tres dimensiones —principios, consecuencias e intenciones— orientadas a la disminución del sufrimiento.
 
-Un sistema de IA inspirado en este espíritu no solo seguiría normas ni solo optimizaría métricas: leería el contexto, cuidaría la intención detrás de cada decisión y priorizaría el bienestar profundo, no solo la satisfacción inmediata. No se trata de máquinas «buenas» por decreto, sino de tecnologías inscritas en comunidades que practican la responsabilidad, la transparencia y el cuidado.
+Un sistema de IA inspirado en este espíritu leería el contexto, cuidaría la intención detrás de cada decisión y priorizaría el bienestar profundo, no solo la satisfacción inmediata. Serían tecnologías inscritas en comunidades que practican la responsabilidad, la transparencia y el cuidado.
 
 ---
 
 La IA no será mejor que las comunidades que la desarrollan. Si creamos marcos donde la verdad se contrasta, el poder rinde cuentas y el error se repara, la técnica puede ponerse al servicio de la dignidad. Esto se resume en un compromiso práctico: reducir el daño, cuidar a quienes quedan fuera del promedio y aprender juntos a cada paso.
 
-No programamos solo código: nos programamos a nosotros y nosotras cada vez que elegimos cómo usarlo. Cuando una mente sabe parar, escuchar y cuidar, la tecnología se vuelve un medio hábil, no un obstáculo. Mirar el sufrimiento de frente y responder de la manera más adecuada posible en cada situación es una ética que necesitamos aplicar también a la IA.
+Cuando una mente sabe parar, escuchar y cuidar, la tecnología se vuelve un medio hábil. Mirar el sufrimiento de frente y responder de la manera más adecuada posible en cada situación es una ética que necesitamos aplicar también a la IA.
