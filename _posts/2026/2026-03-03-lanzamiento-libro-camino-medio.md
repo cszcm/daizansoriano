@@ -27,17 +27,17 @@ Publicado el **1 de marzo de 2026**, _Camino Medio_ propone una vía practicable
 - Trascender las dualidades que nos atrapan.
 - Aprender los principios del budismo Soto Zen de forma accesible.
 
-**Práctica transformadora**
+**Práctica**
 
-- Dominar las bases de zazen (meditación sentada).
+- Aprender las bases de zazen (meditación sentada).
 - Integrar la atención plena en la vida cotidiana.
 - Cultivar una postura física y mental de equilibrio.
 
-**Sabiduría aplicada**
+**El Dharma en la vida diaria**
 
 - Leer las Cuatro Nobles Verdades desde el siglo XXI.
 - Construir relaciones más conscientes y compasivas.
-- Encontrar apoyo en una comunidad de práctica auténtica.
+- Encontrar apoyo en una comunidad de práctica.
 
 **Perspectiva contemporánea**
 
@@ -54,9 +54,9 @@ Publicado el **1 de marzo de 2026**, _Camino Medio_ propone una vía practicable
 
 ## Qué lo hace diferente
 
-A diferencia de propuestas que fragmentan el budismo en técnicas aisladas, _Camino Medio_ presenta una visión integral que conecta estudio, práctica y vida cotidiana. No pretende ser una autoayuda superficial, sino una guía profunda, respetuosa con la tradición y accesible para el lector contemporáneo.
+_Camino Medio_ une estudio, práctica y vida cotidiana. Es una guía respetuosa con la tradición y accesible para quien lee hoy.
 
-Este libro recoge décadas de práctica y estudio compartidas en la Comunidad Soto Zen Camino Medio, no solo como contenido teórico, sino como un camino vivido.
+Este libro recoge décadas de práctica y estudio compartidas en la Comunidad Soto Zen Camino Medio.
 
 ## Incluye
 
@@ -66,6 +66,6 @@ Este libro recoge décadas de práctica y estudio compartidas en la Comunidad So
 - Orientaciones prácticas para el día a día.
 - Compromiso ético de una comunidad zen contemporánea.
 
-Si sientes que la vida puede ser algo más que una carrera sin sentido, deseo que este libro te sirva como compañía y orientación en el camino.
+Deseo que este libro te acompañe y te oriente en el camino.
 
 [Adquirir Camino Medio en Amazon](https://amzn.to/46ESKlj)

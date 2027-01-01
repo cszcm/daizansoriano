@@ -119,11 +119,11 @@ image: /assets/daizan.jpg
   </div>
 </section>
 
-<section class="post-list" aria-label="Archivos tematicos destacados">
+<section class="post-list" aria-label="Archivos temáticos destacados">
   <header class="section-heading">
     <p class="post-meta">Explorar</p>
     <h2 class="post-title">Puertas de entrada al archivo</h2>
-    <p class="post-subtitle">En lugar de recorrer una lista interminable, puedes entrar por conversaciones, crónicas, textos generales o navegación temática.</p>
+    <p class="post-subtitle">Puedes entrar por conversaciones, crónicas, textos generales o navegación temática.</p>
   </header>
   <div class="post-grid">
     <article class="post-card">
@@ -147,7 +147,7 @@ image: /assets/daizan.jpg
     <article class="post-card">
       <p class="post-meta">Navegación temática</p>
       <h3><a href="{{ '/categorias/' | relative_url }}">Categorías y etiquetas</a></h3>
-      <p>Una entrada util cuando buscas un tema concreto y prefieres navegar por afinidad en lugar de hacerlo por fecha.</p>
+      <p>Una entrada útil cuando buscas un tema concreto y prefieres navegar por afinidad en lugar de hacerlo por fecha.</p>
     </article>
   </div>
 </section>

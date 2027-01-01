@@ -23,7 +23,7 @@ Daizan Soriano es maestro de meditación zen en la tradición del budismo Soto Z
 
 Recibió la Transmisión del Dharma (dempo) el 4 de diciembre de 2020 de su maestro Taisei Dokushô Villalba roshi, dentro del linaje de los Budas y Ancestros de la tradición Soto Zen.
 
-Su encuentro con la práctica de meditación se remonta a 1993, cuando una profunda inquietud interior lo llevó a descubrir zazen. En 1999 fue aceptado como discípulo de su maestro y comenzó un camino de formación, práctica y servicio a la sangha que continúa hasta hoy.
+Su encuentro con la práctica de meditación se remonta a 1993, cuando una inquietud interior lo llevó a descubrir zazen. En 1999 fue aceptado como discípulo de su maestro y comenzó un camino de formación, práctica y servicio a la sangha que continúa hasta hoy.
 
 Desde 2003 es responsable del Centro Zen de Alicante y, desde 2006, enseña meditación zen y estudios budistas de forma continuada, acompañando a numerosas personas en la práctica, la formación y la creación de comunidades de práctica.
 
@@ -35,4 +35,4 @@ Es autor de libros y proyectos formativos sobre meditación y budismo Soto Zen, 
 
 Vive en Elche con su familia.
 
-Su enseñanza se caracteriza por un enfoque directo, cercano y profundamente enraizado en la práctica cotidiana, orientado a integrar el Dharma en la vida real de las personas.
+Su enseñanza es directa y cercana, y se apoya en la práctica cotidiana para integrar el Dharma en la vida de cada persona.

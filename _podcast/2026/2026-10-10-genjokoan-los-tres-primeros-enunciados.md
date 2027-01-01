@@ -26,15 +26,15 @@ paradojas:
 
 - **El mundo de las distinciones.** Ignorancia y despertar, práctica, vida y
   muerte, budas y seres humanos: el mundo concreto y diferenciado no queda
-  fuera del Dharma, es precisamente el campo de la vía.
+  fuera del Dharma, es el campo de la vía.
 - **La vacuidad.** Ninguna de esas distinciones tiene una naturaleza propia,
   aislada y autosuficiente. No es la nada, sino la ausencia de un yo fijo en
   las cosas.
 - **Más allá de ambas.** El modo propio de Dōgen de atravesar las dos miradas
   en la práctica viva, sin quedarse en ninguna.
 
-No se trata de tres opiniones incompatibles ni de tres fases de un sistema,
-sino de una invitación a soltar la necesidad de quedarnos con una sola
+No son tres opiniones incompatibles ni tres fases de un sistema. Se trata de
+soltar la necesidad de quedarnos con una sola
 perspectiva.
 
 ## El curso completo

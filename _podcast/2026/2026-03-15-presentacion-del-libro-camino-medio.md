@@ -50,7 +50,7 @@ Siguiendo a Dōgen, no practicamos para convertirnos en otra persona, sino para 
 
 En este episodio comparto la grabación de la presentación de **_Camino Medio_**, un libro que nace del deseo de acercar la tradición del budismo Soto Zen a la vida actual con claridad, profundidad y un lenguaje practicable.
 
-A lo largo de esta presentación explico el sentido del libro, el tipo de recorrido que propone y por qué me parecía importante escribir una obra que uniera enseñanza, práctica y cuestiones muy concretas de la vida cotidiana. _Camino Medio_ no está pensado como una introducción abstracta, sino que relata la experiencia de practicar el Dharma en medio del trabajo, las relaciones, la incertidumbre y las decisiones de cada día.
+A lo largo de esta presentación explico el sentido del libro, el tipo de recorrido que propone y por qué me parecía importante escribir una obra que uniera enseñanza, práctica y cuestiones muy concretas de la vida cotidiana. _Camino Medio_ relata la experiencia de practicar el Dharma en medio del trabajo, las relaciones, la incertidumbre y las decisiones de cada día.
 
 Si quieres conocer mejor el espíritu del libro antes de leerlo, este audio es una buena puerta de entrada. Y si ya lo tienes entre manos, puede servirte como contexto para comprender desde dónde está escrito y qué clase de práctica intenta sostener.
 

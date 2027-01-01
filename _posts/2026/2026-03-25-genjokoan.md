@@ -19,7 +19,7 @@ El título es casi intraducible. _Gen_ es lo que se manifiesta, lo que aparece. 
 
 El texto original está escrito en un japonés antiguo denso y paradójico, que ha desafiado a traductores y comentaristas durante siglos. Hay versiones académicas muy cuidadas, versiones poéticas, versiones en lenguaje llano. Esta no es ninguna de esas exactamente.
 
-Lo que sigue es el resultado de leer el Genjōkōan muchas veces, en distintas traducciones y momentos, y de preguntarme qué queda cuando dejas de intentar entenderlo y te dejas sentirlo. No es una traducción del japonés clásico: es una reescritura en español contemporáneo que intenta preservar no tanto las palabras como la dirección a las que siento que apuntan. En ningún momento he intentado suavizar lo que en el original es deliberadamente desconcertante.
+Lo que sigue es el resultado de leer el Genjōkōan muchas veces, en distintas traducciones y momentos, y de preguntarme qué queda cuando dejas de intentar entenderlo y te dejas sentirlo. No es una traducción del japonés clásico: es una reescritura en español contemporáneo que intenta preservar no tanto las palabras como la dirección a la que siento que apuntan. En ningún momento he intentado suavizar lo que en el original es deliberadamente desconcertante.
 
 Las notas al pie no son aclaraciones académicas. No explican el contexto histórico ni ofrecen variantes textuales. Son, más bien, un acompañamiento de lo que este texto me ha ido mostrando con el tiempo, lo que me ha costado entender, lo que todavía no entiendo del todo. 
 
@@ -77,7 +77,7 @@ Practicar la vía de Buda es mirar hacia ti y estudiarte.[^16]
 
 Mirarte es empezar a soltar la idea fija de quién eres.[^17]
 
-Soltar esa idea es dejar que la realidad misma te muestre quien eres realmente.[^18]
+Soltar esa idea es dejar que la realidad misma te muestre quién eres realmente.[^18]
 
 Cuando eso ocurre, cae la separación: cae tu propio cuerpomente y el cuerpomente de los demás.[^19]
 
@@ -241,7 +241,7 @@ no se trata de saber, sino de vivirlo directamente.[^67]
 
 [^3]: La práctica no cambia la vida en algo distinto. Cambia la forma de estar en ella. La realidad no es «esto» ni «aquello», ni siquiera «ambas cosas». Es la coexistencia de la forma y el vacío. Hay budas y hay seres, pero ninguno es lo que parece.
 
-[^4]: La realidad no sigue nuestras preferencias. Y, aun así, estamos completamente dentro de ella. Las flores siguen cayendo… y eso duele. El despertar no anestesia. El despertar no te hace inmune al dolor ni a la preferencia; las flores siguen cayendo y eso te entristece. Y viceversa, las malas hiervas crecen a sus anchas por doquier, sea cuales sean las circunstancias siempre aparecen malas hiervas, aunque las detestemos profundamente.
+[^4]: La realidad no sigue nuestras preferencias. Y, aun así, estamos completamente dentro de ella. Las flores siguen cayendo… y eso duele. El despertar no anestesia. El despertar no te hace inmune al dolor ni a la preferencia; las flores siguen cayendo y eso te entristece. Y viceversa, las malas hierbas crecen a sus anchas por doquier; sean cuales sean las circunstancias, siempre aparecen malas hierbas, aunque las detestemos profundamente.
 
 [^5]: Cuando todo pasa por el filtro del «yo», aparece tensión: querer entender, controlar, asegurar… y ahí empieza el extravío. El error del esfuerzo egoico de intentar «alcanzar» el despertar es como intentar morderse los propios dientes. El «yo» no puede atrapar la realidad porque el «yo» es el obstáculo.
 
