@@ -6,8 +6,8 @@ description: "La figura del maestro en la relación discipular: las proyecciones
 date: 2026-05-21 10:00:00 +0200
 categories: [Práctica]
 tags: [discipulado, maestro, proyecciones, errores, practica, soto zen]
-duration: "11:03"
-audio_length: 10622568
+duration: "10:37"
+audio_length: 10205863
 voz_sintetica: true
 ---
 
@@ -17,13 +17,13 @@ Este texto es un intento de ser transparente sobre esa incomodidad, y sobre lo q
 
 Que diga todo esto no significa que la figura del maestro no tenga sentido. Lo tiene. La práctica del budismo Soto Zen no se transmite solo mediante ideas o lecturas, sino también a través del encuentro humano, de la práctica compartida, de la corrección de formas, del contraste con otra mirada y del acompañamiento sostenido en el tiempo.
 
-Pero precisamente porque este vínculo puede ser profundamente fértil, conviene cuidarlo.
+Y como este vínculo puede ser muy fértil, conviene cuidarlo.
 
 ## El maestro como pantalla
 
-La figura del maestro no existe en el vacío. Existe en la mente de quien se acerca a ella.
+La figura del maestro existe en la mente de quien se acerca a ella.
 
-Esto no es una crítica. Es algo inherente a cualquier vínculo de transmisión, y el Zen no es ninguna excepción. Cuando alguien busca un maestro, trae consigo todo un repertorio de expectativas, necesidades y representaciones sobre lo que ese maestro debería ser. Trae sus experiencias previas con figuras de autoridad, sus esperanzas sobre lo que la práctica podría darle, sus miedos sobre lo que podría costarle.
+Es algo inherente a cualquier vínculo de transmisión, también en el Zen. Cuando alguien busca un maestro, trae consigo todo un repertorio de expectativas, necesidades y representaciones sobre lo que ese maestro debería ser. Trae sus experiencias previas con figuras de autoridad, sus esperanzas sobre lo que la práctica podría darle, sus miedos sobre lo que podría costarle.
 
 Eso, antes incluso de que yo abra la boca, ya está funcionando.
 
@@ -51,9 +51,9 @@ Pero la práctica no me ha convertido en alguien situado fuera de la condición 
 
 También tengo días en que la práctica fluye y días en que cuesta. No soy la excepción a nada de lo que enseño.
 
-Si algo enseña la práctica del budismo Soto Zen es precisamente que no se trata de convertirse en una versión idealizada de uno mismo, sino de ver con claridad esta vida tal como es. Practicar no nos vuelve impecables. Nos vuelve, con tiempo, práctica y paciencia, más honestos respecto a nuestras ilusiones y más disponibles para seguir aprendiendo.
+La práctica del budismo Soto Zen enseña a ver con claridad esta vida tal como es, sin perseguir una versión idealizada de uno mismo. Practicar no nos vuelve impecables. Nos vuelve, con tiempo, práctica y paciencia, más honestos respecto a nuestras ilusiones y más disponibles para seguir aprendiendo.
 
-Lo que sí puedo ofrecerte es continuidad en el acompañamiento, honestidad cuando me equivoque, y el compromiso de seguir practicando y aprendiendo mientras te acompaño a hacer lo mismo. No más que eso. Pero tampoco menos.
+Lo que sí puedo ofrecerte es continuidad en el acompañamiento, honestidad cuando me equivoque, y el compromiso de seguir practicando y aprendiendo mientras te acompaño a hacer lo mismo.
 
 ## Los errores que probablemente cometeré
 
@@ -83,10 +83,10 @@ Una relación en la que el maestro no puede ser cuestionado cuando se equivoca n
 
 Si yo reconozco que he fallado, intentaré decírtelo. No para descargar sobre ti mis procesos, sino porque la honestidad en esta relación también camina en esa dirección.
 
-Lo que hace que esta relación valga la pena no es que yo no falle. Es que cuando falle, podamos mirarlo sin que eso destruya lo que hemos construido juntos.
+Esta relación vale la pena si, cuando yo falle, podemos mirarlo sin que eso destruya lo que hemos construido juntos.
 
-La figura del maestro no es la de alguien que ha llegado a un lugar especial. Es la de alguien que sigue practicando, sigue equivocándose, sigue aprendiendo y que, precisamente por eso, puede caminar un trecho junto a otras personas.
+El maestro es alguien que sigue practicando, sigue equivocándose, sigue aprendiendo y que por eso puede caminar un trecho junto a otras personas.
 
-Si algún sentido tiene este vínculo, no nace de la perfección, sino de la práctica compartida, la honestidad mutua y la confianza en el Dharma.
+El sentido de este vínculo nace de la práctica compartida, la honestidad mutua y la confianza en el Dharma.
 
 El día que deje de necesitar practicar, dejará de tener sentido que acompañe a nadie.
