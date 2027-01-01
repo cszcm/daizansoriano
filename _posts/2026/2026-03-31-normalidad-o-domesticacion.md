@@ -9,8 +9,8 @@ redirect_from:
   - /2026/03/31/normalidad-o-domesticacion/
 categories: [Práctica]
 tags: [gabor mate, trauma, zazen, budismo, despertar, practica, soto zen]
-duration: "10:48"
-audio_length: 10373440
+duration: "10:08"
+audio_length: 9736470
 voz_sintetica: true
 ---
 
@@ -22,7 +22,7 @@ En _El mito de la normalidad_, Maté plantea que vivimos en una cultura profunda
 
 Esta reflexión resuena con algo que veo en muchas personas que llegan a la práctica de zazen buscando calma, alivio o claridad. Lo que encuentran, en primer lugar, es el descubrimiento de hasta qué punto su manera de estar en el mundo está condicionada y fragmentada.
 
-Esto no es un error individual. Es el resultado de una forma de vida que nos empuja a separarnos de lo que somos.
+Es el resultado de una forma de vida que nos empuja a separarnos de lo que somos.
 
 Maté señala que hay una forma de vivir que hemos aprendido, y otra que permanece más allá de ese aprendizaje.
 
@@ -74,7 +74,7 @@ Pensamientos automáticos. Reacciones. Tensiones.
 
 Todo un entramado de respuestas aprendidas que operan sin que nos demos cuenta.
 
-La práctica no consiste en adaptarse mejor a ese funcionamiento, sino en verlo con claridad. Y en esa visión, algo comienza a cambiar.
+La práctica consiste en verlo con claridad. Y entonces algo comienza a cambiar.
 
 Ese cambio no suele producirse de manera espectacular. No es que desaparezcan de golpe nuestras defensas, ni que el miedo deje de operar de un día para otro. Lo que cambia, en primer lugar, es la relación con todo ello. Allí donde antes había identificación ciega, empieza a haber presencia. Allí donde solo había repetición, aparece un pequeño espacio.
 
@@ -84,19 +84,19 @@ Y ese pequeño espacio es decisivo. En él dejamos de ser completamente arrastra
 
 Otro aspecto clave en la obra de Maté es la relación entre mente y cuerpo. El cuerpo no miente. El cuerpo expresa lo que ha sido reprimido.
 
-En el budismo, esto no es una idea teórica. Es una experiencia directa.
+En el budismo, esto es una experiencia directa.
 
 En zazen no trabajamos solo con la mente. Nos sentamos con todo el cuerpo. Respiramos. Percibimos. A veces, al poco de sentarse, aparece una tensión en los hombros que llevaba años ahí sin ser vista. Una respiración que se acorta cuando surge cierto pensamiento. Una rigidez en el vientre que no sabe muy bien a qué responde. El cuerpo habla un lenguaje más antiguo que las palabras, y la práctica nos enseña, poco a poco, a escucharlo.
 
-Aquí hay un punto de encuentro muy profundo entre la mirada de Maté y la práctica zen: la sanación no ocurre forzando un cambio, sino permitiendo que lo que está oculto pueda aparecer en la conciencia.
+Aquí se encuentran la mirada de Maté y la práctica zen: la sanación ocurre cuando dejamos que lo oculto aparezca en la conciencia, sin forzar un cambio.
 
 ## Compasión y no-juicio
 
 Maté insiste en que no puede haber transformación sin compasión.
 
-No una compasión idealizada, sino una comprensión profunda de que todo lo que hacemos —incluso aquello que nos daña— tuvo en algún momento una función.
+Habla de comprender que todo lo que hacemos —incluso aquello que nos daña— tuvo en algún momento una función.
 
-Desde el budismo, esto se expresa de otra manera, pero apunta en la misma dirección: no se trata de rechazar nuestras tendencias kármicas, sino de verlas desde la atención plena.
+Desde el budismo, esto se expresa de otra manera, pero apunta en la misma dirección: ver nuestras tendencias kármicas desde la atención plena, sin rechazarlas.
 
 Cuando nos sentamos en zazen, no tratamos de eliminar los pensamientos, ni de convertirnos en otra persona.
 
@@ -108,7 +108,7 @@ Una comprensión que transforma.
 
 ## Más allá del mito
 
-_El mito de la normalidad_ es, en el fondo, otra manera de acercarse al despertar.
+_El mito de la normalidad_ es otra manera de acercarse al despertar.
 
 A cuestionar lo que damos por hecho.
 
@@ -116,21 +116,9 @@ A ver que aquello que consideramos natural —el estrés constante, la desconexi
 
 Desde la perspectiva del budismo, podríamos decir que este cuestionamiento es el inicio de la Vía.
 
-No porque nos lleve a una respuesta definitiva, sino porque abre un espacio.
+Abre un espacio donde ya no estamos completamente atrapados en lo automático y podemos vivir con una presencia más directa y más sencilla.
 
-Un espacio donde ya no estamos completamente atrapados en lo automático.
-
-Un espacio donde podemos comenzar a vivir de otra manera.
-
-No desde la adaptación.
-
-No desde la supervivencia.
-
-Sino desde una presencia más directa, más sencilla, más verdadera.
-
-Quizás, al final, la pregunta no sea qué es normal.
-
-Sino algo mucho más sencillo:
+Quizás, al final, la pregunta sea esta:
 
 _¿estamos viviendo desde lo que realmente somos, o desde aquello que hemos aprendido a ser para poder encajar?_
 
