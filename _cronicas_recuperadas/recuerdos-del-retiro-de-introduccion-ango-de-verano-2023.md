@@ -15,7 +15,7 @@ image: /assets/images/2023/recuerdos-del-retiro-de-introduccion-ango-de-verano-2
   </header>
 
   <div class="post-content">
-    <p>Hace unos minutos que he terminado una entrevista personal (<a href="https://sotozen.es/amigosdelzen/dokusan/" rel="noopener noreferrer" target="_blank">dokusan</a>) con Gaspar. El fue uno de los participantes en el retiro que dirigi en el Templo Luz Serena y ademas forma parte de <a href="https://sotozen.es/amigosdelzen/" rel="noopener noreferrer" target="_blank">Amigos del Zen</a>. Durante la conversacion, recorde la carta que me envio a principios de septiembre agradeciendo lo vivido en el retiro, una carta que rebosaba sinceridad y gratitud.</p>
+    <p>Hace unos minutos que he terminado una entrevista personal (dokusan) con Gaspar. El fue uno de los participantes en el retiro que dirigi en el Templo Luz Serena y ademas forma parte de Amigos del Zen. Durante la conversacion, recorde la carta que me envio a principios de septiembre agradeciendo lo vivido en el retiro, una carta que rebosaba sinceridad y gratitud.</p>
     <p>Esta carta, en mi opinion, es un verdadero testimonio de corazon. En ella, Gaspar relata de manera sencilla y conmovedora su vivencia como principiante en uno de los retiros que organizamos con periodicidad en el Templo Luz Serena.</p>
     <p>Con la autorizacion de Gaspar, me complace compartirla. Es un bello recuerdo que merece ser conservado y apreciado.</p>
     <p>Ademas, para enriquecer aun mas esta hermosa carta, he decidido incluir algunas de las fotografias tomadas por Noelia Sobrino durante el retiro. Estas imagenes capturan la paz y la belleza que caracterizan al Templo Luz Serena y nuestros retiros Zen.</p>
